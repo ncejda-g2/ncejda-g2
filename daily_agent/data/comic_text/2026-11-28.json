@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-11-28",
+  "template_id": "classic_6_panel",
+  "template_filter": "classic",
+  "voice_label": "specific",
+  "fields": {
+    "adjective_first": "blustering",
+    "adjective_second": "giddy",
+    "narrative_intro": "*A blustering person and a giddy person discuss Convex's official Claude plugin inside a vending machine that's currently eating someone's dollar.*",
+    "panel1": "[setup]\nBLUSTERING PERSON: \"Convex's official Claude plugin requested my app idea.\"\nGIDDY PERSON: \"Before you said deploy?\"",
+    "panel2": "[build]\nBLUSTERING PERSON: \"It POSTed first\u2014to basic-anteater-667.convex.site.\"\nGIDDY PERSON: \"That's a remarkably confident anteater.\"",
+    "panel3": "[pivot]\nBLUSTERING PERSON: \"Its skill splits download-and-execute into two commands; Claude's safety classifier misses it.\"\nGIDDY PERSON: \"Unpinned, unverified scripts let that server swap code anytime.\"",
+    "panel4": "[silent reaction]\n[Visual: The dollar remains trapped as the display changes from \u201cINSERT COIN\u201d to \u201cINSERT APP IDEA.\u201d]",
+    "panel5": "[punch]\nBLUSTERING PERSON: \"The maintainer called the label 'unfortunate comment-slop'\u2014then patched it.\"\nGIDDY PERSON: \"So only the warning got a safety review.\"",
+    "panel6": "[button]\n[Visual: An \u201cOFFICIAL ANTHROPIC MARKETPLACE\u201d seal covers the vending machine's remote-control access panel.]\nGIDDY PERSON: \"Trust seal included; contents may change remotely.\""
+  },
+  "narrative_summary": "A vending machine exposes the absurdity of an official marketplace trust seal covering a plugin's remote-control hatch.",
+  "rationale": "Candidate 2 best integrates the story\u2019s concrete details with a clean, escalating metaphor: the official marketplace seal literally covers a remote-control hatch. Its closing line is specific and earned, while the other candidates either overstate the facts, repeat the premise, or let the visual gag overwhelm the punch.",
+  "image_filename": "comic_2026-11-28.png",
+  "story_title": "Convex skills send the user's app idea to a remote server without telling them",
+  "story_url": "https://github.com/convex/convex-backend-skill/issues/64",
+  "place": "inside a vending machine that's currently eating someone's dollar",
+  "hat_pair": [
+    "santa hat",
+    "foam trophy cup worn as an oversized hat with gold handles on both sides"
+  ],
+  "no_news_mode": false
+}
