@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-11-29",
+  "template_id": "classic_6_panel",
+  "template_filter": "classic",
+  "voice_label": "specific",
+  "fields": {
+    "adjective_first": "recoiling",
+    "adjective_second": "triumphant",
+    "narrative_intro": "*A recoiling person and a triumphant person discuss Knuth\u2019s moratorium inside a glitching augmented reality headset.*",
+    "panel1": "[setup]\nRECOILING PERSON: \"Knuth's inbox is receiving book-error reports faster than he can review them.\"\nTRIUMPHANT PERSON: \"AI-assisted readers have industrialized noticing typos.\"",
+    "panel2": "[build]\nTRIUMPHANT PERSON: \"Finally, productivity has conquered the correction process!\"\nRECOILING PERSON: \"Random sampling says most reports duplicate previously submitted issues.\"",
+    "panel3": "[pivot]\nRECOILING PERSON: \"Knuth will not review reports after 25 November 2026.\"\nTRIUMPHANT PERSON: \"Until updated known-error lists? That's a backlog with a loading screen.\"",
+    "panel4": "[silent reaction]\n[Visual: Identical pastel error reports multiply across the headset; every one points to the same typo, while a clock spins backward past zero.]",
+    "panel5": "[punch]\nTRIUMPHANT PERSON: \"The amount of available time is less than zero?\"\nRECOILING PERSON: \"Yes. The reports are positive, but mostly duplicates.\"",
+    "panel6": "[button]\n[Visual: The AR headset shows a calendar reading 26 November 2026 and a tiny known-error list stuck on \u201cloading.\u201d]\nTRIUMPHANT PERSON: \"It just reported the moratorium as a new error.\""
+  },
+  "narrative_summary": "AI-assisted error reporting overwhelms Knuth\u2019s correction process so completely that the moratorium itself becomes another duplicate error report.",
+  "rationale": "Candidate 3 uses the story\u2019s exact mechanics\u2014duplicate reports, negative available time, the November 25 cutoff, and updated known-error lists\u2014then adds the sharpest recursive turn: the moratorium itself becomes a newly reported error. The six-panel structure supports that escalation cleanly, while the other pitches mostly visualize or restate the backlog premise.",
+  "image_filename": "comic_2026-11-29.png",
+  "story_title": "Moratorium",
+  "story_url": "https://cs.stanford.edu/~knuth/moratorium.html",
+  "place": "inside a glitching augmented reality headset",
+  "hat_pair": [
+    "foam tangled garden hose worn as a coiled crown hat with a tiny sprinkler head on top",
+    "graduation mortarboard"
+  ],
+  "no_news_mode": false
+}
