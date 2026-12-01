@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-12-01",
+  "template_id": "classic_6_panel",
+  "template_filter": "classic",
+  "voice_label": "deadpan",
+  "fields": {
+    "adjective_first": "jittery",
+    "adjective_second": "nerdy",
+    "narrative_intro": "*A jittery person and a nerdy person discuss Anthropic's suspension of Konvo AI on a runaway train.*",
+    "panel1": "[setup]\nJITTERY PERSON: \"Konvo spent $1,300 daily; nearly $1,000 went to Claude Opus 5.5.\"",
+    "panel2": "[build]\nNERDY PERSON: \"Then Anthropic flagged automated regression tests as possible model distillation.\"",
+    "panel3": "[pivot]\nJITTERY PERSON: \"We sent code and logs within hours.\"\nJITTERY PERSON: \"Then there was no response for a week.\"",
+    "panel4": "[silent reaction]\n[Visual: The runaway train races past seven blank calendar pages; both characters stare at an empty support inbox.]",
+    "panel5": "[punch]\nNERDY PERSON: \"Fallback routing sent requests to OpenAI's GPT models; merchants saw no disruption.\"",
+    "panel6": "[button]\nJITTERY PERSON: \"The model service has a backup. Appeals has a single track.\"\n[Visual: The train switches smoothly to a second engine marked GPT, while a Claude engine waits beside an unattended appeal booth.]"
+  },
+  "narrative_summary": "Konvo's fallback keeps the runaway operation moving while Anthropic's silent appeals process remains on one track.",
+  "rationale": "Candidate 1 turns the story's strongest contrast\u2014reliable fallback routing versus an unresponsive appeals process\u2014into a clean, earned train metaphor. Its final \u201csingle track\u201d line adds a fresh operational joke rather than merely repeating the suspension and cost figures.",
+  "image_filename": "comic_2026-12-01.png",
+  "story_title": "Anthropic suspended us in the busiest week of the year",
+  "story_url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+  "place": "on a runaway train",
+  "hat_pair": [
+    "foam alarm clock hat with twin bells on top and a tiny hammer frozen mid-swing",
+    "foam anvil worn flat as a hat with a tiny ACME label stamped on the side"
+  ],
+  "no_news_mode": false
+}
