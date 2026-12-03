@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-12-03",
+  "template_id": "trade_offer",
+  "template_filter": "meme",
+  "voice_label": "escalation",
+  "fields": {
+    "i_receive": "unlimited solar power and unlimited room to scale",
+    "you_receive": "72 rubin gpus, zero atmosphere, and a 2033 deadline"
+  },
+  "narrative_summary": "Nvidia and SpaceX trade an unlimited-space sales pitch for 72 Rubin GPUs facing vacuum engineering by 2033.",
+  "rationale": "Candidate 4 has the cleanest joke mechanism: the Trade Offer format turns the optimistic space-sales pitch into a sharply specific exchange, with \u201czero atmosphere and a 2033 deadline\u201d providing an earned closing beat. The other strong candidates either use the more familiar rural-latency contrast or rely on a looser sight-gag setup.",
+  "image_filename": "comic_2026-12-03.png",
+  "story_title": "Nvidia partners with SpaceX to launch datacenters into space",
+  "story_url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+  "place": "inside a broken vending machine that only accepts crypto",
+  "hat_pair": [
+    "foam globe worn as a helmet with a tiny 'you are here' pin stuck in the middle of the ocean",
+    "foam bowling ball worn as a helmet with three finger holes arranged as a shocked face"
+  ],
+  "no_news_mode": false
+}
