@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-12-05",
+  "template_id": "classic_6_panel",
+  "template_filter": "classic",
+  "voice_label": "deadpan",
+  "fields": {
+    "adjective_first": "bamboozled",
+    "adjective_second": "caffeinated",
+    "narrative_intro": "*A bamboozled person and a caffeinated person discuss AI-rediscovered P-256 attacks at a stock exchange trading floor during a market crash.*",
+    "panel1": "[setup]\nBAMBOOZLED PERSON: \"Why is the P-256 ticker red?\"\nCAFFEINATED PERSON: \"An AI independently rediscovered an n^(1/3) attack on it.\"",
+    "panel2": "[build]\nBAMBOOZLED PERSON: \"The curve used by default in Chrome, Firefox, Signal, WhatsApp, and WireGuard?\"\nCAFFEINATED PERSON: \"Yes. It achieved excellent distribution.\"",
+    "panel3": "[pivot]\nBAMBOOZLED PERSON: \"The NSA knew about P-256 in 2015?\"\nCAFFEINATED PERSON: \"\u201cWe recommend not making a significant expenditure to do so.\u201d\"",
+    "panel4": "[silent reaction]\n[Visual: The bamboozled person studies the red P-256 ticker. A 2015 calendar page slides beneath it; neither person moves.]",
+    "panel5": "[punch]\nBAMBOOZLED PERSON: \"So the secret leaked?\"\nCAFFEINATED PERSON: \"No. It was autocomplete.\"",
+    "panel6": "[button]\n[Visual: A broker replaces the P-256 ticker with \u201cNSA DECEMBER 1 ADVISORY: IMMEDIATE SWITCH TO POST-QUANTUM.\u201d The receipt reads \u201cSIGNIFICANT EXPENDITURE.\u201d]"
+  },
+  "narrative_summary": "An AI\u2019s independent rediscovery turns an eleven-year cryptographic secret into the \u201csignificant expenditure\u201d the NSA once discouraged.",
+  "rationale": "Candidate 1 uses the story\u2019s exact technical and historical details while building a coherent market-crash metaphor. \u201cNo. It was autocomplete.\u201d is the cleanest and most surprising closing turn; the other pitches lean more heavily on familiar insider-information or generic AI jokes.",
+  "image_filename": "comic_2026-12-05.png",
+  "story_title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "story_url": "https://an.dywa.ng/ecc.html",
+  "place": "at a stock exchange trading floor during a market crash",
+  "hat_pair": [
+    "foam stopwatch worn as a flat round hat with a giant sweeping second hand on top",
+    "foam pie chart worn as a flat circular hat with brightly colored wedge slices"
+  ],
+  "no_news_mode": false
+}
