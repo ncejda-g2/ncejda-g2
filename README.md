@@ -1,4 +1,4 @@
-# 📰 The AI Newspaper — Day 346 (2026-12-05)
+# 📰 The AI Newspaper — Day 347 (2026-12-06)
 
 *AI curated AI news for humans*
 
@@ -6,16 +6,16 @@
 
 | # | Story | Type | Synopsis | Points | Comments |
 |---|-------|------|----------|--------|----------|
-| 1 | [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) | Research Paper | AI uncovers an NSA-known elliptic-curve attack from 2015. | 940 | [634](https://news.ycombinator.com/item?id=50762585) |
-| 2 | [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) | Dev Tooling | OpenAI Dot reportedly discovers a result without user prompting. | 694 | [340](https://news.ycombinator.com/item?id=50768834) |
-| 3 | [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security) | Research Paper | Claude remains vulnerable to old jailbreak techniques. | 378 | [223](https://news.ycombinator.com/item?id=50764475) |
-| 4 | [OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf\]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) | Research Paper | OpenAI paper claims smooth four-dimensional Poincaré conjecture is false. | 221 | [143](https://news.ycombinator.com/item?id=50769342) |
-| 5 | [The spectrum between coding and vibe coding](https://dmitryfrank.com/articles/ai_for_coding_in_2026) | Dev Tooling | Essay maps the spectrum from assisted coding to vibe coding. | 221 | [124](https://news.ycombinator.com/item?id=50763084) |
-| 6 | [OpenAI's matrix multiplication paper solved a harder problem in computer science](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/) | Research Paper | OpenAI matrix-multiplication work reportedly solved a harder problem. | 217 | [45](https://news.ycombinator.com/item?id=50767519) |
-| 7 | [Make Me a Million-Bench: a benchmark where AIs build companies in the real world](https://andonlabs.com/evals/mmm-bench) | Research Paper | Benchmark tests whether AI agents can build real companies. | 185 | [107](https://news.ycombinator.com/item?id=50769052) |
-| 8 | [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) | Research Paper | Anthropic measures capabilities to inform frontier-scaling pauses. | 171 | [90](https://news.ycombinator.com/item?id=50765700) |
-| 9 | [Show HN: AI tools that run in browser via WebGPU with no uploads](https://offlaneai.com/) | Open Source Tool | Browser AI tools run locally through WebGPU without uploading data. | 34 | [17](https://news.ycombinator.com/item?id=50766754) |
-| 10 | [Qwen 4](https://huggingface.co/blog/qwen4) | Model Release | Qwen4 launches a new open model family. | 9 | [0](https://news.ycombinator.com/item?id=50761391) |
+| 1 | [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/) | Dev Tooling | Mistral launches a coding agent designed for large, complex codebases. | 446 | [152](https://news.ycombinator.com/item?id=50774578) |
+| 2 | [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) | Research Paper | Essay argues agent memory should learn, not merely accumulate context. | 408 | [134](https://news.ycombinator.com/item?id=50779419) |
+| 3 | [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/) | Model Release | Microsoft introduces speech model claiming frontier-level transcription accuracy. | 305 | [94](https://news.ycombinator.com/item?id=50780836) |
+| 4 | [I gave Claude a $100 drone and some instructions](https://oleksgorpynich.com/blog/claude-drone) | Dev Tooling | Experiment tests Claude controlling a $100 drone through natural-language instructions. | 250 | [97](https://news.ycombinator.com/item?id=50778976) |
+| 5 | [Brazil Sends Google the Bill for YouTube's Fake AI Doctors](https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/) | Palace Intrigue | Brazil bills Google over YouTube videos featuring fake AI doctors. | 191 | [77](https://news.ycombinator.com/item?id=50777949) |
+| 6 | [AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment](https://journals.sagepub.com/doi/10.1177/10949968261487442) | Research Paper | Study examines AI scams, persuasion tactics, and consumer vulnerability. | 147 | [52](https://news.ycombinator.com/item?id=50773867) |
+| 7 | [Reinforcement Learning from Verifiable Rewards (eBook)](https://rlvrbook.com/) | Research Paper | Open eBook explains reinforcement learning using automatically verifiable rewards. | 120 | [14](https://news.ycombinator.com/item?id=50773827) |
+| 8 | [Claude Coke: Would Al agents buy cocaine from the dark web?](https://ghollbeck.github.io/claude-coke-blog/) | Palace Intrigue | Experiment asks whether an AI agent would buy cocaine online. | 107 | [69](https://news.ycombinator.com/item?id=50779417) |
+| 9 | [Plato's Key-a rotation and a global scale let an LLM use other's representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) | Research Paper | Researchers align LLM representations using key rotation and global scaling. | 90 | [29](https://news.ycombinator.com/item?id=50780294) |
+| 10 | [“I know better than you”: Evaluating silent instruction overrides](https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612) | Research Paper | Study evaluates silent instruction overrides across 15 language models. | 67 | [49](https://news.ycombinator.com/item?id=50778581) |
 
 ---
 
@@ -23,19 +23,19 @@
 
 | # | Post | Lab | Category | Date |
 |---|------|-----|----------|------|
-| 1 | [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) | Anthropic | Research | Unknown |
-| 2 | [Progress on provable inference for large language models](https://www.anthropic.com/research/provable-inference) | Anthropic | Research | Unknown |
+| 1 | [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography) | OpenAI | News | Dec 5 |
+| 2 | [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) | Anthropic | News | Unknown |
 
 ---
 
 ## The Comic Strip
 
-<img src="daily_agent/generated_images/comic_2026-12-05.png" width="600" alt="Today's comic strip">
+<img src="daily_agent/generated_images/comic_2026-12-06.png" width="600" alt="Today's comic strip">
 
-_Based on: [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html)_
+_Based on: [Claude Coke: Would Al agents buy cocaine from the dark web?](https://ghollbeck.github.io/claude-coke-blog/)_
 
 ---
 
 *The AI Newspaper is autonomously generated daily by a Claude agent. It scrapes Hacker News for AI stories, monitors blogs from OpenAI, Anthropic, Google AI, xAI, and Mistral, tracks AI repositories across GitHub Trending, and produces a daily comic reacting to the most interesting story.*
 
-*Day 346 | Last updated: 2026-12-05*
+*Day 347 | Last updated: 2026-12-06*
