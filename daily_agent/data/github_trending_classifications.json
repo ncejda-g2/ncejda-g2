@@ -3629,6 +3629,56 @@
       "project_type": "Application",
       "summary": "A self-hosted workspace orchestrating coding agents, repeatable software workflows, sandboxes, approvals, and delivery tracking.",
       "rationale": "The application is specifically built around coordinating multiple coding-agent systems for software development."
+    },
+    "1304957651": {
+      "repository_id": 1304957651,
+      "full_name": "RinDig/icm-architect",
+      "readme_sha": "4363d15909d7bfb8769f596f96621808fb176021",
+      "classified_on": "2026-12-07",
+      "ai_related": true,
+      "project_type": "Collection",
+      "summary": "An agent skill that builds and restructures folder-based workspaces for processes, projects, and knowledge management.",
+      "rationale": "The repository is specifically an agent skill for structuring workspaces for AI agents and models."
+    },
+    "1385946301": {
+      "repository_id": 1385946301,
+      "full_name": "Niko1221/Strata",
+      "readme_sha": "c4b8cf77b7048c6613fa819a83ba19b9ec749d90",
+      "classified_on": "2026-12-07",
+      "ai_related": true,
+      "project_type": "Application",
+      "summary": "A desktop and terminal application for running large language models locally across consumer hardware.",
+      "rationale": "Running and interacting with local AI models is the application's primary purpose."
+    },
+    "1181927": {
+      "repository_id": 1181927,
+      "full_name": "bitcoin/bitcoin",
+      "readme_sha": "cfabb7f6723b0fb1cc30db62c776875b868f42a1",
+      "classified_on": "2026-12-07",
+      "ai_related": false,
+      "project_type": "Application",
+      "summary": "Bitcoin Core connects to the Bitcoin peer-to-peer network to validate transactions and blocks and provide a wallet.",
+      "rationale": "The repository describes cryptocurrency node and wallet software, with no material AI focus."
+    },
+    "897268988": {
+      "repository_id": 897268988,
+      "full_name": "thesysdev/openui",
+      "readme_sha": "d96fc5649935b5d34b566fedfa9c1e3033b017b5",
+      "classified_on": "2026-12-07",
+      "ai_related": true,
+      "project_type": "Framework",
+      "summary": "A framework for streaming and rendering model-generated interactive interfaces across web, mobile, and chat platforms.",
+      "rationale": "The framework centers on language-model-generated UI, including prompt generation and streaming model output."
+    },
+    "521655652": {
+      "repository_id": 521655652,
+      "full_name": "Infisical/infisical",
+      "readme_sha": "a35a3d0ab31ae75a85e75e19e8c5e941c196212e",
+      "classified_on": "2026-12-07",
+      "ai_related": true,
+      "project_type": "Application",
+      "summary": "An open-source security platform for managing secrets, certificates, privileged access, and AI agent access.",
+      "rationale": "Although its broader focus is security infrastructure, the platform explicitly includes management of AI agent access as a product capability."
     }
   }
 }

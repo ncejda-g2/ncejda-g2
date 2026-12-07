@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-12-07",
+  "template_id": "classic_6_panel",
+  "template_filter": "classic",
+  "voice_label": "sight_gag",
+  "fields": {
+    "adjective_first": "hyperactive",
+    "adjective_second": "sulking",
+    "narrative_intro": "*A hyperactive person and a sulking person discuss Claude's bug reports at a 3am Walmart.*",
+    "panel1": "[setup]\nHYPERACTIVE PERSON: \"Claude prepares bug reports for Anthropic?\"",
+    "panel2": "[build]\nSULKING PERSON: \"Yep. It uses my tokens to prepare the report.\"",
+    "panel3": "[pivot]\nHYPERACTIVE PERSON: \"Wait\u2014your tokens, not Anthropic's?\"",
+    "panel4": "[silent reaction]\n[Visual: The sulking person's tablet shows a nearly empty token meter; a receipt-length bug report coils through the checkout. They stare at it.]",
+    "panel5": "[punch]\nSULKING PERSON: \"I have one token left. Let's report the shortage.\"",
+    "panel6": "[button]\n[Visual: At self-checkout, the endless bug-report receipt loops back into the tablet like a paper belt.]"
+  },
+  "narrative_summary": "Claude's token-powered bug report leaves just enough tokens to report the token shortage, trapping the report in a paper loop.",
+  "rationale": "Candidate 5 turns the story\u2019s specific token-cost absurdity into a clear escalation: the user spends their last token reporting the shortage, and the looping receipt gives the strip a visual button. Candidate 2 is more surprising, but its paper beetle is a detached gag rather than a payoff to the premise.",
+  "image_filename": "comic_2026-12-07.png",
+  "story_title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+  "story_url": "https://twitter.com/game00dev/status/2129709935953076495",
+  "place": "at a 3am Walmart",
+  "hat_pair": [
+    "foam Wi-Fi router worn as a hat with three stubby antennas",
+    "crash helmet with a tiny windshield wiper on the visor"
+  ],
+  "no_news_mode": false
+}
