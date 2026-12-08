@@ -183,12 +183,12 @@
     "1185590488": {
       "repository_id": 1185590488,
       "full_name": "rohitg00/ai-engineering-from-scratch",
-      "readme_sha": "fa3bdfe6f7161c0e8176a288443c7e528b0fb9be",
-      "classified_on": "2026-09-25",
+      "readme_sha": "3d5546681766dc2267401bb6cc05fa0c9d204380",
+      "classified_on": "2026-12-08",
       "ai_related": true,
       "project_type": "Collection",
-      "summary": "Open-source curriculum teaching AI engineering through hundreds of lessons, implementations, learning paths, and practical artifacts.",
-      "rationale": "Its primary purpose is an extensive AI engineering education curriculum covering machine learning, LLMs, agents, and related tooling."
+      "summary": "An open curriculum teaches AI engineering through lessons and hands-on projects covering models, retrieval, and agent systems.",
+      "rationale": "AI engineering is the repository’s central subject, with a dedicated curriculum and practical implementation labs."
     },
     "1167788341": {
       "repository_id": 1167788341,
@@ -583,12 +583,12 @@
     "27193779": {
       "repository_id": 27193779,
       "full_name": "nodejs/node",
-      "readme_sha": "3b7d93827ae99ff451a4ff9016dbd254cd5776b8",
-      "classified_on": "2026-11-12",
+      "readme_sha": "c6ab94e124c6d140f71dee1262841cd7e3cae132",
+      "classified_on": "2026-12-08",
       "ai_related": false,
       "project_type": "Framework",
-      "summary": "Open-source, cross-platform JavaScript runtime providing execution infrastructure for applications and developer tooling.",
-      "rationale": "Node.js is a general-purpose JavaScript runtime; the supplied metadata does not organize it around AI."
+      "summary": "An open-source, cross-platform JavaScript runtime for running applications and tools across major operating systems.",
+      "rationale": "The repository provides a general-purpose JavaScript runtime; AI is not its primary product or organizing subject."
     },
     "1097346685": {
       "repository_id": 1097346685,
@@ -863,12 +863,12 @@
     "1054793726": {
       "repository_id": 1054793726,
       "full_name": "ChromeDevTools/chrome-devtools-mcp",
-      "readme_sha": "2dca1a052a314a7c2635fb9da68c96221441e380",
-      "classified_on": "2026-11-14",
+      "readme_sha": "aa8b37a5b9cfc21c058ff690e0ba03034be8b8d7",
+      "classified_on": "2026-12-08",
       "ai_related": true,
       "project_type": "CLI",
-      "summary": "MCP server and CLI enabling AI coding agents to control, inspect, debug, and optimize Chrome browsers.",
-      "rationale": "Its primary purpose is providing browser automation and DevTools capabilities directly to AI coding agents."
+      "summary": "An MCP server and CLI let coding agents control Chrome for browser automation, debugging, and performance analysis.",
+      "rationale": "Designed to expose Chrome DevTools capabilities directly to AI coding agents."
     },
     "1237819660": {
       "repository_id": 1237819660,
@@ -1733,12 +1733,12 @@
     "995029641": {
       "repository_id": 995029641,
       "full_name": "ruvnet/ruflo",
-      "readme_sha": "f17904bd1a41b5236d64d16240f10ad806d46c9a",
-      "classified_on": "2026-10-20",
+      "readme_sha": "64cccfeb19a67553e04f549ad8b969af059b3705",
+      "classified_on": "2026-12-08",
       "ai_related": true,
       "project_type": "Framework",
-      "summary": "Agent orchestration harness coordinating autonomous swarms, memory, workflows, and integrations for Claude Code and Codex.",
-      "rationale": "The repository is explicitly centered on AI agents, multi-agent coordination, memory, and LLM tool integrations."
+      "summary": "An agent harness coordinates multi-agent swarms, autonomous workflows, memory, and conversational AI systems across coding assistants.",
+      "rationale": "Its primary purpose is orchestrating AI agents and building AI-powered workflows."
     },
     "1251460378": {
       "repository_id": 1251460378,
@@ -3679,6 +3679,66 @@
       "project_type": "Application",
       "summary": "An open-source security platform for managing secrets, certificates, privileged access, and AI agent access.",
       "rationale": "Although its broader focus is security infrastructure, the platform explicitly includes management of AI agent access as a product capability."
+    },
+    "43723161": {
+      "repository_id": 43723161,
+      "full_name": "helm/helm",
+      "readme_sha": "d581ceac30626558133fec988223f110126b5516",
+      "classified_on": "2026-12-08",
+      "ai_related": false,
+      "project_type": "CLI",
+      "summary": "Helm manages Kubernetes application packages, rendering chart templates and coordinating releases across Kubernetes clusters.",
+      "rationale": "A general Kubernetes package manager with no material AI focus."
+    },
+    "75104123": {
+      "repository_id": 75104123,
+      "full_name": "prettier/prettier",
+      "readme_sha": "c490a3c445bc388f6a553dea4f73cf49413d538a",
+      "classified_on": "2026-12-08",
+      "ai_related": false,
+      "project_type": "Library",
+      "summary": "Prettier formats JavaScript and many other languages by parsing source code and printing it with consistent styling rules.",
+      "rationale": "A general-purpose code formatter; AI is not central to its product."
+    },
+    "258469100": {
+      "repository_id": 258469100,
+      "full_name": "fluxcd/flux2",
+      "readme_sha": "5d22e3a5f06668d9f58fb83d16fcf0ecdccee196",
+      "classified_on": "2026-12-08",
+      "ai_related": false,
+      "project_type": "Framework",
+      "summary": "Flux synchronizes Kubernetes clusters with configuration sources and automates deployment updates using GitOps controllers and APIs.",
+      "rationale": "A continuous-delivery solution for Kubernetes, without a material AI focus."
+    },
+    "507775": {
+      "repository_id": 507775,
+      "full_name": "elastic/elasticsearch",
+      "readme_sha": "3164cd7d02f5fa19c4a8dba10cec799c1088b87d",
+      "classified_on": "2026-12-08",
+      "ai_related": true,
+      "project_type": "Framework",
+      "summary": "A distributed search and analytics engine also provides vector search and data infrastructure for generative AI applications.",
+      "rationale": "Its general-purpose search engine has material AI capabilities, including vector search and support for retrieval-augmented generation."
+    },
+    "1267145484": {
+      "repository_id": 1267145484,
+      "full_name": "magnitudedev/magnitude",
+      "readme_sha": "4de19c4d7300fec2bef8406836f382df181be360",
+      "classified_on": "2026-12-08",
+      "ai_related": true,
+      "project_type": "Application",
+      "summary": "A local inference engine runs open models by distributing computation across GPU memory, system RAM, and SSD storage.",
+      "rationale": "Running AI models locally is the core purpose of the application."
+    },
+    "997390194": {
+      "repository_id": 997390194,
+      "full_name": "BitterSecurity/Decepticon",
+      "readme_sha": "4e56db866670f0dde7967327435d98a6f1e484bc",
+      "classified_on": "2026-12-08",
+      "ai_related": true,
+      "project_type": "Application",
+      "summary": "An autonomous red-team agent uses language models and security tools to support penetration testing and security investigations.",
+      "rationale": "The repository’s primary product is an AI agent for red-team security work."
     }
   }
 }

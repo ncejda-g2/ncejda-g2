@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-12-08",
+  "template_id": "expanding_brain",
+  "template_filter": "meme",
+  "voice_label": "absurd",
+  "fields": {
+    "panel1_caption": "count coral diseases by hand between power outages",
+    "panel2_caption": "build a coral-health tracker with AI",
+    "panel3_caption": "ask Claude to run a GitHub disease model on GoPro footage",
+    "panel4_caption": "Claude is sworn in as reef epidemiologist by a coral polyp"
+  },
+  "narrative_summary": "Field conservationists go from counting sick coral to letting a coral polyp appoint Claude reef epidemiologist.",
+  "rationale": "Candidate 2 uses the story\u2019s concrete details\u2014Claude, the GitHub disease model, and GoPro footage\u2014then escalates to a clear absurd punchline: a coral polyp appointing Claude reef epidemiologist. The expanding-brain format supports that escalation better than the other entries\u2019 mostly direct contrasts.",
+  "image_filename": "comic_2026-12-08.png",
+  "story_title": "They are vibecoding in the field",
+  "story_url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+  "place": "at a data center that has just been declared a crime scene",
+  "hat_pair": [
+    "foam emergency brake handle worn as a hat with a red warning tag dangling from the brim",
+    "foam piggy bank worn as a helmet with a coin slot on the top"
+  ],
+  "no_news_mode": false
+}
