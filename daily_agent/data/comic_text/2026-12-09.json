@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-12-09",
+  "template_id": "anakin_padme",
+  "template_filter": "meme",
+  "voice_label": "escalation",
+  "fields": {
+    "panel1_dialog": "AI executives are asking Congress to regulate AI.",
+    "panel2_dialog": "The 635-point HN post calls it 'regulatory capture'...right?",
+    "panel4_dialog": "A moat, now federally certified...right?"
+  },
+  "narrative_summary": "An earnest call for AI regulation escalates into a government-certified moat, echoing the Hacker News post\u2019s warning about regulatory capture.",
+  "rationale": "Candidate 4 earns the highest score by turning the post\u2019s regulatory-capture warning into a clear escalation: the moat ends up federally certified. The Anakin/Padme format supports that repeated, increasingly uneasy reveal, and the joke stays clean.",
+  "image_filename": "comic_2026-12-09.png",
+  "story_title": "Why are we taking AI executives seriously?",
+  "story_url": "https://news.ycombinator.com/item?id=50822944",
+  "place": "inside a Wikipedia edit war",
+  "hat_pair": [
+    "foam typewriter hat with tiny keys across the brim and a paper scroll poking up from the top",
+    "foam police siren hat with a spinning red light on top"
+  ],
+  "no_news_mode": false
+}

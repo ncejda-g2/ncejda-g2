@@ -564,8 +564,8 @@
       "repository_id": 725205304,
       "full_name": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
-      "total_stars": 71182,
-      "last_full_featured": "2026-08-14"
+      "total_stars": 82790,
+      "last_full_featured": "2026-12-09"
     },
     "1188521544": {
       "repository_id": 1188521544,
@@ -1497,6 +1497,20 @@
       "url": "https://github.com/thesysdev/openui",
       "total_stars": 20276,
       "last_full_featured": "2026-12-07"
+    },
+    "1267145484": {
+      "repository_id": 1267145484,
+      "full_name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "total_stars": 14504,
+      "last_full_featured": "2026-12-09"
+    },
+    "997390194": {
+      "repository_id": 997390194,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "total_stars": 9735,
+      "last_full_featured": "2026-12-09"
     }
   }
 }

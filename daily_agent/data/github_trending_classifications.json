@@ -1453,12 +1453,12 @@
     "725205304": {
       "repository_id": 725205304,
       "full_name": "unslothai/unsloth",
-      "readme_sha": "f3c3d75f792593d23911c4eceb42942c4e554e27",
-      "classified_on": "2026-08-14",
+      "readme_sha": "1399db9020553ecff8beba42c7de64a19f2f59f5",
+      "classified_on": "2026-12-09",
       "ai_related": true,
       "project_type": "Application",
-      "summary": "Desktop application for running, training, and deploying large language and diffusion models locally.",
-      "rationale": "AI-focused application and framework; primary purpose is enabling users to run, fine-tune, and deploy multiple classes of AI models."
+      "summary": "Unsloth provides a desktop application for running, training, fine-tuning, and deploying language and diffusion models.",
+      "rationale": "AI model use and development are the central purpose of this application."
     },
     "275031765": {
       "repository_id": 275031765,
@@ -2503,12 +2503,12 @@
     "1164477708": {
       "repository_id": 1164477708,
       "full_name": "mksglu/context-mode",
-      "readme_sha": "b796169524473691594af24995d21ca94027f7c7",
-      "classified_on": "2026-10-12",
+      "readme_sha": "eba4e62f1c1240156790558ffa814233b3066307",
+      "classified_on": "2026-12-09",
       "ai_related": true,
-      "project_type": "Framework",
-      "summary": "MCP server optimizes context usage, preserves session memory, and routes tools across AI coding agent platforms.",
-      "rationale": "Its primary purpose is improving context management and tool routing for AI coding agents."
+      "project_type": "Application",
+      "summary": "Context Mode is a local plugin that indexes tool output and returns relevant excerpts to coding agents.",
+      "rationale": "The plugin is built specifically to manage AI coding agents’ context and tool output."
     },
     "150891532": {
       "repository_id": 150891532,
@@ -2612,13 +2612,13 @@
     },
     "1086419061": {
       "repository_id": 1086419061,
-      "full_name": "vectorize-io/hindsight",
-      "readme_sha": "50346aa10e74ac9ed3af6eebe525a748bb7ba6dc",
-      "classified_on": "2026-09-25",
+      "full_name": "hindsightai/hindsight",
+      "readme_sha": "48e80f6555f14ee798e0d82e46ab21ccf433ba87",
+      "classified_on": "2026-12-09",
       "ai_related": true,
-      "project_type": "Framework",
-      "summary": "Agent memory system providing learning-focused retention, recall, reflection, integrations, clients, and deployment options.",
-      "rationale": "The repository directly implements infrastructure for AI agents to retain knowledge and learn over time."
+      "project_type": "Library",
+      "summary": "Hindsight is an agent memory system for retaining, recalling, and reflecting on information over time.",
+      "rationale": "It is infrastructure specifically designed to improve AI agents’ long-term memory."
     },
     "790916393": {
       "repository_id": 790916393,
@@ -3723,22 +3723,22 @@
     "1267145484": {
       "repository_id": 1267145484,
       "full_name": "magnitudedev/magnitude",
-      "readme_sha": "4de19c4d7300fec2bef8406836f382df181be360",
-      "classified_on": "2026-12-08",
+      "readme_sha": "72212723149272a5b9505ad2085bf7abb7eaae53",
+      "classified_on": "2026-12-09",
       "ai_related": true,
       "project_type": "Application",
-      "summary": "A local inference engine runs open models by distributing computation across GPU memory, system RAM, and SSD storage.",
-      "rationale": "Running AI models locally is the core purpose of the application."
+      "summary": "Magnitude is a local inference engine that distributes open models across GPU, RAM, and SSD resources.",
+      "rationale": "Running and optimizing AI models locally is the repository’s primary product."
     },
     "997390194": {
       "repository_id": 997390194,
       "full_name": "BitterSecurity/Decepticon",
-      "readme_sha": "4e56db866670f0dde7967327435d98a6f1e484bc",
-      "classified_on": "2026-12-08",
+      "readme_sha": "fa62db1fd2b3a7f7f29e9110c7ac50f7d4e18b76",
+      "classified_on": "2026-12-09",
       "ai_related": true,
       "project_type": "Application",
-      "summary": "An autonomous red-team agent uses language models and security tools to support penetration testing and security investigations.",
-      "rationale": "The repository’s primary product is an AI agent for red-team security work."
+      "summary": "Decepticon is an autonomous red-team agent combining LLM-driven workflows with cybersecurity tools and a self-hosted workspace.",
+      "rationale": "Its core product is an AI agent for red-team security operations."
     }
   }
 }
