@@ -1863,12 +1863,12 @@
     "1024554267": {
       "repository_id": 1024554267,
       "full_name": "NousResearch/hermes-agent",
-      "readme_sha": "c05112266746ff99a3326a62c38c33fbc08ecd23",
-      "classified_on": "2026-09-04",
+      "readme_sha": "0bb5282dcf5b0daa162a5d843782eb39e5da0499",
+      "classified_on": "2026-12-10",
       "ai_related": true,
-      "project_type": "CLI",
-      "summary": "A self-improving AI agent offering conversations, tools, memory, automation, delegation, and multiple deployment backends.",
-      "rationale": "AI agents and language-model interactions are the repository’s central product, including tools, memory, and model integrations."
+      "project_type": "Application",
+      "summary": "Hermes Agent is a self-improving AI assistant that operates through terminals and messaging platforms using configurable language models.",
+      "rationale": "Its primary product is an autonomous AI agent with model integrations, memory, and tool-use capabilities."
     },
     "1186805550": {
       "repository_id": 1186805550,
@@ -2503,12 +2503,12 @@
     "1164477708": {
       "repository_id": 1164477708,
       "full_name": "mksglu/context-mode",
-      "readme_sha": "eba4e62f1c1240156790558ffa814233b3066307",
-      "classified_on": "2026-12-09",
+      "readme_sha": "6acebb7a998bc9d2f4259aa9c6152ee1127237f1",
+      "classified_on": "2026-12-10",
       "ai_related": true,
-      "project_type": "Application",
-      "summary": "Context Mode is a local plugin that indexes tool output and returns relevant excerpts to coding agents.",
-      "rationale": "The plugin is built specifically to manage AI coding agents’ context and tool output."
+      "project_type": "Library",
+      "summary": "Context Mode is a local plugin that filters coding-agent tool output and provides searchable context through sandboxing and SQLite.",
+      "rationale": "It directly improves AI coding agents by managing their context windows and indexing their tool output."
     },
     "150891532": {
       "repository_id": 150891532,
@@ -2613,12 +2613,12 @@
     "1086419061": {
       "repository_id": 1086419061,
       "full_name": "hindsightai/hindsight",
-      "readme_sha": "48e80f6555f14ee798e0d82e46ab21ccf433ba87",
-      "classified_on": "2026-12-09",
+      "readme_sha": "2f7a33856ca20af2883c34090ba591b0c9169352",
+      "classified_on": "2026-12-10",
       "ai_related": true,
       "project_type": "Library",
-      "summary": "Hindsight is an agent memory system for retaining, recalling, and reflecting on information over time.",
-      "rationale": "It is infrastructure specifically designed to improve AI agents’ long-term memory."
+      "summary": "Hindsight is an agent memory system that helps AI applications retain, retrieve, and reflect on information over time.",
+      "rationale": "It provides memory infrastructure and clients specifically for building learning, long-term-memory AI agents."
     },
     "790916393": {
       "repository_id": 790916393,
@@ -3739,6 +3739,26 @@
       "project_type": "Application",
       "summary": "Decepticon is an autonomous red-team agent combining LLM-driven workflows with cybersecurity tools and a self-hosted workspace.",
       "rationale": "Its core product is an AI agent for red-team security operations."
+    },
+    "575321313": {
+      "repository_id": 575321313,
+      "full_name": "langbot-app/LangBot",
+      "readme_sha": "70e7c03d672a941aa662cec82871b684497d6dc7",
+      "classified_on": "2026-12-10",
+      "ai_related": true,
+      "project_type": "Application",
+      "summary": "LangBot brings configurable AI agents, knowledge bases, and automated workflows into popular messaging platforms for teams and communities.",
+      "rationale": "Its primary product is a multi-platform chatbot and workflow application built around AI agents and language models."
+    },
+    "1091890109": {
+      "repository_id": 1091890109,
+      "full_name": "forcedotcom/sf-skills",
+      "readme_sha": "6e20479df90b7b06abe99de3829cfd0e01e73da1",
+      "classified_on": "2026-12-10",
+      "ai_related": true,
+      "project_type": "Collection",
+      "summary": "Salesforce Skills and Plugins provides agent workflows, plugins, and sample applications for building and developing on Salesforce.",
+      "rationale": "The repository is explicitly a curated collection of AI agent skills and plugins for Salesforce development."
     }
   }
 }

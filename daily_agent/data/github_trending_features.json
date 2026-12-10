@@ -1145,8 +1145,8 @@
       "repository_id": 1164477708,
       "full_name": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
-      "total_stars": 26846,
-      "last_full_featured": "2026-10-12"
+      "total_stars": 35804,
+      "last_full_featured": "2026-12-10"
     },
     "701547123": {
       "repository_id": 701547123,
@@ -1511,6 +1511,20 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "total_stars": 9735,
       "last_full_featured": "2026-12-09"
+    },
+    "575321313": {
+      "repository_id": 575321313,
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "total_stars": 21595,
+      "last_full_featured": "2026-12-10"
+    },
+    "1091890109": {
+      "repository_id": 1091890109,
+      "full_name": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "total_stars": 1314,
+      "last_full_featured": "2026-12-10"
     }
   }
 }

@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-12-10",
+  "template_id": "one_does_not_simply",
+  "template_filter": "meme",
+  "voice_label": "absurd",
+  "fields": {
+    "caption_bottom": "Make five Google WiFi pucks confess via a $7.32 SuzyQ UART s\u00e9ance"
+  },
+  "narrative_summary": "The supposedly bricked pucks get treated like haunted witnesses, with a $7.32 cable as the s\u00e9ance medium instead of an SPI programmer.",
+  "rationale": "Candidate 2 turns the specific $7.32 SuzyQ/UART detail into a s\u00e9ance, a fresher comic frame than the other entries\u2019 straightforward bargain-versus-programmer comparison. The template fit is slightly imperfect, but the closing \u201cs\u00e9ance\u201d gives it a clean, memorable punch.",
+  "image_filename": "comic_2026-12-10.png",
+  "story_title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+  "story_url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+  "place": "a haunted castle",
+  "hat_pair": [
+    "rubber chicken worn beak-forward as a novelty hat",
+    "foam birthday cake hat with lit candles and tiny plastic sprinkles raining off the sides"
+  ],
+  "no_news_mode": false
+}
