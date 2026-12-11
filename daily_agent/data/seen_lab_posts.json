@@ -1,7 +1,5 @@
 {
   "posts": {
-    "https://www.anthropic.com/news/roadshow-launch": "2026-11-10",
-    "https://www.anthropic.com/research/claude-electronics-design": "2026-11-10",
     "https://x.ai/news/grok-bot-1-0": "2026-11-12",
     "https://www.anthropic.com/research/building-strong-safety-evaluations": "2026-11-14",
     "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines": "2026-11-17",
@@ -75,6 +73,8 @@
     "https://www.anthropic.com/research/social-science-rct": "2026-12-08",
     "https://www.anthropic.com/research/multi-agent-governance": "2026-12-09",
     "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data": "2026-12-09",
-    "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models": "2026-12-09"
+    "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models": "2026-12-09",
+    "https://www.anthropic.com/news/risk-report-updates": "2026-12-11",
+    "https://www.anthropic.com/research/acceleration-in-ai-capabilities": "2026-12-11"
   }
 }

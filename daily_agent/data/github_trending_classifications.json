@@ -313,12 +313,12 @@
     "1130564872": {
       "repository_id": 1130564872,
       "full_name": "koala73/worldmonitor",
-      "readme_sha": "31231a2a0e798f8f55cac0f6f120fc3384049136",
-      "classified_on": "2026-07-22",
+      "readme_sha": "31f6b899f0e05caaeea2d0d59db8290291a64b51",
+      "classified_on": "2026-12-11",
       "ai_related": true,
       "project_type": "Application",
-      "summary": "AI-powered global intelligence dashboard synthesizing news and geopolitical data into real-time situational awareness briefs.",
-      "rationale": "Dashboard's core intelligence synthesis and analysis depend on AI to aggregate and synthesize 500+ news feeds into structured geopolitical insights; AI is material to primary product function."
+      "summary": "A real-time global intelligence dashboard combines geopolitical monitoring, news aggregation, infrastructure tracking, and synthesized briefings.",
+      "rationale": "AI synthesis is a material feature of its news aggregation, and the repository also supports local AI."
     },
     "1217522067": {
       "repository_id": 1217522067,
@@ -2333,12 +2333,12 @@
     "1273427276": {
       "repository_id": 1273427276,
       "full_name": "cloudflare/security-audit-skill",
-      "readme_sha": "c80305c88cd5087db37f76a0d230c1fc092c864c",
-      "classified_on": "2026-11-06",
+      "readme_sha": "fb9ea87ae968976196ec24a0a4ac06a9f2eb2c2d",
+      "classified_on": "2026-12-11",
       "ai_related": true,
       "project_type": "Collection",
-      "summary": "A coding-agent skill orchestrates multi-phase security audits, validation, structured findings, and machine-readable reporting workflows.",
-      "rationale": "This repository is explicitly an AI coding-agent skill, with workflows and hunting guidance designed for agent-assisted security auditing."
+      "summary": "A coding-agent skill guides multi-phase codebase security audits and produces independently checked, machine-readable findings.",
+      "rationale": "It is explicitly designed as a skill for AI coding agents, with workflows using multiple agents to audit code."
     },
     "1276665883": {
       "repository_id": 1276665883,
@@ -2614,7 +2614,7 @@
       "repository_id": 1086419061,
       "full_name": "hindsightai/hindsight",
       "readme_sha": "2f7a33856ca20af2883c34090ba591b0c9169352",
-      "classified_on": "2026-12-10",
+      "classified_on": "2026-12-11",
       "ai_related": true,
       "project_type": "Library",
       "summary": "Hindsight is an agent memory system that helps AI applications retain, retrieve, and reflect on information over time.",
@@ -3759,6 +3759,26 @@
       "project_type": "Collection",
       "summary": "Salesforce Skills and Plugins provides agent workflows, plugins, and sample applications for building and developing on Salesforce.",
       "rationale": "The repository is explicitly a curated collection of AI agent skills and plugins for Salesforce development."
+    },
+    "1202599845": {
+      "repository_id": 1202599845,
+      "full_name": "KKKKhazix/khazix-skills",
+      "readme_sha": "afe3f5639c7eea67b717288f53d4bc5d6ecec7d2",
+      "classified_on": "2026-12-11",
+      "ai_related": true,
+      "project_type": "Collection",
+      "summary": "A collection of seven reusable AI-agent skills for collaboration, goal setting, storage analysis, research, and writing.",
+      "rationale": "The repository is expressly organized around skills for AI agents, including multi-model collaboration and AI-assisted workflows."
+    },
+    "1256070689": {
+      "repository_id": 1256070689,
+      "full_name": "MiniMax-AI/minimax-code",
+      "readme_sha": "3f6210bf09dda4d493c8fc1d249987ffbfc5ef6b",
+      "classified_on": "2026-12-11",
+      "ai_related": true,
+      "project_type": "Application",
+      "summary": "An open-source coding-agent runtime provides terminal tools, SDKs, editor integration, and coordinated multi-agent workflows.",
+      "rationale": "Its primary product is an agentic coding harness and runtime that uses AI models to perform software development tasks."
     }
   }
 }
