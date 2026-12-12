@@ -1864,7 +1864,7 @@
       "repository_id": 1024554267,
       "full_name": "NousResearch/hermes-agent",
       "readme_sha": "0bb5282dcf5b0daa162a5d843782eb39e5da0499",
-      "classified_on": "2026-12-10",
+      "classified_on": "2026-12-12",
       "ai_related": true,
       "project_type": "Application",
       "summary": "Hermes Agent is a self-improving AI assistant that operates through terminals and messaging platforms using configurable language models.",
@@ -3053,12 +3053,12 @@
     "1336502227": {
       "repository_id": 1336502227,
       "full_name": "CopilotKit/OpenBot",
-      "readme_sha": "2089d7b5c93654ce28606de145a5386a9e48bc18",
-      "classified_on": "2026-11-12",
+      "readme_sha": "74f08c649b4b2023f010d906c2b8d910c7310316",
+      "classified_on": "2026-12-12",
       "ai_related": true,
       "project_type": "Application",
-      "summary": "Self-hostable workspace for AI coworkers with models, agents, computers, tools, approvals, and enterprise governance.",
-      "rationale": "AI agents and governed agent workspaces are the repository’s central product and organizing subject."
+      "summary": "A self-hostable workspace for AI coworkers, connecting models, agents, tools, and team governance across platforms.",
+      "rationale": "AI agents and model integrations are the core purpose of this workspace."
     },
     "1226205410": {
       "repository_id": 1226205410,
@@ -3779,6 +3779,36 @@
       "project_type": "Application",
       "summary": "An open-source coding-agent runtime provides terminal tools, SDKs, editor integration, and coordinated multi-agent workflows.",
       "rationale": "Its primary product is an agentic coding harness and runtime that uses AI models to perform software development tasks."
+    },
+    "505576546": {
+      "repository_id": 505576546,
+      "full_name": "zed-industries/gpui",
+      "readme_sha": "b54ace922d5e809edaf399a3d502019758db4be1",
+      "classified_on": "2026-12-12",
+      "ai_related": false,
+      "project_type": "Framework",
+      "summary": "A GPU-accelerated Rust UI framework for building cross-platform desktop and browser interfaces.",
+      "rationale": "Its primary purpose is general-purpose interface development; AI is not a material focus."
+    },
+    "1410961834": {
+      "repository_id": 1410961834,
+      "full_name": "BaaRai/ARTEX",
+      "readme_sha": "24d499c575526e23939e5c47afabca907a2bebb1",
+      "classified_on": "2026-12-12",
+      "ai_related": true,
+      "project_type": "Application",
+      "summary": "A self-hosted, LLM-driven penetration testing platform that coordinates autonomous agents and records evidence-backed security findings.",
+      "rationale": "LLM-driven autonomous agents are central to its penetration-testing product."
+    },
+    "897335799": {
+      "repository_id": 897335799,
+      "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "readme_sha": "8e4cc222fd2d3bda512d8b53c247f3ac87eb168c",
+      "classified_on": "2026-12-12",
+      "ai_related": false,
+      "project_type": "Application",
+      "summary": "An offline build planner for Path of Exile 2 with character calculations, skill planning, and item tools.",
+      "rationale": "The application focuses on game character planning and calculations, with no material AI focus."
     }
   }
 }

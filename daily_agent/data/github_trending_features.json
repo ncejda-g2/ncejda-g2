@@ -746,8 +746,8 @@
       "repository_id": 1024554267,
       "full_name": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "total_stars": 241135,
-      "last_full_featured": "2026-09-04"
+      "total_stars": 271048,
+      "last_full_featured": "2026-12-12"
     },
     "1203670949": {
       "repository_id": 1203670949,
@@ -1243,8 +1243,8 @@
       "repository_id": 1336502227,
       "full_name": "CopilotKit/OpenBot",
       "url": "https://github.com/CopilotKit/OpenBot",
-      "total_stars": 8442,
-      "last_full_featured": "2026-10-30"
+      "total_stars": 15468,
+      "last_full_featured": "2026-12-12"
     },
     "1106846196": {
       "repository_id": 1106846196,
@@ -1532,6 +1532,13 @@
       "url": "https://github.com/KKKKhazix/khazix-skills",
       "total_stars": 23435,
       "last_full_featured": "2026-12-11"
+    },
+    "1410961834": {
+      "repository_id": 1410961834,
+      "full_name": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "total_stars": 38988,
+      "last_full_featured": "2026-12-12"
     }
   }
 }
