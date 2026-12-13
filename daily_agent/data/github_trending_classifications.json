@@ -404,11 +404,11 @@
       "repository_id": 1011567289,
       "full_name": "shiyu-coder/Kronos",
       "readme_sha": "faffa1578cf0172f6b88f5db8a9b1205668ffef1",
-      "classified_on": "2026-11-01",
+      "classified_on": "2026-12-13",
       "ai_related": true,
       "project_type": "Model",
-      "summary": "An open-source foundation model that forecasts financial market candlestick sequences from historical trading data.",
-      "rationale": "The repository develops and distributes specialized decoder-only foundation models and tokenizers for financial time-series forecasting."
+      "summary": "A family of foundation models trained on financial-market candlestick sequences for forecasting and quantitative tasks.",
+      "rationale": "The repository releases pretrained models and a tokenizer designed specifically for financial-market data."
     },
     "1078079172": {
       "repository_id": 1078079172,
@@ -2043,12 +2043,12 @@
     "1266797999": {
       "repository_id": 1266797999,
       "full_name": "DietrichGebert/ponytail",
-      "readme_sha": "79529b3c536ff31540714deb0ebcd32f24ae6ef9",
-      "classified_on": "2026-10-21",
+      "readme_sha": "98890af2ef3d2bc9e960219dd826afaee3aaaddb",
+      "classified_on": "2026-12-13",
       "ai_related": true,
-      "project_type": "Framework",
-      "summary": "An AI coding-agent skill that encourages minimal implementations while preserving validation, security, testing, and accessibility.",
-      "rationale": "The repository directly modifies AI coding-agent behavior through an agent skill and review workflow."
+      "project_type": "Collection",
+      "summary": "An agent skill and plugin that guides coding agents toward concise, validated, maintainable implementations and code reviews.",
+      "rationale": "Its primary purpose is shaping AI coding agents through reusable skills and prompts."
     },
     "1178737655": {
       "repository_id": 1178737655,
@@ -2313,12 +2313,12 @@
     "1158588224": {
       "repository_id": 1158588224,
       "full_name": "AlexsJones/llmfit",
-      "readme_sha": "5ec32d944447cdeda3e1098b11bc90da9a5843ef",
-      "classified_on": "2026-09-11",
+      "readme_sha": "2b25e52cffb1b199fbd7b51027024016e3f9f9e1",
+      "classified_on": "2026-12-13",
       "ai_related": true,
       "project_type": "CLI",
-      "summary": "Rust terminal tool that recommends compatible language models by analyzing hardware, quantization, performance, and runtime providers.",
-      "rationale": "The repository directly organizes and evaluates large language models for local deployment based on system capabilities."
+      "summary": "A terminal and web tool that matches open-source language models to available hardware and estimates their performance.",
+      "rationale": "The tool is specifically organized around selecting and deploying language models on local or clustered hardware."
     },
     "907604175": {
       "repository_id": 907604175,
@@ -3809,6 +3809,26 @@
       "project_type": "Application",
       "summary": "An offline build planner for Path of Exile 2 with character calculations, skill planning, and item tools.",
       "rationale": "The application focuses on game character planning and calculations, with no material AI focus."
+    },
+    "1413906275": {
+      "repository_id": 1413906275,
+      "full_name": "twobirdsfly/Hentai-Park",
+      "readme_sha": "1bfe9e72d8221c763c57434d028f6be57ec06a08",
+      "classified_on": "2026-12-13",
+      "ai_related": false,
+      "project_type": "Application",
+      "summary": "A cross-platform adult-media client for searching, reading, watching, organizing, and downloading content from third-party sites.",
+      "rationale": "The core product aggregates and manages adult media; AI service connections are ancillary features, not its organizing purpose."
+    },
+    "1065059442": {
+      "repository_id": 1065059442,
+      "full_name": "KeygraphHQ/shannon",
+      "readme_sha": "3dae7f76b2dcf4d06b20f471b6463536d71873e0",
+      "classified_on": "2026-12-13",
+      "ai_related": true,
+      "project_type": "CLI",
+      "summary": "An autonomous AI penetration-testing agent that analyzes application source code and verifies vulnerabilities through live exploitation.",
+      "rationale": "AI is central to its security-testing agent, which identifies attack paths and tests them against running applications."
     }
   }
 }

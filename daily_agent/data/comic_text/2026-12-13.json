@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-12-13",
+  "template_id": "trade_offer",
+  "template_filter": "meme",
+  "voice_label": "escalation",
+  "fields": {
+    "i_receive": "144 km\u00b2 of Kudowa-Zdr\u00f3j, including the grandparents\u2019 route",
+    "you_receive": "about $100 of Codex and a refurbished 10-year-old Echo Dot"
+  },
+  "narrative_summary": "A tiny budget and a decade-old speaker somehow buy one person a hometown-sized open world.",
+  "rationale": "The Trade Offer format makes the story\u2019s wildly lopsided exchange the joke: a whole 144 km\u00b2 hometown, down to the grandparents\u2019 route, for $100 of Codex and an old Echo Dot. It\u2019s more specific and lands harder than the Drake pitches, which mostly restate the low-budget-versus-studio contrast.",
+  "image_filename": "comic_2026-12-13.png",
+  "story_title": "I turned my hometown into a 144 km\u00b2 open world by talking to an old Echo Dot",
+  "story_url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+  "place": "at a Michelin-starred restaurant where the robot chef is having an existential crisis",
+  "hat_pair": [
+    "foam coffee cup hat with a plastic straw poking out the top",
+    "graduation mortarboard"
+  ],
+  "no_news_mode": false
+}

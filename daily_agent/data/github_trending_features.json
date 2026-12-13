@@ -879,8 +879,8 @@
       "repository_id": 1266797999,
       "full_name": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "total_stars": 170534,
-      "last_full_featured": "2026-10-21"
+      "total_stars": 211717,
+      "last_full_featured": "2026-12-13"
     },
     "1103643573": {
       "repository_id": 1103643573,
@@ -914,8 +914,8 @@
       "repository_id": 1158588224,
       "full_name": "AlexsJones/llmfit",
       "url": "https://github.com/AlexsJones/llmfit",
-      "total_stars": 35945,
-      "last_full_featured": "2026-09-11"
+      "total_stars": 40112,
+      "last_full_featured": "2026-12-13"
     },
     "1273427276": {
       "repository_id": 1273427276,
@@ -1539,6 +1539,13 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "total_stars": 38988,
       "last_full_featured": "2026-12-12"
+    },
+    "1065059442": {
+      "repository_id": 1065059442,
+      "full_name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "total_stars": 53300,
+      "last_full_featured": "2026-12-13"
     }
   }
 }
