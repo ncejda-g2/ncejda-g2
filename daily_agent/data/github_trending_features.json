@@ -886,8 +886,8 @@
       "repository_id": 1103643573,
       "full_name": "openai/skills",
       "url": "https://github.com/openai/skills",
-      "total_stars": 25771,
-      "last_full_featured": "2026-09-07"
+      "total_stars": 29819,
+      "last_full_featured": "2026-12-14"
     },
     "975734319": {
       "repository_id": 975734319,
@@ -1124,8 +1124,8 @@
       "repository_id": 1177402105,
       "full_name": "heygen-com/hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
-      "total_stars": 60068,
-      "last_full_featured": "2026-10-10"
+      "total_stars": 103948,
+      "last_full_featured": "2026-12-14"
     },
     "1277471539": {
       "repository_id": 1277471539,
@@ -1546,6 +1546,13 @@
       "url": "https://github.com/KeygraphHQ/shannon",
       "total_stars": 53300,
       "last_full_featured": "2026-12-13"
+    },
+    "799527113": {
+      "repository_id": 799527113,
+      "full_name": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "total_stars": 4901,
+      "last_full_featured": "2026-12-14"
     }
   }
 }

@@ -1833,12 +1833,12 @@
     "1144520675": {
       "repository_id": 1144520675,
       "full_name": "Alishahryar1/free-claude-code",
-      "readme_sha": "306bc21514c7ed9cc46c0997d915369eac48e21a",
-      "classified_on": "2026-11-12",
+      "readme_sha": "a5c69dc46a4a9bb5891c741ad4e7db64405859a1",
+      "classified_on": "2026-12-14",
       "ai_related": true,
-      "project_type": "CLI",
-      "summary": "Open-source proxy and interface routing coding agents across numerous AI model providers and client environments.",
-      "rationale": "The project directly manages AI coding harnesses, model providers, streaming, tool use, and fallback routing."
+      "project_type": "Application",
+      "summary": "A model-routing application that connects coding agents to models and providers through compatible APIs.",
+      "rationale": "The application directly routes AI coding harnesses to AI models from multiple providers."
     },
     "1185389803": {
       "repository_id": 1185389803,
@@ -2254,11 +2254,11 @@
       "repository_id": 1103643573,
       "full_name": "openai/skills",
       "readme_sha": "c205d307226b98189c28cbcce6ff792cbb7b2d05",
-      "classified_on": "2026-09-07",
+      "classified_on": "2026-12-14",
       "ai_related": true,
       "project_type": "Collection",
-      "summary": "A catalog of reusable agent skills that package capabilities for OpenAI Codex and compatible AI agents.",
-      "rationale": "The repository is specifically organized around discovering, distributing, and using skills with Codex agents."
+      "summary": "A catalog of reusable agent skills that package instructions, scripts, and resources for Codex tasks.",
+      "rationale": "Its explicit purpose is cataloging capabilities for an AI coding agent, making AI central to its scope."
     },
     "975734319": {
       "repository_id": 975734319,
@@ -2843,12 +2843,12 @@
     "1177402105": {
       "repository_id": 1177402105,
       "full_name": "heygen-com/hyperframes",
-      "readme_sha": "4529ffdda7076e54a94d380009d3cd5be6cff30d",
-      "classified_on": "2026-10-10",
+      "readme_sha": "bbc3fff86abd69c2cde7e4256b9e8a8eb141a609",
+      "classified_on": "2026-12-14",
       "ai_related": true,
       "project_type": "Framework",
-      "summary": "An open-source framework turning HTML, media, and animations into deterministic videos for agents and developers.",
-      "rationale": "The framework explicitly supports AI coding agents, agent skills, and automated video creation workflows."
+      "summary": "An AI video editor and framework that turns HTML, media, and animations into editable rendered videos.",
+      "rationale": "AI-powered video creation and editing are central to the repository’s stated product, with agent-driven workflows and a rendering framework."
     },
     "65600975": {
       "repository_id": 65600975,
@@ -3829,6 +3829,26 @@
       "project_type": "CLI",
       "summary": "An autonomous AI penetration-testing agent that analyzes application source code and verifies vulnerabilities through live exploitation.",
       "rationale": "AI is central to its security-testing agent, which identifies attack paths and tests them against running applications."
+    },
+    "799527113": {
+      "repository_id": 799527113,
+      "full_name": "abhinavxd/libredesk",
+      "readme_sha": "62141b5bf6ab80d58eba9a952d1099036d0b6066",
+      "classified_on": "2026-12-14",
+      "ai_related": true,
+      "project_type": "Application",
+      "summary": "A self-hosted customer support platform offering shared inboxes, knowledge bases, and AI-assisted response features.",
+      "rationale": "The support application includes a knowledge-base-powered AI assistant and an agent copilot as product features."
+    },
+    "1403446451": {
+      "repository_id": 1403446451,
+      "full_name": "horizon-rust/horizon",
+      "readme_sha": "54b9be4fb15c25cf19dfa7eb88bb84805728c40a",
+      "classified_on": "2026-12-14",
+      "ai_related": false,
+      "project_type": "Application",
+      "summary": "A Rust reimplementation of Minecraft with multiplayer, mod support, and native desktop clients.",
+      "rationale": "The repository is a game reimplementation; the supplied metadata does not indicate a material AI focus."
     }
   }
 }

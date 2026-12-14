@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-12-14",
+  "template_id": "classic_6_panel",
+  "template_filter": "classic",
+  "voice_label": "escalation",
+  "fields": {
+    "adjective_first": "incredulous",
+    "adjective_second": "sweaty",
+    "narrative_intro": "*An incredulous person and a sweaty person discuss Google's Antigravity log bug at an airport gate.*",
+    "panel1": "[setup]\nINCREDULOUS PERSON: \"Google Antigravity's background log is only 25 MB.\"\nSWEATY PERSON: \"Our flight's only six hours late. Both seem manageable.\"",
+    "panel2": "[build]\nSWEATY PERSON: \"It rewrites all 25 MB each second: 287 GB in 3.5 hours.\"",
+    "panel3": "[pivot]\nINCREDULOUS PERSON: \"LogProgress uses O_TRUNC: erase, rewrite.\"\nSWEATY PERSON: \"AppendFile already exists. This shipped 1.5.11 through 1.5.30.\"",
+    "panel4": "[silent reaction]\n[Visual: They stare as an airport printer spits out the same 25 MB boarding pass every second; the departure board still reads DELAYED 6 HOURS.]",
+    "panel5": "[punch]\nSWEATY PERSON: \"JanYork's SSD lost 79.17 TB in 558 hours\u20145% of its life.\"\nINCREDULOUS PERSON: \"We've only rewritten DELAYED SIX HOURS all afternoon.\"",
+    "panel6": "[button]\nSWEATY PERSON: \"AppendFile's boarding. Finally, something here can add a line.\"\n[Visual: An AppendFile placard joins the boarding line; behind it, the printer replaces the same DELAYED SIX HOURS slip again.]"
+  },
+  "narrative_summary": "At a six-hour-delayed gate, Antigravity's destructive log rewrite turns the ignored AppendFile method into the only thing that can actually add a line.",
+  "rationale": "Candidate 4 makes the bug\u2019s repeated full-file rewrite visible in the printer gag, then lands the specific \u201cadd a line\u201d payoff through AppendFile. Its closing beat advances the airport metaphor instead of merely repeating the stats.",
+  "image_filename": "comic_2026-12-14.png",
+  "story_title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+  "story_url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+  "place": "at an airport gate where the flight has been delayed 6 hours",
+  "hat_pair": [
+    "foam stack of pancakes worn as a tall teetering hat",
+    "astronaut helmet with a bobblehead glued to the visor"
+  ],
+  "no_news_mode": false
+}

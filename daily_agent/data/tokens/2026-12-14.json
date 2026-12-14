@@ -1,0 +1,354 @@
+{
+  "date": "2026-12-14",
+  "model": "mixed",
+  "attempts": 1,
+  "total_cost_usd": 0.18811,
+  "cost_reported_calls": 12,
+  "total_duration_ms": 280892,
+  "total_turns": 13,
+  "anthropic_usage": {
+    "input_tokens": 35597,
+    "output_tokens": 35735,
+    "cache_creation_input_tokens": 13938,
+    "cache_read_input_tokens": 25097
+  },
+  "anthropic_total_tokens": 110367,
+  "llm_calls": [
+    {
+      "phase": "source_classification",
+      "model": "openai/gpt-5.6-luna",
+      "attempt": 1,
+      "input_tokens": 10983,
+      "output_tokens": 1795,
+      "total_tokens": 12778,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "reasoning_tokens": 1471,
+      "cost_usd": 0.0022703,
+      "duration_ms": 14077,
+      "raw_usage": {
+        "completion_tokens": 1795,
+        "prompt_tokens": 10983,
+        "total_tokens": 12778,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1471,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 10980,
+          "cache_creation_tokens": 10980
+        }
+      }
+    },
+    {
+      "phase": "editorial_selection",
+      "model": "openai/gpt-5.6-luna",
+      "attempt": 1,
+      "input_tokens": 3775,
+      "output_tokens": 2645,
+      "total_tokens": 6420,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "reasoning_tokens": 2271,
+      "cost_usd": 0.0017943,
+      "duration_ms": 18538,
+      "raw_usage": {
+        "completion_tokens": 2645,
+        "prompt_tokens": 3775,
+        "total_tokens": 6420,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 2271,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 3772,
+          "cache_creation_tokens": 3772
+        }
+      }
+    },
+    {
+      "phase": "trending_classification",
+      "model": "openai/gpt-5.6-luna",
+      "attempt": 1,
+      "input_tokens": 9141,
+      "output_tokens": 337,
+      "total_tokens": 9478,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "reasoning_tokens": 0,
+      "cost_usd": 0.00131105,
+      "duration_ms": 4124,
+      "raw_usage": {
+        "completion_tokens": 337,
+        "prompt_tokens": 9141,
+        "total_tokens": 9478,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 9138,
+          "cache_creation_tokens": 9138
+        }
+      }
+    },
+    {
+      "phase": "trending_reactions",
+      "model": "openai/gpt-5.6-luna",
+      "attempt": 1,
+      "input_tokens": 1602,
+      "output_tokens": 59,
+      "total_tokens": 1661,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "reasoning_tokens": 0,
+      "cost_usd": 0.00022967499999999999,
+      "duration_ms": 1165,
+      "raw_usage": {
+        "completion_tokens": 59,
+        "prompt_tokens": 1602,
+        "total_tokens": 1661,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 1599,
+          "cache_creation_tokens": 1599
+        }
+      }
+    },
+    {
+      "phase": "comic_generator_deadpan",
+      "model": "openai/gpt-5.6-luna",
+      "attempt": 1,
+      "input_tokens": 1487,
+      "output_tokens": 2989,
+      "total_tokens": 4476,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "reasoning_tokens": 2571,
+      "cost_usd": 0.0016803,
+      "duration_ms": 19324,
+      "raw_usage": {
+        "completion_tokens": 2989,
+        "prompt_tokens": 1487,
+        "total_tokens": 4476,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 2571,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 1484,
+          "cache_creation_tokens": 1484
+        }
+      }
+    },
+    {
+      "phase": "comic_generator_specific",
+      "model": "openai/gpt-5.6-luna",
+      "attempt": 1,
+      "input_tokens": 1492,
+      "output_tokens": 5250,
+      "total_tokens": 6742,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "reasoning_tokens": 4781,
+      "cost_usd": 0.0028114249999999998,
+      "duration_ms": 35194,
+      "raw_usage": {
+        "completion_tokens": 5250,
+        "prompt_tokens": 1492,
+        "total_tokens": 6742,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 4781,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 1489,
+          "cache_creation_tokens": 1489
+        }
+      }
+    },
+    {
+      "phase": "comic_generator_absurd",
+      "model": "openai/gpt-5.6-luna",
+      "attempt": 1,
+      "input_tokens": 1484,
+      "output_tokens": 5982,
+      "total_tokens": 7466,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "reasoning_tokens": 5570,
+      "cost_usd": 0.0031764249999999996,
+      "duration_ms": 40434,
+      "raw_usage": {
+        "completion_tokens": 5982,
+        "prompt_tokens": 1484,
+        "total_tokens": 7466,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 5570,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 1481,
+          "cache_creation_tokens": 1481
+        }
+      }
+    },
+    {
+      "phase": "comic_generator_sight_gag",
+      "model": "openai/gpt-5.6-luna",
+      "attempt": 1,
+      "input_tokens": 1479,
+      "output_tokens": 7620,
+      "total_tokens": 9099,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "reasoning_tokens": 7169,
+      "cost_usd": 0.0039948,
+      "duration_ms": 50811,
+      "raw_usage": {
+        "completion_tokens": 7620,
+        "prompt_tokens": 1479,
+        "total_tokens": 9099,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 7169,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 1476,
+          "cache_creation_tokens": 1476
+        }
+      }
+    },
+    {
+      "phase": "comic_generator_escalation",
+      "model": "openai/gpt-5.6-luna",
+      "attempt": 1,
+      "input_tokens": 1474,
+      "output_tokens": 7589,
+      "total_tokens": 9063,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "reasoning_tokens": 7109,
+      "cost_usd": 0.003978675,
+      "duration_ms": 51993,
+      "raw_usage": {
+        "completion_tokens": 7589,
+        "prompt_tokens": 1474,
+        "total_tokens": 9063,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 7109,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 1471,
+          "cache_creation_tokens": 1471
+        }
+      }
+    },
+    {
+      "phase": "comic_critic",
+      "model": "openai/gpt-5.6-luna",
+      "attempt": 1,
+      "input_tokens": 2673,
+      "output_tokens": 894,
+      "total_tokens": 3567,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "reasoning_tokens": 645,
+      "cost_usd": 0.0007810499999999999,
+      "duration_ms": 9621,
+      "raw_usage": {
+        "completion_tokens": 894,
+        "prompt_tokens": 2673,
+        "total_tokens": 3567,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 645,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 2670,
+          "cache_creation_tokens": 2670
+        }
+      }
+    }
+  ],
+  "fallback_agent_usage": {
+    "input_tokens": 7,
+    "cache_creation_input_tokens": 13938,
+    "cache_read_input_tokens": 25097,
+    "output_tokens": 575
+  },
+  "article_extraction": {
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+    "method": "beautifulsoup-body",
+    "quality_ok": false,
+    "quality_reason": "only 210 characters",
+    "characters": 210,
+    "http_status": 200
+  },
+  "image_gen_usage": [
+    {
+      "model": "openai/gpt-image-2.5-flare",
+      "usage": {
+        "total_tokens": 1261,
+        "input_tokens": 938,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 938
+        },
+        "output_tokens": 323,
+        "output_tokens_details": {
+          "image_tokens": 323,
+          "text_tokens": 0
+        }
+      },
+      "cost_usd": 0.01438
+    }
+  ],
+  "image_gen_cost_usd": 0.01438,
+  "image_gen_total_tokens": 1261,
+  "grand_total_tokens": 111628
+}
