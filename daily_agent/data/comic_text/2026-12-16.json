@@ -1,20 +1,23 @@
 {
   "timestamp": "2026-12-16",
-  "template_id": "this_is_fine",
+  "template_id": "expanding_brain",
   "template_filter": "meme",
-  "voice_label": "absurd",
+  "voice_label": "specific",
   "fields": {
-    "caption": "cvs's mandatory prescription app puts my health info on the ai-and-ad buffet"
+    "panel1_caption": "pirate an ebook",
+    "panel2_caption": "buy the paperback",
+    "panel3_caption": "cut off its spine; scan every page\u2014court says \u201cfine\u201d",
+    "panel4_caption": "Project Vellum: 3 million books in; embeddings and loose pages out"
   },
-  "narrative_summary": "A calm blob ignores the flames as CVS\u2019s mandatory prescription app turns health info into AI training and ads.",
-  "rationale": "The \u201cAI-and-ad buffet\u201d gives the data-exploitation premise a distinct visual metaphor and a payoff beyond simply restating the headline. Candidate 4 fits its template well, but mostly spells out the dilemma rather than landing a punchline.",
+  "narrative_summary": "The legal workaround escalates from buying a book to feeding 3 million spine-free copies into Project Vellum.",
+  "rationale": "Candidate 3 earns the strongest close: \u201cembeddings and loose pages out\u201d ties the AI payoff to the physical damage in one specific, compact image. The other versions lean more on the familiar confetti metaphor or simply restate the book-destruction premise.",
   "image_filename": "comic_2026-12-16.png",
-  "story_title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
-  "story_url": "https://www.health100.com/phr_privacy_policy",
-  "place": "inside a spam folder",
+  "story_title": "Meta is ripping books apart to scan them in bid to catch up with competitors",
+  "story_url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
+  "place": "in a museum of obsolete technology where every exhibit is convinced it's still cutting-edge",
   "hat_pair": [
-    "foam hot air balloon basket hat with a tiny balloon floating on top",
-    "absurdly tall stovepipe top hat"
+    "foam diploma scroll worn as a top hat with a tiny tassel dangling off",
+    "bucket hat with googly eyes all over it"
   ],
   "no_news_mode": false
 }

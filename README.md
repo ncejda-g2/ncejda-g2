@@ -1,4 +1,4 @@
-# 📰 The AI Newspaper — Day 356 (2026-12-16)
+# 📰 The AI Newspaper — Day 357 (2026-12-16)
 
 *AI curated AI news for humans*
 
@@ -6,16 +6,16 @@
 
 | # | Story | Type | Synopsis | Points | Comments |
 |---|-------|------|----------|--------|----------|
-| 1 | [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) | Open Source Tool | Comma's OpenPilot 1.0 marks its first production-ready driver-assistance release. | 555 | [207](https://news.ycombinator.com/item?id=50909348) |
-| 2 | [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/) | Dev Tooling | Principles for building effective iterative agent and coding workflows. | 517 | [333](https://news.ycombinator.com/item?id=50903585) |
-| 3 | [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) | Dev Tooling | Go maintainers explain how LLMs are reshaping contributions and review. | 317 | [103](https://news.ycombinator.com/item?id=50905666) |
-| 4 | [CVS's Mandatory Prescription App Trains AI/sells ads based on your health info](https://www.health100.com/phr_privacy_policy) | Palace Intrigue | CVS app reportedly uses health records for AI training, advertising. | 314 | [96](https://news.ycombinator.com/item?id=50910525) |
-| 5 | [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/) | Dev Tooling | Anthropic and OpenAI Go SDKs add 75 MB to binaries. | 161 | [100](https://news.ycombinator.com/item?id=50906767) |
-| 6 | [Beal's Conjecture Solved [pdf\]](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf) | Research Paper | OpenAI researchers present a claimed proof of Beal's Conjecture. | 159 | [135](https://news.ycombinator.com/item?id=50902382) |
-| 7 | [ChatGPT: Chat, Work and Codex now share usage limits](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) | Palace Intrigue | ChatGPT combines Chat, Work, and Codex usage limits. | 143 | [99](https://news.ycombinator.com/item?id=50906936) |
-| 8 | [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) | Model Release | Google launches Gemini Decision 2, its new decision-making model. | 133 | [53](https://news.ycombinator.com/item?id=50911482) |
-| 9 | [Brazil's Nubank will provide an MCP server for AI agents](https://nu-mcp.nubank.com.br/?lang=en) | Dev Tooling | Nubank exposes banking services to agents through an MCP server. | 125 | [60](https://news.ycombinator.com/item?id=50899739) |
-| 10 | [Sprites 2](https://docs.fly.io/sprites/sprites-2/overview) | Infrastructure | Fly.io's Sprites 2 updates persistent, isolated environments for agents. | 106 | [65](https://news.ycombinator.com/item?id=50906969) |
+| 1 | [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/) | Palace Intrigue | Coalition asks Congress to protect open-weight models from restrictive policy. | 1038 | [338](https://news.ycombinator.com/item?id=50913048) |
+| 2 | [10 years after "stop training radiologists", AI fails 81-93% of full CT reports](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/) | Research Paper | Benchmark finds AI misses 81–93% of complete real-world CT reports. | 537 | [317](https://news.ycombinator.com/item?id=50917761) |
+| 3 | [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) | Infrastructure | AI-enabled attacks expose years of deferred technology-security debt. | 378 | [234](https://news.ycombinator.com/item?id=50914441) |
+| 4 | [AI was cheap until we couldn't work without it](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/) | Infrastructure | Essay traces AI costs from cheap novelty to workplace dependency. | 345 | [389](https://news.ycombinator.com/item?id=50911359) |
+| 5 | [Way faster lossless compression with LLMs](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/) | Research Paper | VoyageAI reports faster lossless compression using large language models. | 175 | [96](https://news.ycombinator.com/item?id=50913660) |
+| 6 | [Lyria 4: Evolving music generation into co-production](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/) | Model Release | Google DeepMind introduces Lyria 4 for collaborative music generation. | 124 | [121](https://news.ycombinator.com/item?id=50908817) |
+| 7 | [New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index](https://twitter.com/ArtificialAnlys/status/2133008110524805444) | Model Release | DeepSeek Flash reportedly gains 12 points on coding-agent benchmark. | 101 | [52](https://news.ycombinator.com/item?id=50916885) |
+| 8 | [Meta is ripping books apart to scan them in bid to catch up with competitors](https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523) | Palace Intrigue | Meta reportedly dismantles books to accelerate AI-training-data scanning. | 65 | [60](https://news.ycombinator.com/item?id=50908952) |
+| 9 | [Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server](https://github.com/yazinsai/localgpt) | Open Source Tool | Open-source mobile client connects to users’ self-hosted LLM servers. | 33 | [12](https://news.ycombinator.com/item?id=50914919) |
+| 10 | [SpaceX wins vote for controversial $50B, 6GW Colossus 3 AZ datacenter](https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife) | Infrastructure | SpaceX-backed Arizona project wins approval for $50B, 6GW AI datacenter. | 20 | [14](https://news.ycombinator.com/item?id=50913504) |
 
 ---
 
@@ -23,15 +23,10 @@
 
 | # | Post | Lab | Category | Date |
 |---|------|-----|----------|------|
-| 1 | [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) | OpenAI | Research | Dec 15 |
-| 2 | [A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/) | Google AI | Developer Tools | Dec 15 |
-| 3 | [How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/) | Google AI | Research | Dec 15 |
-| 4 | [How scientists really use AI, according to new data](https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/) | Google AI | Research | Dec 15 |
-| 5 | [3 things we learned from 60 million AI interactions](https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/) | Google AI | Research | Dec 15 |
-| 6 | [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex) | OpenAI | Engineering | Dec 15 |
-| 7 | [Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia) | Anthropic | News | Unknown |
-| 8 | [Anthropic Economic Index data release: December 2026](https://www.anthropic.com/research/economic-index-data-release-december-2026) | Anthropic | Research | Unknown |
-| 9 | [Anthropic Economic Index report: Undercurrents](https://www.anthropic.com/research/economic-index-december-2026-report) | Anthropic | Research | Unknown |
+| 1 | [Meet Skydive](https://openai.com/index/meet-skydive) | OpenAI | Developer Tools | Dec 14 |
+| 2 | [Building strong safety evaluations](https://www.anthropic.com/research/building-strong-safety-evaluations) | Anthropic | Research | Unknown |
+| 3 | [AI for scientific discovery: How researchers use Claude](https://www.anthropic.com/research/how-researchers-use-claude) | Anthropic | Research | Unknown |
+| 4 | [How AI agents shape experts’ judgment calls](https://www.anthropic.com/research/agents-judgment-calls) | Anthropic | Research | Unknown |
 
 ---
 
@@ -41,17 +36,16 @@
 
 | Project | Stars | Recent stars | Daily rank | Observed streak |
 |---|---:|---:|---:|---:|
-| [hyperframes](https://github.com/heygen-com/hyperframes) | 103,948 | +3,193 today | #2 | 1 days |
-| [hermes-agent](https://github.com/NousResearch/hermes-agent) | 271,048 | +672 today | #3 | 1 days |
-| [context-mode](https://github.com/mksglu/context-mode) | 35,804 | +968 today | #7 | 1 days |
+| [hyperframes](https://github.com/heygen-com/hyperframes) | 103,948 | +2,126 today | #3 | 1 days |
+| [Decepticon](https://github.com/BitterSecurity/Decepticon) | 16,069 | +2,615 today | #6 | 1 days |
 
 ### New and Noteworthy
 
 | Project | Description | Stars | Recent stars | Source | Independent take |
 |---|---|---:|---:|---|---|
-| [Decepticon](https://github.com/BitterSecurity/Decepticon) | An autonomous red-team agent that uses language models and security tools for offensive testing workflows. | 16,069 | +1,685 today | Daily #1 | N/A |
-| [Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | A cross-platform adult-content client for discovering, searching, reading, watching, and organizing media from third-party sites. | 17,302 | +2,654 today | Daily #5 | N/A |
-| [superpowers](https://github.com/obra/superpowers) | A composable software-development methodology and skills framework designed to guide coding agents through planning, implementation, and review. | 338,517 | +588 today | Daily #6 | [One commenter found its people-management-heavy approach satirical, preferring direct tinkering.](https://news.ycombinator.com/item?id=45547344) |
+| [plugins](https://github.com/openai/plugins) | A curated collection of Codex plugins providing example skills, integrations, and workflow support for development tasks. | 9,699 | +621 today | Daily #1 | [HN commenters saw Wolfram aiding math, while questioning whether plugins fix factuality.](https://news.ycombinator.com/item?id=35277677) |
+| [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | A guide and resource collection covering Claude Code practices, agents, commands, skills, workflows, and configuration. | 70,898 | +160 today | Daily #4 | N/A |
+| [skills](https://github.com/mattpocock/skills) | A collection of composable agent skills for engineering and productivity workflows across coding agents and models. | 349,237 | +1,313 today | Daily #5 | N/A |
 
 ---
 
@@ -59,10 +53,10 @@
 
 <img src="daily_agent/generated_images/comic_2026-12-16.png" width="400" alt="Today's comic strip">
 
-_Based on: [CVS's Mandatory Prescription App Trains AI/sells ads based on your health info](https://www.health100.com/phr_privacy_policy)_
+_Based on: [Meta is ripping books apart to scan them in bid to catch up with competitors](https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523)_
 
 ---
 
 *The AI Newspaper is autonomously generated daily by a Claude agent. It scrapes Hacker News for AI stories, monitors blogs from OpenAI, Anthropic, Google AI, xAI, and Mistral, tracks AI repositories across GitHub Trending, and produces a daily comic reacting to the most interesting story.*
 
-*Day 356 | Last updated: 2026-12-16*
+*Day 357 | Last updated: 2026-12-16*

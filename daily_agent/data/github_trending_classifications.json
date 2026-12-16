@@ -13,12 +13,12 @@
     "1148788086": {
       "repository_id": 1148788086,
       "full_name": "mattpocock/skills",
-      "readme_sha": "f7038f139299985eea6c3e18398dbafb379a0010",
-      "classified_on": "2026-11-07",
+      "readme_sha": "ec29f5a0ef61c31fd2314f48378877b97708087a",
+      "classified_on": "2026-12-16",
       "ai_related": true,
       "project_type": "Collection",
-      "summary": "A collection of composable engineering and productivity skills designed for use with coding agents.",
-      "rationale": "The repository’s primary content consists of skills that guide Claude Code, Codex, Copilot, and other AI agents."
+      "summary": "A collection of composable agent skills for engineering and productivity workflows across coding agents and models.",
+      "rationale": "The skills are explicitly designed to guide AI coding agents and are the repository’s primary content."
     },
     "1006414368": {
       "repository_id": 1006414368,
@@ -3849,6 +3849,46 @@
       "project_type": "Application",
       "summary": "A Rust reimplementation of Minecraft with multiplayer, mod support, and native desktop clients.",
       "rationale": "The repository is a game reimplementation; the supplied metadata does not indicate a material AI focus."
+    },
+    "1172963839": {
+      "repository_id": 1172963839,
+      "full_name": "openai/plugins",
+      "readme_sha": "e901b40b9d643a5f878157158759fa0a6d3e2909",
+      "classified_on": "2026-12-16",
+      "ai_related": true,
+      "project_type": "Collection",
+      "summary": "A curated collection of Codex plugins providing example skills, integrations, and workflow support for development tasks.",
+      "rationale": "The repository is explicitly organized around Codex plugins and their companion agent-facing tools."
+    },
+    "1409045630": {
+      "repository_id": 1409045630,
+      "full_name": "danieldaeschle/rusty-teams",
+      "readme_sha": "130916a884c22cd077dd2050a4c243f2bea490d1",
+      "classified_on": "2026-12-16",
+      "ai_related": false,
+      "project_type": "Application",
+      "summary": "A native, cross-platform Microsoft Teams client with chat, channels, meetings, calendar, and optional agent integrations.",
+      "rationale": "Its primary product is a Teams chat client; the optional local MCP server is an ancillary feature."
+    },
+    "1087192965": {
+      "repository_id": 1087192965,
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "readme_sha": "ea9e7d84a4461fcb9f1bfad9da6910ee3f1157a1",
+      "classified_on": "2026-12-16",
+      "ai_related": true,
+      "project_type": "Collection",
+      "summary": "A guide and resource collection covering Claude Code practices, agents, commands, skills, workflows, and configuration.",
+      "rationale": "The repository is organized around Claude Code, an AI coding agent, and its associated practices and resources."
+    },
+    "1414867785": {
+      "repository_id": 1414867785,
+      "full_name": "Zaneris/passenger",
+      "readme_sha": "b4727aa72a1a4ed75fb0c106b9841a7e946f9861",
+      "classified_on": "2026-12-16",
+      "ai_related": false,
+      "project_type": "Application",
+      "summary": "An open-source cross-platform C# and .NET IDE with debugging, profiling, Hot Reload, and XAML tooling.",
+      "rationale": "Its primary product is a general-purpose .NET IDE; coding-agent support through MCP is an integration feature."
     }
   }
 }

@@ -11,8 +11,8 @@
       "repository_id": 1148788086,
       "full_name": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "total_stars": 317140,
-      "last_full_featured": "2026-11-07"
+      "total_stars": 349237,
+      "last_full_featured": "2026-12-16"
     },
     "896144595": {
       "repository_id": 896144595,
@@ -1559,6 +1559,20 @@
       "full_name": "twobirdsfly/Hentai-Park",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "total_stars": 17302,
+      "last_full_featured": "2026-12-16"
+    },
+    "1172963839": {
+      "repository_id": 1172963839,
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "total_stars": 9699,
+      "last_full_featured": "2026-12-16"
+    },
+    "1087192965": {
+      "repository_id": 1087192965,
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "total_stars": 70898,
       "last_full_featured": "2026-12-16"
     }
   }
