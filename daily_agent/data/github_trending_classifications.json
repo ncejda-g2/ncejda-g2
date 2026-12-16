@@ -404,7 +404,7 @@
       "repository_id": 1011567289,
       "full_name": "shiyu-coder/Kronos",
       "readme_sha": "faffa1578cf0172f6b88f5db8a9b1205668ffef1",
-      "classified_on": "2026-12-13",
+      "classified_on": "2026-12-16",
       "ai_related": true,
       "project_type": "Model",
       "summary": "A family of foundation models trained on financial-market candlestick sequences for forecasting and quantitative tasks.",
@@ -553,12 +553,12 @@
     "1073224795": {
       "repository_id": 1073224795,
       "full_name": "obra/superpowers",
-      "readme_sha": "c5bb59fdaf17ba154e803c549cd71a73ef36c24b",
-      "classified_on": "2026-11-17",
+      "readme_sha": "881663f720be7160e1502c790eab011796d3f278",
+      "classified_on": "2026-12-16",
       "ai_related": true,
       "project_type": "Framework",
-      "summary": "An agentic software development methodology providing composable skills and workflows for coding agents across multiple harnesses.",
-      "rationale": "Its core purpose is to structure and enhance coding-agent behavior through reusable skills, planning, testing, and subagent workflows."
+      "summary": "A composable software-development methodology and skills framework designed to guide coding agents through planning, implementation, and review.",
+      "rationale": "It is explicitly built for coding agents and provides skills that shape agent-driven development workflows."
     },
     "1013830656": {
       "repository_id": 1013830656,
@@ -3734,11 +3734,11 @@
       "repository_id": 997390194,
       "full_name": "BitterSecurity/Decepticon",
       "readme_sha": "fa62db1fd2b3a7f7f29e9110c7ac50f7d4e18b76",
-      "classified_on": "2026-12-09",
+      "classified_on": "2026-12-16",
       "ai_related": true,
       "project_type": "Application",
-      "summary": "Decepticon is an autonomous red-team agent combining LLM-driven workflows with cybersecurity tools and a self-hosted workspace.",
-      "rationale": "Its core product is an AI agent for red-team security operations."
+      "summary": "An autonomous red-team agent that uses language models and security tools for offensive testing workflows.",
+      "rationale": "AI agents and LLMs are central to its primary product: an autonomous cybersecurity testing application."
     },
     "575321313": {
       "repository_id": 575321313,
@@ -3813,12 +3813,12 @@
     "1413906275": {
       "repository_id": 1413906275,
       "full_name": "twobirdsfly/Hentai-Park",
-      "readme_sha": "1bfe9e72d8221c763c57434d028f6be57ec06a08",
-      "classified_on": "2026-12-13",
-      "ai_related": false,
+      "readme_sha": "cbbf556447dbbf3c123c7ee444ce51a5c1a47257",
+      "classified_on": "2026-12-16",
+      "ai_related": true,
       "project_type": "Application",
-      "summary": "A cross-platform adult-media client for searching, reading, watching, organizing, and downloading content from third-party sites.",
-      "rationale": "The core product aggregates and manages adult media; AI service connections are ancillary features, not its organizing purpose."
+      "summary": "A cross-platform adult-content client for discovering, searching, reading, watching, and organizing media from third-party sites.",
+      "rationale": "The app includes AI-service integrations for chat and translation, making AI a material product feature, though not its core organizing subject."
     },
     "1065059442": {
       "repository_id": 1065059442,
@@ -3844,7 +3844,7 @@
       "repository_id": 1403446451,
       "full_name": "horizon-rust/horizon",
       "readme_sha": "54b9be4fb15c25cf19dfa7eb88bb84805728c40a",
-      "classified_on": "2026-12-14",
+      "classified_on": "2026-12-16",
       "ai_related": false,
       "project_type": "Application",
       "summary": "A Rust reimplementation of Minecraft with multiplayer, mod support, and native desktop clients.",

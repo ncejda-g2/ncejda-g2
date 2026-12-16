@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-12-16",
+  "template_id": "this_is_fine",
+  "template_filter": "meme",
+  "voice_label": "absurd",
+  "fields": {
+    "caption": "cvs's mandatory prescription app puts my health info on the ai-and-ad buffet"
+  },
+  "narrative_summary": "A calm blob ignores the flames as CVS\u2019s mandatory prescription app turns health info into AI training and ads.",
+  "rationale": "The \u201cAI-and-ad buffet\u201d gives the data-exploitation premise a distinct visual metaphor and a payoff beyond simply restating the headline. Candidate 4 fits its template well, but mostly spells out the dilemma rather than landing a punchline.",
+  "image_filename": "comic_2026-12-16.png",
+  "story_title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+  "story_url": "https://www.health100.com/phr_privacy_policy",
+  "place": "inside a spam folder",
+  "hat_pair": [
+    "foam hot air balloon basket hat with a tiny balloon floating on top",
+    "absurdly tall stovepipe top hat"
+  ],
+  "no_news_mode": false
+}
