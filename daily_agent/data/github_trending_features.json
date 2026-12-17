@@ -1145,8 +1145,8 @@
       "repository_id": 1164477708,
       "full_name": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
-      "total_stars": 35804,
-      "last_full_featured": "2026-12-10"
+      "total_stars": 41956,
+      "last_full_featured": "2026-12-17"
     },
     "701547123": {
       "repository_id": 701547123,
@@ -1574,6 +1574,20 @@
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "total_stars": 70898,
       "last_full_featured": "2026-12-16"
+    },
+    "1151113612": {
+      "repository_id": 1151113612,
+      "full_name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "total_stars": 5618,
+      "last_full_featured": "2026-12-17"
+    },
+    "74627617": {
+      "repository_id": 74627617,
+      "full_name": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "total_stars": 64919,
+      "last_full_featured": "2026-12-17"
     }
   }
 }

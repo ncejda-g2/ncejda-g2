@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-12-17",
+  "template_id": "drake",
+  "template_filter": "meme",
+  "voice_label": "absurd",
+  "fields": {
+    "caption_top": "google's $1 billion FTC settlement bill",
+    "caption_bottom": "each school's tiny 'no ai mode' switch"
+  },
+  "narrative_summary": "The $1 billion FTC bill is the unwanted option; the tiny school opt-out switch is the real prize.",
+  "rationale": "Candidate 2 turns the story\u2019s billion-dollar settlement versus schools\u2019 opt-out into a clear Drake-style contrast, and the \u201ctiny\u201d switch gives it a modest visual punch. Candidate 5 has a stronger visual premise in its summary, but the button labels themselves don\u2019t deliver that gag.",
+  "image_filename": "comic_2026-12-17.png",
+  "story_title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+  "story_url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+  "place": "in a burning server room during a performance review",
+  "hat_pair": [
+    "foam cactus hat with pink plastic flowers on top",
+    "foam cauldron worn as a deep hat with foam bubbles overflowing the rim"
+  ],
+  "no_news_mode": false
+}

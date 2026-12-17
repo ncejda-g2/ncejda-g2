@@ -1,4 +1,4 @@
-# 📰 The AI Newspaper — Day 357 (2026-12-16)
+# 📰 The AI Newspaper — Day 358 (2026-12-17)
 
 *AI curated AI news for humans*
 
@@ -6,16 +6,16 @@
 
 | # | Story | Type | Synopsis | Points | Comments |
 |---|-------|------|----------|--------|----------|
-| 1 | [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/) | Palace Intrigue | Coalition asks Congress to protect open-weight models from restrictive policy. | 1038 | [338](https://news.ycombinator.com/item?id=50913048) |
-| 2 | [10 years after "stop training radiologists", AI fails 81-93% of full CT reports](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/) | Research Paper | Benchmark finds AI misses 81–93% of complete real-world CT reports. | 537 | [317](https://news.ycombinator.com/item?id=50917761) |
-| 3 | [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) | Infrastructure | AI-enabled attacks expose years of deferred technology-security debt. | 378 | [234](https://news.ycombinator.com/item?id=50914441) |
-| 4 | [AI was cheap until we couldn't work without it](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/) | Infrastructure | Essay traces AI costs from cheap novelty to workplace dependency. | 345 | [389](https://news.ycombinator.com/item?id=50911359) |
-| 5 | [Way faster lossless compression with LLMs](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/) | Research Paper | VoyageAI reports faster lossless compression using large language models. | 175 | [96](https://news.ycombinator.com/item?id=50913660) |
-| 6 | [Lyria 4: Evolving music generation into co-production](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/) | Model Release | Google DeepMind introduces Lyria 4 for collaborative music generation. | 124 | [121](https://news.ycombinator.com/item?id=50908817) |
-| 7 | [New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index](https://twitter.com/ArtificialAnlys/status/2133008110524805444) | Model Release | DeepSeek Flash reportedly gains 12 points on coding-agent benchmark. | 101 | [52](https://news.ycombinator.com/item?id=50916885) |
-| 8 | [Meta is ripping books apart to scan them in bid to catch up with competitors](https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523) | Palace Intrigue | Meta reportedly dismantles books to accelerate AI-training-data scanning. | 65 | [60](https://news.ycombinator.com/item?id=50908952) |
-| 9 | [Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server](https://github.com/yazinsai/localgpt) | Open Source Tool | Open-source mobile client connects to users’ self-hosted LLM servers. | 33 | [12](https://news.ycombinator.com/item?id=50914919) |
-| 10 | [SpaceX wins vote for controversial $50B, 6GW Colossus 3 AZ datacenter](https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife) | Infrastructure | SpaceX-backed Arizona project wins approval for $50B, 6GW AI datacenter. | 20 | [14](https://news.ycombinator.com/item?id=50913504) |
+| 1 | [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) | Model Release | Google introduces Gemini Titanium for frontier cyber defense. | 711 | [326](https://news.ycombinator.com/item?id=50921547) |
+| 2 | [Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/) | Palace Intrigue | Google pays $1B; schools can opt out of AI mode. | 599 | [235](https://news.ycombinator.com/item?id=50921426) |
+| 3 | [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky) | Open Source Tool | Open-source alternative to OpenAI Skydive. | 533 | [137](https://news.ycombinator.com/item?id=50920909) |
+| 4 | [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/) | Research Paper | Argues AI weakens decades-old methods for effective problem-solving. | 525 | [217](https://news.ycombinator.com/item?id=50921804) |
+| 5 | [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate) | Infrastructure | Allstate reports near-continuous attacks using AI tools. | 506 | [377](https://news.ycombinator.com/item?id=50921788) |
+| 6 | [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) | Model Release | Google launches Gemini Live 1 and Live Duplex 1. | 323 | [121](https://news.ycombinator.com/item?id=50925298) |
+| 7 | [New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark](https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark) | Model Release | Requesty claims DeepSeek Flash beats rivals on its coding benchmark. | 228 | [92](https://news.ycombinator.com/item?id=50922254) |
+| 8 | [Muse Ember 1.1](https://dev.meta.ai/models/muse-ember) | Model Release | Meta releases Muse Ember 1.1. | 192 | [82](https://news.ycombinator.com/item?id=50925648) |
+| 9 | [Further theorems beyond the 41 dropped by Alpöge–Anon–Claude](https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html) | Research Paper | MIT page extends theorems beyond Alpöge–Anon–Claude's dropped 41. | 169 | [118](https://news.ycombinator.com/item?id=50924467) |
+| 10 | [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming/) | Research Paper | OpenAI uses GPT-6 Cyber to assess an NGINX HTTP/2 vulnerability. | 105 | [57](https://news.ycombinator.com/item?id=50919046) |
 
 ---
 
@@ -23,10 +23,12 @@
 
 | # | Post | Lab | Category | Date |
 |---|------|-----|----------|------|
-| 1 | [Meet Skydive](https://openai.com/index/meet-skydive) | OpenAI | Developer Tools | Dec 14 |
-| 2 | [Building strong safety evaluations](https://www.anthropic.com/research/building-strong-safety-evaluations) | Anthropic | Research | Unknown |
-| 3 | [AI for scientific discovery: How researchers use Claude](https://www.anthropic.com/research/how-researchers-use-claude) | Anthropic | Research | Unknown |
-| 4 | [How AI agents shape experts’ judgment calls](https://www.anthropic.com/research/agents-judgment-calls) | Anthropic | Research | Unknown |
+| 1 | [Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) | Google AI | Model Release | Dec 16 |
+| 2 | [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) | OpenAI | Research | Dec 15 |
+| 3 | [A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/) | Google AI | Developer Tools | Dec 15 |
+| 4 | [How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/) | Google AI | Research | Dec 15 |
+| 5 | [How scientists really use AI, according to new data](https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/) | Google AI | Research | Dec 15 |
+| 6 | [3 things we learned from 60 million AI interactions](https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/) | Google AI | Research | Dec 15 |
 
 ---
 
@@ -36,27 +38,28 @@
 
 | Project | Stars | Recent stars | Daily rank | Observed streak |
 |---|---:|---:|---:|---:|
-| [hyperframes](https://github.com/heygen-com/hyperframes) | 103,948 | +2,126 today | #3 | 1 days |
-| [Decepticon](https://github.com/BitterSecurity/Decepticon) | 16,069 | +2,615 today | #6 | 1 days |
+| [plugins](https://github.com/openai/plugins) | 9,699 | +1,238 today | #1 | 2 days |
+| [skills](https://github.com/mattpocock/skills) | 349,237 | +1,341 today | #2 | 2 days |
+| [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 70,898 | +1,270 today | #3 | 2 days |
 
 ### New and Noteworthy
 
 | Project | Description | Stars | Recent stars | Source | Independent take |
 |---|---|---:|---:|---|---|
-| [plugins](https://github.com/openai/plugins) | A curated collection of Codex plugins providing example skills, integrations, and workflow support for development tasks. | 9,699 | +621 today | Daily #1 | [HN commenters saw Wolfram aiding math, while questioning whether plugins fix factuality.](https://news.ycombinator.com/item?id=35277677) |
-| [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | A guide and resource collection covering Claude Code practices, agents, commands, skills, workflows, and configuration. | 70,898 | +160 today | Daily #4 | N/A |
-| [skills](https://github.com/mattpocock/skills) | A collection of composable agent skills for engineering and productivity workflows across coding agents and models. | 349,237 | +1,313 today | Daily #5 | N/A |
+| [gemini-skills](https://github.com/google-gemini/gemini-skills) | A collection of agent skills providing practical context for developing applications with Gemini APIs and models. | 5,618 | +242 today | Daily #4 | N/A |
+| [openpilot](https://github.com/commaai/openpilot) | An automotive robotics system that upgrades driver-assistance capabilities in hundreds of supported vehicles. | 64,919 | +359 today | Daily #7 | [One commenter questioned whether 10 million training minutes cover enough edge cases.](https://news.ycombinator.com/item?id=50909348) |
+| [context-mode](https://github.com/mksglu/context-mode) | A local plugin for coding agents that indexes tool output and supplies searchable, compact context to AI sessions. | 41,956 | +6,499 this week | Weekly #3 | N/A |
 
 ---
 
 ## The Comic Strip
 
-<img src="daily_agent/generated_images/comic_2026-12-16.png" width="400" alt="Today's comic strip">
+<img src="daily_agent/generated_images/comic_2026-12-17.png" width="400" alt="Today's comic strip">
 
-_Based on: [Meta is ripping books apart to scan them in bid to catch up with competitors](https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523)_
+_Based on: [Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)_
 
 ---
 
 *The AI Newspaper is autonomously generated daily by a Claude agent. It scrapes Hacker News for AI stories, monitors blogs from OpenAI, Anthropic, Google AI, xAI, and Mistral, tracks AI repositories across GitHub Trending, and produces a daily comic reacting to the most interesting story.*
 
-*Day 357 | Last updated: 2026-12-16*
+*Day 358 | Last updated: 2026-12-17*

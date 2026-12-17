@@ -2503,12 +2503,12 @@
     "1164477708": {
       "repository_id": 1164477708,
       "full_name": "mksglu/context-mode",
-      "readme_sha": "6acebb7a998bc9d2f4259aa9c6152ee1127237f1",
-      "classified_on": "2026-12-10",
+      "readme_sha": "19149dcb2a2f5e0e63678ca9b08009d341a83d1e",
+      "classified_on": "2026-12-17",
       "ai_related": true,
-      "project_type": "Library",
-      "summary": "Context Mode is a local plugin that filters coding-agent tool output and provides searchable context through sandboxing and SQLite.",
-      "rationale": "It directly improves AI coding agents by managing their context windows and indexing their tool output."
+      "project_type": "Application",
+      "summary": "A local plugin for coding agents that indexes tool output and supplies searchable, compact context to AI sessions.",
+      "rationale": "Its primary function is managing context for AI coding agents, making AI central to the product."
     },
     "150891532": {
       "repository_id": 150891532,
@@ -3723,12 +3723,12 @@
     "1267145484": {
       "repository_id": 1267145484,
       "full_name": "magnitudedev/magnitude",
-      "readme_sha": "72212723149272a5b9505ad2085bf7abb7eaae53",
-      "classified_on": "2026-12-09",
+      "readme_sha": "e05161570a67e78741fd4d9ac9f3a9650a681fa8",
+      "classified_on": "2026-12-17",
       "ai_related": true,
       "project_type": "Application",
-      "summary": "Magnitude is a local inference engine that distributes open models across GPU, RAM, and SSD resources.",
-      "rationale": "Running and optimizing AI models locally is the repository’s primary product."
+      "summary": "A local inference engine that runs open models across GPU, RAM, and SSD on consumer computers.",
+      "rationale": "Running AI models locally is the repository’s primary purpose."
     },
     "997390194": {
       "repository_id": 997390194,
@@ -3743,12 +3743,12 @@
     "575321313": {
       "repository_id": 575321313,
       "full_name": "langbot-app/LangBot",
-      "readme_sha": "70e7c03d672a941aa662cec82871b684497d6dc7",
-      "classified_on": "2026-12-10",
+      "readme_sha": "24c5f0f9585fbceb2ac12fe8320889d16707c582",
+      "classified_on": "2026-12-17",
       "ai_related": true,
       "project_type": "Application",
-      "summary": "LangBot brings configurable AI agents, knowledge bases, and automated workflows into popular messaging platforms for teams and communities.",
-      "rationale": "Its primary product is a multi-platform chatbot and workflow application built around AI agents and language models."
+      "summary": "An open-source platform for deploying AI assistants and workflows across messaging apps and team chat services.",
+      "rationale": "The product builds AI agents, connects them to chat platforms, and supports knowledge bases and automated workflows."
     },
     "1091890109": {
       "repository_id": 1091890109,
@@ -3774,7 +3774,7 @@
       "repository_id": 1256070689,
       "full_name": "MiniMax-AI/minimax-code",
       "readme_sha": "3f6210bf09dda4d493c8fc1d249987ffbfc5ef6b",
-      "classified_on": "2026-12-11",
+      "classified_on": "2026-12-17",
       "ai_related": true,
       "project_type": "Application",
       "summary": "An open-source coding-agent runtime provides terminal tools, SDKs, editor integration, and coordinated multi-agent workflows.",
@@ -3863,12 +3863,12 @@
     "1409045630": {
       "repository_id": 1409045630,
       "full_name": "danieldaeschle/rusty-teams",
-      "readme_sha": "130916a884c22cd077dd2050a4c243f2bea490d1",
-      "classified_on": "2026-12-16",
+      "readme_sha": "857cbcc5feff6d8d99018cff5b649d90a152f807",
+      "classified_on": "2026-12-17",
       "ai_related": false,
       "project_type": "Application",
-      "summary": "A native, cross-platform Microsoft Teams client with chat, channels, meetings, calendar, and optional agent integrations.",
-      "rationale": "Its primary product is a Teams chat client; the optional local MCP server is an ancillary feature."
+      "summary": "A native, cross-platform Microsoft Teams client built in Rust with chat, meetings, calendar, and messaging features.",
+      "rationale": "The product is a Teams client; its optional MCP agent features do not make AI central."
     },
     "1087192965": {
       "repository_id": 1087192965,
@@ -3884,11 +3884,51 @@
       "repository_id": 1414867785,
       "full_name": "Zaneris/passenger",
       "readme_sha": "b4727aa72a1a4ed75fb0c106b9841a7e946f9861",
-      "classified_on": "2026-12-16",
+      "classified_on": "2026-12-17",
       "ai_related": false,
       "project_type": "Application",
       "summary": "An open-source cross-platform C# and .NET IDE with debugging, profiling, Hot Reload, and XAML tooling.",
       "rationale": "Its primary product is a general-purpose .NET IDE; coding-agent support through MCP is an integration feature."
+    },
+    "1151113612": {
+      "repository_id": 1151113612,
+      "full_name": "google-gemini/gemini-skills",
+      "readme_sha": "b09f21a56f311ae4ee165c7c76b1d6d304917812",
+      "classified_on": "2026-12-17",
+      "ai_related": true,
+      "project_type": "Collection",
+      "summary": "A collection of agent skills providing practical context for developing applications with Gemini APIs and models.",
+      "rationale": "Its primary subject is guidance for Gemini APIs, SDKs, and model interactions."
+    },
+    "234231371": {
+      "repository_id": 234231371,
+      "full_name": "gofiber/fiber",
+      "readme_sha": "c5836475588ccb4485657c5ffb49b10116fae8f4",
+      "classified_on": "2026-12-17",
+      "ai_related": false,
+      "project_type": "Framework",
+      "summary": "An Express-inspired Go web framework designed for fast development and high-performance HTTP services.",
+      "rationale": "A general-purpose web framework; AI is mentioned only in sponsor acknowledgments."
+    },
+    "74627617": {
+      "repository_id": 74627617,
+      "full_name": "commaai/openpilot",
+      "readme_sha": "ae850e51a2a814811a1443fb7fbb492915093ebc",
+      "classified_on": "2026-12-17",
+      "ai_related": true,
+      "project_type": "Application",
+      "summary": "An automotive robotics system that upgrades driver-assistance capabilities in hundreds of supported vehicles.",
+      "rationale": "Its driver-assistance and robotics software uses trained models, making AI material to its core purpose."
+    },
+    "180687624": {
+      "repository_id": 180687624,
+      "full_name": "aquasecurity/trivy",
+      "readme_sha": "9ba2df0ea662b376ec36db33ed6a0120ae197b13",
+      "classified_on": "2026-12-17",
+      "ai_related": false,
+      "project_type": "CLI",
+      "summary": "A security scanner that detects vulnerabilities, misconfigurations, secrets, and software inventories across infrastructure and code.",
+      "rationale": "Its primary purpose is security scanning, with no AI-centered functionality indicated."
     }
   }
 }
