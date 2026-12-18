@@ -3924,11 +3924,51 @@
       "repository_id": 180687624,
       "full_name": "aquasecurity/trivy",
       "readme_sha": "9ba2df0ea662b376ec36db33ed6a0120ae197b13",
-      "classified_on": "2026-12-17",
+      "classified_on": "2026-12-18",
       "ai_related": false,
       "project_type": "CLI",
       "summary": "A security scanner that detects vulnerabilities, misconfigurations, secrets, and software inventories across infrastructure and code.",
       "rationale": "Its primary purpose is security scanning, with no AI-centered functionality indicated."
+    },
+    "1393935935": {
+      "repository_id": 1393935935,
+      "full_name": "Leonxlnx/cinetic",
+      "readme_sha": "63f3be774152681519663a04bdcebe37d70d3090",
+      "classified_on": "2026-12-18",
+      "ai_related": true,
+      "project_type": "Framework",
+      "summary": "Cinetic is a motion-design skill and toolkit that lets coding agents create editable cinematic launch films and explainers.",
+      "rationale": "Its primary product is a skill specifically designed to direct coding agents through film creation."
+    },
+    "1903522": {
+      "repository_id": 1903522,
+      "full_name": "php/php-src",
+      "readme_sha": "80618f2d6f94c8520ff62a0e0d30fe733a3e9fc3",
+      "classified_on": "2026-12-18",
+      "ai_related": false,
+      "project_type": "Framework",
+      "summary": "PHP is the source code for a general-purpose scripting language widely used for web development.",
+      "rationale": "The repository develops the PHP interpreter and is not materially organized around AI."
+    },
+    "814708478": {
+      "repository_id": 814708478,
+      "full_name": "unitycatalog/unitycatalog",
+      "readme_sha": "092d7e00da1014107cccb60d83daf4ac39dcb23c",
+      "classified_on": "2026-12-18",
+      "ai_related": true,
+      "project_type": "Framework",
+      "summary": "Unity Catalog is an open catalog and governance platform for data, AI assets, and agent-ready business context.",
+      "rationale": "AI assets, agents, and governed context are explicit parts of the platform’s central scope."
+    },
+    "900550981": {
+      "repository_id": 900550981,
+      "full_name": "fastrepl/anarlog",
+      "readme_sha": "fb6a8903249c139cf771df9a0a29fcd46ce3b5a7",
+      "classified_on": "2026-12-18",
+      "ai_related": true,
+      "project_type": "Application",
+      "summary": "Anarlog is a local-first meeting notepad that transcribes conversations and creates AI-assisted notes while prioritizing privacy.",
+      "rationale": "AI transcription and meeting-note generation are core application capabilities."
     }
   }
 }

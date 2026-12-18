@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-12-18",
+  "template_id": "anakin_padme",
+  "template_filter": "meme",
+  "voice_label": "absurd",
+  "fields": {
+    "panel1_dialog": "We shifted calls to Azure at 08:12; one caller got through at 09:02.",
+    "panel2_dialog": "So Cloud Run, Firestore, and Firebase Auth escaped Gemini\u2019s penalty box...right?",
+    "panel4_dialog": "Call history and customer logins are back too...right?"
+  },
+  "narrative_summary": "The startup celebrates its Azure call workaround, then realizes the Gemini-related suspension also knocked out unrelated services and customer access.",
+  "rationale": "Candidate 2 earns the highest score with the story\u2019s concrete Azure timing and the telling detail that only one caller got through, then escalates naturally to the stranded services and customer access. The Anakin/Padm\u00e9 reassurance format fits that widening failure better than the more familiar burning-cloud gag.",
+  "image_filename": "comic_2026-12-18.png",
+  "story_title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+  "story_url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+  "place": "at an airport gate where the flight has been delayed 6 hours",
+  "hat_pair": [
+    "top hat with a tiny working cuckoo clock built into the brim",
+    "dragonscale helm with smoke puffing out of tiny nostril-holes"
+  ],
+  "no_news_mode": false
+}
