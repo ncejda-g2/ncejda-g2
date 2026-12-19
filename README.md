@@ -1,4 +1,4 @@
-# 📰 The AI Newspaper — Day 359 (2026-12-18)
+# 📰 The AI Newspaper — Day 360 (2026-12-19)
 
 *AI curated AI news for humans*
 
@@ -6,15 +6,16 @@
 
 | # | Story | Type | Synopsis | Points | Comments |
 |---|-------|------|----------|--------|----------|
-| 1 | [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) | Model Release | Mistral releases Nano and Flash, its new compact model lineup. | 1401 | [349](https://news.ycombinator.com/item?id=50940325) |
-| 2 | [Google suspended our whole GCP project on a suspected Gemini terms violation](https://canarics.com/blog/google-suspended-our-gcp-project) | Infrastructure | Google suspended a customer's GCP project over suspected Gemini misuse. | 439 | [191](https://news.ycombinator.com/item?id=50938539) |
-| 3 | [Pangram Bounty Claimed](https://www.pangram.com/blog/false-positive-bounty-update-2026) | Palace Intrigue | Pangram's false-positive detection bounty has been claimed. | 233 | [179](https://news.ycombinator.com/item?id=50944080) |
-| 4 | [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/) | Research Paper | Tracks models' progress on increasingly difficult math problems. | 161 | [123](https://news.ycombinator.com/item?id=50945279) |
-| 5 | [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup) | Open Source Tool | Open-source, 30 MB Go alternative to OpenAI Skydive. | 121 | [62](https://news.ycombinator.com/item?id=50947359) |
-| 6 | [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/) | Dev Tooling | DeepSeek harness plugins add Kanban, handoff, sidecar, and YAML workflows. | 67 | [12](https://news.ycombinator.com/item?id=50943885) |
-| 7 | [Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999](https://www.gr.inc/releases/relic) | Model Release | Relic-Y2K model freezes its knowledge at December 31, 1999. | 63 | [24](https://news.ycombinator.com/item?id=50946994) |
-| 8 | [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/) | Research Paper | Examines misleading claims and failure modes in AI benchmarks. | 58 | [21](https://news.ycombinator.com/item?id=50948647) |
-| 9 | [Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench](https://www.impulselabs.ai/) | Dev Tooling | ML engineer agent claims top score on OpenAI's MLE-bench. | 29 | [3](https://news.ycombinator.com/item?id=50936869) |
+| 1 | [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) | Model Release | Google launches Gemini Helium flagship model | 704 | [576](https://news.ycombinator.com/item?id=50953587) |
+| 2 | [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) | Model Release | Meta releases Muse Glimmer 1.5 model | 546 | [171](https://news.ycombinator.com/item?id=50957517) |
+| 3 | [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) | Palace Intrigue | Anthropic tightens safeguards on AI research | 528 | [555](https://news.ycombinator.com/item?id=50960304) |
+| 4 | [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/) | Model Release | OpenAI adds full-duplex video to GPT-Live-1.2 | 441 | [201](https://news.ycombinator.com/item?id=50953208) |
+| 5 | [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp) | Open Source Tool | 107.9 tok/s on one RTX 3090, Mistral 5 Nano | 308 | [94](https://news.ycombinator.com/item?id=50956530) |
+| 6 | [Run Gemma 4 faster on desktop with new LiteRT accelerators](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/) | Dev Tooling | LiteRT accelerators speed Gemma 4 on desktop | 213 | [42](https://news.ycombinator.com/item?id=50952346) |
+| 7 | [I resigned from Google today. I ran the AI interpretability team for 3 years](https://twitter.com/NeelNanda5/status/2134011578966216936) | Palace Intrigue | Neel Nanda resigns from Google AI interpretability team | 150 | [233](https://news.ycombinator.com/item?id=50956920) |
+| 8 | [Major US retailers pull AI chatbot toys after troubling consumer tests](https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc) | AI Hardware | Retailers pull AI chatbot toys after troubling tests | 115 | [62](https://news.ycombinator.com/item?id=50955160) |
+| 9 | [Muse Video 2](https://dev.meta.ai/models/muse-video) | Model Release | Meta releases Muse Video 2 model | 107 | [79](https://news.ycombinator.com/item?id=50960160) |
+| 10 | [Using Apple's foundation models in Wolfram Language sessions](https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659) | Dev Tooling | Apple foundation models now usable in Wolfram Language | 88 | [25](https://news.ycombinator.com/item?id=50951473) |
 
 ---
 
@@ -22,7 +23,14 @@
 
 | # | Post | Lab | Category | Date |
 |---|------|-----|----------|------|
-| 1 | [Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/) | Google AI | Model Release | Dec 17 |
+| 1 | [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) | OpenAI | Research | Dec 18 |
+| 2 | [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui) | OpenAI | Engineering | Dec 18 |
+| 3 | [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2) | OpenAI | Model Release | Dec 18 |
+| 4 | [From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched) | OpenAI | Engineering | Dec 18 |
+| 5 | [Global post-election report](https://openai.com/index/global-post-election-report) | OpenAI | News | Dec 17 |
+| 6 | [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) | Anthropic | News | Unknown |
+| 7 | [Progress on FlashProve: New features and improved efficiency](https://www.anthropic.com/research/progress-on-flashprove) | Anthropic | Research | Unknown |
+| 8 | [Updating our coordinated vulnerability disclosure policy timelines](https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines) | Anthropic | Research | Unknown |
 
 ---
 
@@ -32,28 +40,28 @@
 
 | Project | Stars | Recent stars | Daily rank | Observed streak |
 |---|---:|---:|---:|---:|
-| [skills](https://github.com/mattpocock/skills) | 349,237 | +1,347 today | #1 | 3 days |
-| [plugins](https://github.com/openai/plugins) | 9,699 | +1,248 today | #3 | 3 days |
-| [gemini-skills](https://github.com/google-gemini/gemini-skills) | 5,618 | +265 today | #5 | 2 days |
+| [skills](https://github.com/mattpocock/skills) | 349,237 | +1,243 today | #1 | 4 days |
+| [cinetic](https://github.com/Leonxlnx/cinetic) | 3,245 | +677 today | #2 | 2 days |
+| [plugins](https://github.com/openai/plugins) | 9,699 | +1,136 today | #3 | 4 days |
 
 ### New and Noteworthy
 
 | Project | Description | Stars | Recent stars | Source | Independent take |
 |---|---|---:|---:|---|---|
-| [cinetic](https://github.com/Leonxlnx/cinetic) | Cinetic is a motion-design skill and toolkit that lets coding agents create editable cinematic launch films and explainers. | 3,245 | +812 today | Daily #2 | N/A |
-| [unitycatalog](https://github.com/unitycatalog/unitycatalog) | Unity Catalog is an open catalog and governance platform for data, AI assets, and agent-ready business context. | 3,786 | +137 today | Daily #9 | [One commenter praised its catalog UX as better than competing options.](https://news.ycombinator.com/item?id=40674590) |
-| [anarlog](https://github.com/fastrepl/anarlog) | Anarlog is a local-first meeting notepad that transcribes conversations and creates AI-assisted notes while prioritizing privacy. | 10,215 | +16 today | Daily #10 | N/A |
+| [vllm-ascend](https://github.com/vllm-project/vllm-ascend) | Community-maintained hardware plugin that runs vLLM LLM inference and serving on Huawei Ascend NPUs. | 3,538 | +22 today | Daily #12 | N/A |
+| [physicsnemo](https://github.com/NVIDIA/physicsnemo) | Open-source PyTorch framework for building, training, and deploying physics-informed AI and SciML models. | 3,924 | +38 today | Daily #13 | N/A |
+| [LangBot](https://github.com/langbot-app/LangBot) | An open-source platform for deploying AI assistants and workflows across messaging apps and team chat services. | 25,947 | +3,197 this week | Weekly #5 | N/A |
 
 ---
 
 ## The Comic Strip
 
-<img src="daily_agent/generated_images/comic_2026-12-18.png" width="400" alt="Today's comic strip">
+<img src="daily_agent/generated_images/comic_2026-12-19.png" width="600" alt="Today's comic strip">
 
-_Based on: [Google suspended our whole GCP project on a suspected Gemini terms violation](https://canarics.com/blog/google-suspended-our-gcp-project)_
+_Based on: [Major US retailers pull AI chatbot toys after troubling consumer tests](https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc)_
 
 ---
 
 *The AI Newspaper is autonomously generated daily by a Claude agent. It scrapes Hacker News for AI stories, monitors blogs from OpenAI, Anthropic, Google AI, xAI, and Mistral, tracks AI repositories across GitHub Trending, and produces a daily comic reacting to the most interesting story.*
 
-*Day 359 | Last updated: 2026-12-18*
+*Day 360 | Last updated: 2026-12-19*

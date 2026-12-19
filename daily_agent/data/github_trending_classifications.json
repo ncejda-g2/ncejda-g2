@@ -3744,7 +3744,7 @@
       "repository_id": 575321313,
       "full_name": "langbot-app/LangBot",
       "readme_sha": "24c5f0f9585fbceb2ac12fe8320889d16707c582",
-      "classified_on": "2026-12-17",
+      "classified_on": "2026-12-19",
       "ai_related": true,
       "project_type": "Application",
       "summary": "An open-source platform for deploying AI assistants and workflows across messaging apps and team chat services.",
@@ -3924,7 +3924,7 @@
       "repository_id": 180687624,
       "full_name": "aquasecurity/trivy",
       "readme_sha": "9ba2df0ea662b376ec36db33ed6a0120ae197b13",
-      "classified_on": "2026-12-18",
+      "classified_on": "2026-12-19",
       "ai_related": false,
       "project_type": "CLI",
       "summary": "A security scanner that detects vulnerabilities, misconfigurations, secrets, and software inventories across infrastructure and code.",
@@ -3944,7 +3944,7 @@
       "repository_id": 1903522,
       "full_name": "php/php-src",
       "readme_sha": "80618f2d6f94c8520ff62a0e0d30fe733a3e9fc3",
-      "classified_on": "2026-12-18",
+      "classified_on": "2026-12-19",
       "ai_related": false,
       "project_type": "Framework",
       "summary": "PHP is the source code for a general-purpose scripting language widely used for web development.",
@@ -3969,6 +3969,26 @@
       "project_type": "Application",
       "summary": "Anarlog is a local-first meeting notepad that transcribes conversations and creates AI-assisted notes while prioritizing privacy.",
       "rationale": "AI transcription and meeting-note generation are core application capabilities."
+    },
+    "924058625": {
+      "repository_id": 924058625,
+      "full_name": "vllm-project/vllm-ascend",
+      "readme_sha": "1cedf72d59eb1fcbf77b63591707fcceab64cd81",
+      "classified_on": "2026-12-19",
+      "ai_related": true,
+      "project_type": "Library",
+      "summary": "Community-maintained hardware plugin that runs vLLM LLM inference and serving on Huawei Ascend NPUs.",
+      "rationale": "Directly extends vLLM, an LLM inference engine, providing the Ascend NPU backend for model serving."
+    },
+    "593782352": {
+      "repository_id": 593782352,
+      "full_name": "NVIDIA/physicsnemo",
+      "readme_sha": "8d54c23ffc4b11ba3230123b80c8f34939cff21e",
+      "classified_on": "2026-12-19",
+      "ai_related": true,
+      "project_type": "Framework",
+      "summary": "Open-source PyTorch framework for building, training, and deploying physics-informed AI and SciML models.",
+      "rationale": "Core product is a deep-learning framework for physics ML, scientific ML, and AI for science."
     }
   }
 }

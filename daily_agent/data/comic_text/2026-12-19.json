@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-12-19",
+  "template_id": "classic_6_panel",
+  "template_filter": "classic",
+  "voice_label": "sight_gag",
+  "fields": {
+    "adjective_first": "triumphant",
+    "adjective_second": "bristling",
+    "narrative_intro": "*A triumphant person and a bristling person discuss retailers pulling AI chatbot toys inside an AI art gallery where every painting has the wrong number of fingers.*",
+    "panel1": "[setup]\nBRISTLING PERSON: \"Major retailers pulled AI chatbot toys after troubling consumer tests.\"",
+    "panel2": "[build]\nTRIUMPHANT PERSON: \"Good news. We got one for the permanent collection.\"\n[Visual: The triumphant person lifts a teddy bear with a speaker grille onto a pristine pedestal.]",
+    "panel3": "[pivot]\nTRIUMPHANT PERSON: \"Want to hear the demo?\"\n[Visual: Their thumb hovers over the bear\u2019s power button. In the painting behind them, a mother looks up from peeling an apple.]",
+    "panel4": "[silent reaction]\n[Visual: The painted mother\u2019s enormous eight-fingered hand shoots out of the frame. Two fingers yank the bear\u2019s plug; the other six catch the cord before it hits the floor.]",
+    "panel5": "[punch]\nBRISTLING PERSON: \"The parental controls are oil on canvas.\"",
+    "panel6": "[button]\n[Visual: The pedestal is empty. Inside the painting, the bear sits on top of the fridge beside a kazoo and an industrial tub of glitter.]"
+  },
+  "narrative_summary": "After retailers pull AI chatbot toys, a gallery tries to demo one and discovers that its painted mother comes with built-in parental controls.",
+  "rationale": "Candidate 5 makes the extra fingers do actual comic work: the painted mother yanks the plug and catches the cord in one move, turning an AI rendering flaw into a child-safety feature. The oil-on-canvas line lands, and the fridge reveal earns a second laugh by filing the bear alongside glitter and a kazoo.",
+  "image_filename": "comic_2026-12-19.png",
+  "story_title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+  "story_url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+  "place": "inside an AI art gallery where every painting has the wrong number of fingers",
+  "hat_pair": [
+    "crash helmet with a tiny windshield wiper on the visor",
+    "foam dartboard hat with a plastic dart stuck in the bullseye"
+  ],
+  "no_news_mode": false
+}

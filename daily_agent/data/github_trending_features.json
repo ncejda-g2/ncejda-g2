@@ -1516,8 +1516,8 @@
       "repository_id": 575321313,
       "full_name": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
-      "total_stars": 21595,
-      "last_full_featured": "2026-12-10"
+      "total_stars": 25947,
+      "last_full_featured": "2026-12-19"
     },
     "1091890109": {
       "repository_id": 1091890109,
@@ -1609,6 +1609,20 @@
       "url": "https://github.com/fastrepl/anarlog",
       "total_stars": 10215,
       "last_full_featured": "2026-12-18"
+    },
+    "924058625": {
+      "repository_id": 924058625,
+      "full_name": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "total_stars": 3538,
+      "last_full_featured": "2026-12-19"
+    },
+    "593782352": {
+      "repository_id": 593782352,
+      "full_name": "NVIDIA/physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "total_stars": 3924,
+      "last_full_featured": "2026-12-19"
     }
   }
 }

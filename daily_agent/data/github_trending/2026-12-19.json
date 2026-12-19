@@ -1,0 +1,479 @@
+{
+  "date": "2026-12-19",
+  "daily": [
+    {
+      "repository_id": 1148788086,
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "rank": 1,
+      "language": "Shell",
+      "period_stars": 1243,
+      "total_stars": 349237,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1393935935,
+      "full_name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "rank": 2,
+      "language": "TypeScript",
+      "period_stars": 677,
+      "total_stars": 3245,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1172963839,
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "rank": 3,
+      "language": "JavaScript",
+      "period_stars": 1136,
+      "total_stars": 9699,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1903522,
+      "full_name": "php/php-src",
+      "url": "https://github.com/php/php-src",
+      "rank": 4,
+      "language": "C",
+      "period_stars": 24,
+      "total_stars": 42014,
+      "ai_related": false
+    },
+    {
+      "repository_id": 1151113612,
+      "full_name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "rank": 5,
+      "language": "Python",
+      "period_stars": 718,
+      "total_stars": 5618,
+      "ai_related": null
+    },
+    {
+      "repository_id": 74627617,
+      "full_name": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "rank": 6,
+      "language": "Python",
+      "period_stars": 719,
+      "total_stars": 64919,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1087192965,
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "rank": 7,
+      "language": "HTML",
+      "period_stars": 1184,
+      "total_stars": 70898,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1073224795,
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "rank": 8,
+      "language": "Shell",
+      "period_stars": 712,
+      "total_stars": 338517,
+      "ai_related": null
+    },
+    {
+      "repository_id": 814708478,
+      "full_name": "unitycatalog/unitycatalog",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "rank": 9,
+      "language": "Java",
+      "period_stars": 68,
+      "total_stars": 3786,
+      "ai_related": null
+    },
+    {
+      "repository_id": 900550981,
+      "full_name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "rank": 10,
+      "language": "Rust",
+      "period_stars": 24,
+      "total_stars": 10215,
+      "ai_related": null
+    },
+    {
+      "repository_id": 180687624,
+      "full_name": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "rank": 11,
+      "language": "Go",
+      "period_stars": 323,
+      "total_stars": 41196,
+      "ai_related": false
+    },
+    {
+      "repository_id": 924058625,
+      "full_name": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "rank": 12,
+      "language": "Python",
+      "period_stars": 22,
+      "total_stars": 3538,
+      "ai_related": true
+    },
+    {
+      "repository_id": 593782352,
+      "full_name": "NVIDIA/physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "rank": 13,
+      "language": "Python",
+      "period_stars": 38,
+      "total_stars": 3924,
+      "ai_related": true
+    }
+  ],
+  "weekly": [
+    {
+      "repository_id": 997390194,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "rank": 1,
+      "language": "Python",
+      "period_stars": 8898,
+      "total_stars": 16069,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1413906275,
+      "full_name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "rank": 2,
+      "language": "TypeScript",
+      "period_stars": 12361,
+      "total_stars": 17302,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1164477708,
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "rank": 3,
+      "language": "JavaScript",
+      "period_stars": 6346,
+      "total_stars": 41956,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1172963839,
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "rank": 4,
+      "language": "JavaScript",
+      "period_stars": 3250,
+      "total_stars": 9699,
+      "ai_related": null
+    },
+    {
+      "repository_id": 575321313,
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "rank": 5,
+      "language": "Python",
+      "period_stars": 3197,
+      "total_stars": 25947,
+      "ai_related": true
+    },
+    {
+      "repository_id": null,
+      "full_name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "rank": 6,
+      "language": "Rust",
+      "period_stars": 11510,
+      "total_stars": null,
+      "ai_related": null
+    },
+    {
+      "repository_id": 505576546,
+      "full_name": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "rank": 7,
+      "language": "Rust",
+      "period_stars": 2593,
+      "total_stars": null,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1087192965,
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "rank": 8,
+      "language": "HTML",
+      "period_stars": 3360,
+      "total_stars": 70898,
+      "ai_related": null
+    },
+    {
+      "repository_id": 897335799,
+      "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "rank": 9,
+      "language": "Lua",
+      "period_stars": 293,
+      "total_stars": null,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1267145484,
+      "full_name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "rank": 10,
+      "language": "Rust",
+      "period_stars": 4978,
+      "total_stars": 14504,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1130564872,
+      "full_name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "rank": 11,
+      "language": "TypeScript",
+      "period_stars": 2963,
+      "total_stars": 92876,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1024554267,
+      "full_name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "rank": 12,
+      "language": "Python",
+      "period_stars": 3924,
+      "total_stars": 271048,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1393935935,
+      "full_name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "rank": 13,
+      "language": "TypeScript",
+      "period_stars": 1599,
+      "total_stars": 3245,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1011567289,
+      "full_name": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "rank": 14,
+      "language": "Python",
+      "period_stars": 1406,
+      "total_stars": 44916,
+      "ai_related": null
+    },
+    {
+      "repository_id": null,
+      "full_name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "rank": 15,
+      "language": "C++",
+      "period_stars": 2300,
+      "total_stars": null,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1183888342,
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "rank": 16,
+      "language": "TypeScript",
+      "period_stars": 19242,
+      "total_stars": 100391,
+      "ai_related": null
+    }
+  ],
+  "monthly": [
+    {
+      "repository_id": 1410961834,
+      "full_name": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "rank": 1,
+      "language": "Go",
+      "period_stars": 38149,
+      "total_stars": 38988,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1229774092,
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "rank": 2,
+      "language": "Python",
+      "period_stars": 29282,
+      "total_stars": 8331,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1172963839,
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "rank": 3,
+      "language": "JavaScript",
+      "period_stars": 3939,
+      "total_stars": 9699,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1140843380,
+      "full_name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "rank": 4,
+      "language": "Python",
+      "period_stars": 16343,
+      "total_stars": 67849,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1176011916,
+      "full_name": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "rank": 5,
+      "language": "Python",
+      "period_stars": 15466,
+      "total_stars": null,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1135847870,
+      "full_name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "rank": 6,
+      "language": "TypeScript",
+      "period_stars": 8274,
+      "total_stars": 9593,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1153130349,
+      "full_name": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "rank": 7,
+      "language": "TypeScript",
+      "period_stars": 40618,
+      "total_stars": 33342,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1061041576,
+      "full_name": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "rank": 8,
+      "language": "Python",
+      "period_stars": 6113,
+      "total_stars": 38477,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1140229822,
+      "full_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "rank": 9,
+      "language": "TypeScript",
+      "period_stars": 9226,
+      "total_stars": 16764,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1183888342,
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "rank": 10,
+      "language": "TypeScript",
+      "period_stars": 66334,
+      "total_stars": 100391,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1197515131,
+      "full_name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "rank": 11,
+      "language": "",
+      "period_stars": 14779,
+      "total_stars": null,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1061953414,
+      "full_name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "rank": 12,
+      "language": "Python",
+      "period_stars": 12830,
+      "total_stars": 188343,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1073224795,
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "rank": 13,
+      "language": "Shell",
+      "period_stars": 23336,
+      "total_stars": 338517,
+      "ai_related": null
+    },
+    {
+      "repository_id": 834369920,
+      "full_name": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "rank": 14,
+      "language": "Python",
+      "period_stars": 11298,
+      "total_stars": 55722,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1164477708,
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "rank": 15,
+      "language": "JavaScript",
+      "period_stars": 8378,
+      "total_stars": 41956,
+      "ai_related": null
+    },
+    {
+      "repository_id": null,
+      "full_name": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "rank": 16,
+      "language": "HTML",
+      "period_stars": 3180,
+      "total_stars": null,
+      "ai_related": null
+    },
+    {
+      "repository_id": 808045485,
+      "full_name": "LadybirdBrowser/ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "rank": 17,
+      "language": "Rust",
+      "period_stars": 5331,
+      "total_stars": null,
+      "ai_related": null
+    },
+    {
+      "repository_id": null,
+      "full_name": "kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "rank": 18,
+      "language": "Python",
+      "period_stars": 9776,
+      "total_stars": null,
+      "ai_related": null
+    }
+  ]
+}
