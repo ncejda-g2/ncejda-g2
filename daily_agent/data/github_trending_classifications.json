@@ -1023,12 +1023,12 @@
     "1231148626": {
       "repository_id": 1231148626,
       "full_name": "antirez/ds4",
-      "readme_sha": "02ed4c8a8de1dc36ad7b3592302cc8721f7c4d84",
-      "classified_on": "2026-08-04",
+      "readme_sha": "eafda00ba754cdbe4b726733e6b9556eb568cb4d",
+      "classified_on": "2026-12-20",
       "ai_related": true,
-      "project_type": "Framework",
-      "summary": "Local inference engine for running DeepSeek and GLM models on Metal, CUDA, and ROCm.",
-      "rationale": "Specialized framework for efficient local LLM inference; core product is AI model deployment infrastructure with quantization, multi-GPU support, and distributed tensor parallelism."
+      "project_type": "Application",
+      "summary": "Native local inference engine running large language models such as DeepSeek and GLM on consumer hardware.",
+      "rationale": "Core product is an LLM inference engine with CLI, server, and coding agent; unambiguously AI-focused."
     },
     "1216785679": {
       "repository_id": 1216785679,
@@ -3989,6 +3989,46 @@
       "project_type": "Framework",
       "summary": "Open-source PyTorch framework for building, training, and deploying physics-informed AI and SciML models.",
       "rationale": "Core product is a deep-learning framework for physics ML, scientific ML, and AI for science."
+    },
+    "1189671154": {
+      "repository_id": 1189671154,
+      "full_name": "google/GNM",
+      "readme_sha": "03b2c62f858ac9bbce3a1575070ce699d0b9289a",
+      "classified_on": "2026-12-20",
+      "ai_related": true,
+      "project_type": "Model",
+      "summary": "Google's open ecosystem of parametric 3D human head models plus monocular fitting and perception tools.",
+      "rationale": "Statistical generative 3D human models and inference stack used in computer vision and generative AI; core subject is AI modeling."
+    },
+    "1134426800": {
+      "repository_id": 1134426800,
+      "full_name": "sickn33/agentic-awesome-skills",
+      "readme_sha": "d87194d5e96e903b60bb39a5505c811c36fabe04",
+      "classified_on": "2026-12-20",
+      "ai_related": true,
+      "project_type": "Collection",
+      "summary": "Large catalog of installable SKILL.md skills for AI coding agents like Claude Code, Codex, and Cursor.",
+      "rationale": "Curated collection organized entirely around AI agent skills and tooling, so AI is the organizing subject."
+    },
+    "1043885575": {
+      "repository_id": 1043885575,
+      "full_name": "HiveForensics-AI/knolo-core",
+      "readme_sha": "8e9bdff148210523056ac60bb9c84564a453c48a",
+      "classified_on": "2026-12-20",
+      "ai_related": true,
+      "project_type": "Framework",
+      "summary": "Open framework letting AI agents pack, mount, and verify portable knowledge images over MCP.",
+      "rationale": "Knowledge/retrieval infrastructure explicitly built for LLM agents and RAG workflows; AI is material to its purpose."
+    },
+    "1017550802": {
+      "repository_id": 1017550802,
+      "full_name": "0x4m4/hexstrike-ai",
+      "readme_sha": "eeb3b3e8585051339189cdf10f49e5cdcd60c8ac",
+      "classified_on": "2026-12-20",
+      "ai_related": true,
+      "project_type": "Application",
+      "summary": "MCP server exposing 150+ security tools so AI agents can autonomously run penetration tests.",
+      "rationale": "Built as an AI agent integration layer for offensive security automation; AI agents are central to its function."
     }
   }
 }

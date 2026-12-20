@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-12-20",
+  "template_id": "classic_6_panel",
+  "template_filter": "classic",
+  "voice_label": "sight_gag",
+  "fields": {
+    "adjective_first": "pouting",
+    "adjective_second": "quizzical",
+    "narrative_intro": "*A pouting person and a quizzical person discuss Opus 5.5 flagging healthy blood-cell data on a deserted island with only an AI companion and spotty WiFi.*",
+    "panel1": "[setup]\nPOUTING PERSON: \"Opus 5.5 used to plot blood cells from healthy donors.\"\n[Visual: Two pastel blobs huddle over a laptop on a driftwood desk. The pouting person holds up a page of pastel dots.]",
+    "panel2": "[build]\nQUIZZICAL PERSON: \"That's the whole project? Dots?\"\nPOUTING PERSON: \"$100 for Claude for Science. Worked great for two months.\"",
+    "panel3": "[pivot]\nPOUTING PERSON: \"Now it just says \u2018Details: [bio].\u2019\"\n[Visual: A tiny yellow pull tab pops out of the laptop.]",
+    "panel4": "[silent reaction]\n[Visual: An enormous yellow life raft inflates under the laptop and shoves both people into the surf. The pouting person holds the scatterplot overhead to keep it dry.]",
+    "panel5": "[punch]\nQUIZZICAL PERSON: \"Oh. The safeguards are for Claude.\"",
+    "panel6": "[button]\n[Visual: As the raft drifts out, a tiny robotic arm lowers a ring buoy past both people and plucks the pouting person's credit card out of the water.]"
+  },
+  "narrative_summary": "When Opus 5.5 flags a benign blood-cell scatterplot, its emergency raft saves the laptop and the subscriber\u2019s credit card, leaving the scientists in the surf.",
+  "rationale": "The raft turns \u201csafeguards\u201d into a sight gag, then the rescue arm reaches past both scientists to save the credit card. Where Candidate 2\u2019s hatching receipts illustrate the punchline we just heard, Candidate 5\u2019s final panel adds a joke without saying a word.",
+  "image_filename": "comic_2026-12-20.png",
+  "story_title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
+  "story_url": "https://news.ycombinator.com/item?id=50968353",
+  "place": "on a deserted island with only an AI companion and spotty WiFi",
+  "hat_pair": [
+    "plague-doctor beaked hat",
+    "foam typewriter hat with tiny keys across the brim and a paper scroll poking up from the top"
+  ],
+  "no_news_mode": false
+}

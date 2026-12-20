@@ -1623,6 +1623,27 @@
       "url": "https://github.com/NVIDIA/physicsnemo",
       "total_stars": 3924,
       "last_full_featured": "2026-12-19"
+    },
+    "1189671154": {
+      "repository_id": 1189671154,
+      "full_name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "total_stars": 3475,
+      "last_full_featured": "2026-12-20"
+    },
+    "1134426800": {
+      "repository_id": 1134426800,
+      "full_name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "total_stars": 52394,
+      "last_full_featured": "2026-12-20"
+    },
+    "1043885575": {
+      "repository_id": 1043885575,
+      "full_name": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "total_stars": 585,
+      "last_full_featured": "2026-12-20"
     }
   }
 }
