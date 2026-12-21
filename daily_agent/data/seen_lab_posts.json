@@ -1,6 +1,5 @@
 {
   "posts": {
-    "https://www.anthropic.com/news/ipo-close": "2026-11-20",
     "https://www.anthropic.com/research/how-we-contain-claude": "2026-11-22",
     "https://www.anthropic.com/research/april-23-postmortem": "2026-11-22",
     "https://www.anthropic.com/research/managed-agents": "2026-11-22",
@@ -83,6 +82,8 @@
     "https://www.anthropic.com/news/model-hardware-standard-arm": "2026-12-17",
     "https://www.anthropic.com/news/expanding-safeguards-ai-research": "2026-12-19",
     "https://www.anthropic.com/research/progress-on-flashprove": "2026-12-19",
-    "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines": "2026-12-19"
+    "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines": "2026-12-19",
+    "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": "2026-12-21",
+    "https://www.anthropic.com/research/claude-black-hole-physics": "2026-12-21"
   }
 }

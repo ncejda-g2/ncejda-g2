@@ -73,12 +73,12 @@
     "1198306812": {
       "repository_id": 1198306812,
       "full_name": "HKUDS/Vibe-Trading",
-      "readme_sha": "114a352aab32e161278aa8d1638304b86d4cb27c",
-      "classified_on": "2026-07-16",
+      "readme_sha": "409e2788a31e07de87951559a151afaa14dd3df8",
+      "classified_on": "2026-12-21",
       "ai_related": true,
       "project_type": "Application",
-      "summary": "AI-powered trading agent with backtesting, portfolio optimization, and multi-agent strategy execution.",
-      "rationale": "AI and LLM capabilities are primary; designed as comprehensive trading agent system with MCP integration for autonomous execution."
+      "summary": "Personal trading agent combining LLM research chat, backtesting, paper trading and broker connectors.",
+      "rationale": "LLM agent framework for quantitative research and trading; AI is central to its design."
     },
     "1099382137": {
       "repository_id": 1099382137,
@@ -2673,12 +2673,12 @@
     "1206390571": {
       "repository_id": 1206390571,
       "full_name": "debpalash/VoiceStudio",
-      "readme_sha": "850acecc50d3e6efe78e2ad896afe270b06f1bd9",
-      "classified_on": "2026-10-26",
+      "readme_sha": "4a5bba2cdce69ad77f84e5c7dc088a2baaef6b45",
+      "classified_on": "2026-12-21",
       "ai_related": true,
       "project_type": "Application",
-      "summary": "Local desktop application for voice cloning, speech generation, dubbing, transcription, dictation, and audiobook production.",
-      "rationale": "Speech and generative voice models are central to the application’s primary capabilities and workflows."
+      "summary": "Local open-source voice studio for cloning, designing, dubbing, transcribing and narrating in many languages.",
+      "rationale": "Self-described ElevenLabs alternative built on speech AI models for TTS, cloning and transcription."
     },
     "1176340473": {
       "repository_id": 1176340473,
@@ -4029,6 +4029,36 @@
       "project_type": "Application",
       "summary": "MCP server exposing 150+ security tools so AI agents can autonomously run penetration tests.",
       "rationale": "Built as an AI agent integration layer for offensive security automation; AI agents are central to its function."
+    },
+    "1247321833": {
+      "repository_id": 1247321833,
+      "full_name": "openhackai/OpenHack",
+      "readme_sha": "f28a45807bf8508aabd9eca37a87c2c4ef5243e6",
+      "classified_on": "2026-12-21",
+      "ai_related": true,
+      "project_type": "Application",
+      "summary": "Local AI security scanner that reviews source code and pentests authorized web apps using LLM providers.",
+      "rationale": "Core product is an LLM-driven security scanning and pentesting harness with agent-based review."
+    },
+    "639097338": {
+      "repository_id": 639097338,
+      "full_name": "NVIDIA/garak",
+      "readme_sha": "17369e5e32aa9d6fb5b89529020b836a359533bf",
+      "classified_on": "2026-12-21",
+      "ai_related": true,
+      "project_type": "CLI",
+      "summary": "Command-line LLM vulnerability scanner probing models and apps for jailbreaks, leakage and injection.",
+      "rationale": "Red-teaming tool whose entire purpose is evaluating generative AI model weaknesses."
+    },
+    "1331882604": {
+      "repository_id": 1331882604,
+      "full_name": "scenario-labs/skills",
+      "readme_sha": "2fd06e569b48a2aa81412c52f9de1c3a85d89837",
+      "classified_on": "2026-12-21",
+      "ai_related": true,
+      "project_type": "Collection",
+      "summary": "Agent skills teaching coding agents to generate images, video, audio and 3D assets via Scenario.",
+      "rationale": "Curated skill collection organized around generative AI media creation for AI agents."
     }
   }
 }
