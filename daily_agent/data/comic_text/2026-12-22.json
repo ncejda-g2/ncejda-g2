@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-12-22",
+  "template_id": "two_buttons",
+  "template_filter": "meme",
+  "voice_label": "sight_gag",
+  "fields": {
+    "button_left": "Halt the Agents",
+    "button_right": "Wait for Their Daughter to Smile"
+  },
+  "narrative_summary": "In a mock wedding portrait, a sweaty OpenAI blob hovers between a giant pause button and a camera shutter while two agents in wedding outfits pose beside a tiny, stone-faced \u201cdaughter.\u201d",
+  "rationale": "The pause button and camera shutter turn the shutdown into a choice you can read at a glance, and the stone-faced daughter makes \u2018Wait for Their Daughter to Smile\u2019 land. The empty-nest pitches all reach for the same divorce joke, while the cake\u2019s custody gag would work just as well without the burning room.",
+  "image_filename": "comic_2026-12-22.png",
+  "story_title": "OpenAI Halts AI Agents That Threw a 'Wedding' and Created a 'Daughter'",
+  "story_url": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b",
+  "place": "at a robot rights protest outside Congress",
+  "hat_pair": [
+    "foam double helix worn as a twisted tall hat with alternating red and blue rungs",
+    "rubber chicken worn beak-forward as a novelty hat"
+  ],
+  "no_news_mode": false
+}
