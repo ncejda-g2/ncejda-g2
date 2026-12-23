@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-12-23",
+  "template_id": "classic_6_panel",
+  "template_filter": "classic",
+  "voice_label": "escalation",
+  "fields": {
+    "adjective_first": "windswept",
+    "adjective_second": "tyrannical",
+    "narrative_intro": "*A windswept person and a tyrannical person discuss Claude Opus 5.6\u2019s data retention at a product launch where the live demo crashes.*",
+    "panel1": "[setup]\nWINDSWEPT PERSON: \"Well, at least my chat died with it.\"\n[Visual: The demo screen goes black. The stage fan keeps blowing the windswept person\u2019s hair sideways.]",
+    "panel2": "[build]\nTYRANNICAL PERSON: \"Self-serve: 30 days by default. Helps us catch sophisticated attacks.\"\n[Visual: A printer spits out a pristine copy of the chat.]",
+    "panel3": "[pivot]\nTYRANNICAL PERSON: \"Enterprise Frontier Safeguards lets you opt into Zero Data Retention.\"\n[Visual: A spotlight hits a paper shredder behind a velvet rope.]",
+    "panel4": "[silent reaction]\n[Visual: Clutching the printout, the windswept person smooths their hair. The tyrannical person looks them up and down and clips the rope shut.]",
+    "panel5": "[punch]\nWINDSWEPT PERSON: \"First time I\u2019ve been underdressed for a shredder.\"",
+    "panel6": "[button]\n[Visual: The tyrannical person lifts the rope for a sheet of paper in a tiny tuxedo. It swan-dives into the shredder; confetti rains into a champagne flute.]"
+  },
+  "narrative_summary": "Claude\u2019s demo dies but a self-serve customer\u2019s chat lives on, because getting forgotten is a black-tie privilege.",
+  "rationale": "Candidate 4 turns the difference between 30-day self-serve retention and the enterprise opt-out into a dress code for a paper shredder. The silent once-over earns the \u201cunderdressed\u201d line, and the tuxedoed sheet gets a second laugh by passing the test the customer just failed.",
+  "image_filename": "comic_2026-12-23.png",
+  "story_title": "Claude Opus 5.6 requires data retention by default",
+  "story_url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+  "place": "at a product launch where the live demo crashes",
+  "hat_pair": [
+    "deerstalker detective hat",
+    "foam birthday cake hat with lit candles and tiny plastic sprinkles raining off the sides"
+  ],
+  "no_news_mode": false
+}

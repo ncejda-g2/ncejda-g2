@@ -1243,12 +1243,12 @@
     "1197652028": {
       "repository_id": 1197652028,
       "full_name": "google/skills",
-      "readme_sha": "143292c4af551f9dbc62a527bba8a57cb0576732",
-      "classified_on": "2026-11-05",
+      "readme_sha": "6087c940ba5b3b5b903c5a83a37cdcc2eb762e9b",
+      "classified_on": "2026-12-23",
       "ai_related": true,
       "project_type": "Collection",
-      "summary": "A collection of agent skills covering Google Cloud products, technologies, AI platforms, and developer workflows.",
-      "rationale": "The repository is explicitly organized around agent skills, including extensive Google Cloud AI and machine-learning capabilities."
+      "summary": "Curated collection of Agent Skills for Google products, including Google Cloud and AI/ML workflows.",
+      "rationale": "A skill collection intended for AI agents, with substantial AI/ML and agent-platform content."
     },
     "909213664": {
       "repository_id": 909213664,
@@ -4044,7 +4044,7 @@
       "repository_id": 639097338,
       "full_name": "NVIDIA/garak",
       "readme_sha": "17369e5e32aa9d6fb5b89529020b836a359533bf",
-      "classified_on": "2026-12-21",
+      "classified_on": "2026-12-23",
       "ai_related": true,
       "project_type": "CLI",
       "summary": "Command-line LLM vulnerability scanner probing models and apps for jailbreaks, leakage and injection.",
@@ -4059,6 +4059,36 @@
       "project_type": "Collection",
       "summary": "Agent skills teaching coding agents to generate images, video, audio and 3D assets via Scenario.",
       "rationale": "Curated skill collection organized around generative AI media creation for AI agents."
+    },
+    "1308157901": {
+      "repository_id": 1308157901,
+      "full_name": "NVIDIA/NOCA",
+      "readme_sha": "f6356a4eb498487c78a91bd8b96bd8d78aa1f36a",
+      "classified_on": "2026-12-23",
+      "ai_related": true,
+      "project_type": "Application",
+      "summary": "NVIDIA toolkit and CLI for running computer-use AI agents across desktops, browsers, and terminals.",
+      "rationale": "Core product is an AI computer-use agent harness with planning, execution, and assessment roles."
+    },
+    "940018401": {
+      "repository_id": 940018401,
+      "full_name": "deepseek-ai/3FS",
+      "readme_sha": "2fa56366a65d1389e9c7d3207a6f093d10926342",
+      "classified_on": "2026-12-23",
+      "ai_related": true,
+      "project_type": "Application",
+      "summary": "High-performance distributed file system built for AI training, checkpointing, and inference KVCache workloads.",
+      "rationale": "Infrastructure software explicitly designed and organized around AI training and inference storage needs."
+    },
+    "1407951147": {
+      "repository_id": 1407951147,
+      "full_name": "google-research/harness2",
+      "readme_sha": "a5e91206948cd3d5bbed30c2a951923020e780d2",
+      "classified_on": "2026-12-23",
+      "ai_related": true,
+      "project_type": "Research",
+      "summary": "Research framework for recursive agent harnessing that refines prompts, tools, and memory around fixed models.",
+      "rationale": "Google Research release with paper and benchmarks focused on optimizing LLM agent harnesses."
     }
   }
 }

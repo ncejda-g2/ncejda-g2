@@ -466,8 +466,8 @@
       "repository_id": 1197652028,
       "full_name": "google/skills",
       "url": "https://github.com/google/skills",
-      "total_stars": 22122,
-      "last_full_featured": "2026-11-05"
+      "total_stars": 26963,
+      "last_full_featured": "2026-12-23"
     },
     "909213664": {
       "repository_id": 909213664,
@@ -1658,6 +1658,20 @@
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "total_stars": 41304,
       "last_full_featured": "2026-12-21"
+    },
+    "1308157901": {
+      "repository_id": 1308157901,
+      "full_name": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "total_stars": 10105,
+      "last_full_featured": "2026-12-23"
+    },
+    "940018401": {
+      "repository_id": 940018401,
+      "full_name": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "total_stars": 12388,
+      "last_full_featured": "2026-12-23"
     }
   }
 }
