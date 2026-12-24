@@ -1423,12 +1423,12 @@
     "1183888342": {
       "repository_id": 1183888342,
       "full_name": "stablyai/orca",
-      "readme_sha": "dc6b13791676eaf8b8896ba2896d34eb1139e701",
-      "classified_on": "2026-10-21",
+      "readme_sha": "ecf88afab599ec1b651bafbd4c3dd03d9f13ed1f",
+      "classified_on": "2026-12-24",
       "ai_related": true,
       "project_type": "Application",
-      "summary": "Desktop and mobile workspace for running, monitoring, and orchestrating multiple coding agents across isolated worktrees.",
-      "rationale": "AI coding-agent orchestration is the application's primary purpose, including parallel agents, prompts, and agent-driven workflows."
+      "summary": "A cross-platform application for running, orchestrating, reviewing, and remotely controlling coding agents across machines.",
+      "rationale": "Its primary product manages AI coding agents, including orchestration, worktrees, chat, review, and mobile control."
     },
     "1165361576": {
       "repository_id": 1165361576,
@@ -4089,6 +4089,46 @@
       "project_type": "Research",
       "summary": "Research framework for recursive agent harnessing that refines prompts, tools, and memory around fixed models.",
       "rationale": "Google Research release with paper and benchmarks focused on optimizing LLM agent harnesses."
+    },
+    "1106996539": {
+      "repository_id": 1106996539,
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "readme_sha": "715778ef973a23cb6fb006b03b41839e06fb15e4",
+      "classified_on": "2026-12-24",
+      "ai_related": true,
+      "project_type": "Collection",
+      "summary": "An AI design skill providing searchable UI styles, reasoning rules, and generated design systems across platforms.",
+      "rationale": "Its primary purpose is delivering AI-powered UI/UX design intelligence and reusable skills for coding agents."
+    },
+    "1426842914": {
+      "repository_id": 1426842914,
+      "full_name": "google-gemini/demolab",
+      "readme_sha": "a511db61087e333570faa1ae0a7dfa55ae1ebd89",
+      "classified_on": "2026-12-24",
+      "ai_related": true,
+      "project_type": "Collection",
+      "summary": "A collection of Gemini team skills for research, frontend design, visual storytelling, and experimental applications.",
+      "rationale": "The repository is explicitly organized around reusable Gemini and AI coding-agent skills."
+    },
+    "1035029907": {
+      "repository_id": 1035029907,
+      "full_name": "earendil-works/pi",
+      "readme_sha": "54775a545d36a74e390d47b82904cac83835ad70",
+      "classified_on": "2026-12-24",
+      "ai_related": true,
+      "project_type": "CLI",
+      "summary": "An extensible coding-agent CLI and toolkit offering unified LLM APIs, agent execution, tools, and terminal interfaces.",
+      "rationale": "AI agents, LLM providers, tool calling, and coding automation are central to the product."
+    },
+    "1121759870": {
+      "repository_id": 1121759870,
+      "full_name": "kalil0321/reverse-api-engineer",
+      "readme_sha": "c39db3c6906b75e424c424cae016a9c5af5a5064",
+      "classified_on": "2026-12-24",
+      "ai_related": true,
+      "project_type": "CLI",
+      "summary": "A command-line tool that uses browser traffic and AI agents to generate typed clients for website APIs.",
+      "rationale": "AI-driven browsing and model-generated API clients are core functionality rather than incidental integrations."
     }
   }
 }

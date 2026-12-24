@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-12-24",
+  "template_id": "classic_6_panel",
+  "template_filter": "classic",
+  "voice_label": "sight_gag",
+  "fields": {
+    "adjective_first": "nerdy",
+    "adjective_second": "sneering",
+    "narrative_intro": "*A nerdy person and a sneering person discuss Claude 5.6 at an all-hands meeting where the CEO is a deepfake.*",
+    "panel1": "[setup]\nNERDY PERSON: \"Claude 5.6 removed guaranteed JSON outputs.\"\n[Visual: At the all-hands, a giant screen shows the deepfake CEO beside a dismantled JSON shield.]",
+    "panel2": "[build]\nSNEERING PERSON: \"What's Anthropic's fix?\"\nNERDY PERSON: \"Roughly double your max_tokens.\"",
+    "panel3": "[pivot]\nNERDY PERSON: \"It returns empty responses, hallucinated values, or truncated lists.\"\nSNEERING PERSON: \"Then it labels failed batches 'succeeded'\u2014and charges pre-thinking tokens.\"",
+    "panel4": "[silent reaction]\n[Visual: The deepfake CEO freezes mid-smile beside a 30-second countdown; blank JSON, a truncated list, and `schema_enforcement_failed` peek beneath a SUCCESS banner.]",
+    "panel5": "[punch]\nSNEERING PERSON: \"Does the SDK surface the failure or retry?\"\nNERDY PERSON: \"No\u2014it buries `schema_enforcement_failed` under 'succeeded.'\"",
+    "panel6": "[button]\n[Visual: Conveyors labeled \"AWS Bedrock,\" \"OpenAI-compatible SDK,\" and \"Direct API\" feed a token machine marked \"2\u00d7 max_tokens\"; it dispenses blank `{}` and an invoice.]\nSNEERING PERSON: \"Guaranteed billing. Optional JSON.\""
+  },
+  "narrative_summary": "A deepfake CEO presides over an all-hands where Claude 5.6 turns structured output into a paid raffle.",
+  "rationale": "Candidate 5 best converts the story's technical details into a readable visual gag: every route feeds a machine that produces an invoice while dispensing empty JSON. \u201cGuaranteed billing. Optional JSON.\u201d is the cleanest and most economical closing reversal.",
+  "image_filename": "comic_2026-12-24.png",
+  "story_title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+  "story_url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+  "place": "at an all-hands meeting where the CEO is a deepfake",
+  "hat_pair": [
+    "cycling helmet with action-cam",
+    "baseball cap with curled brim"
+  ],
+  "no_news_mode": false
+}
