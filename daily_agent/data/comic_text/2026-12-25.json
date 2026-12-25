@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-12-25",
+  "template_id": "classic_6_panel",
+  "template_filter": "classic",
+  "voice_label": "escalation",
+  "fields": {
+    "adjective_first": "strutting",
+    "adjective_second": "pompous",
+    "narrative_intro": "*A strutting person and a pompous person discuss Codex's music restriction at a live press conference.*",
+    "panel1": "[setup]\nSTRUTTING PERSON: \"On December 24, Codex v0.179.0 silently stopped composing original music.\"",
+    "panel2": "[build]\nPOMPOUS PERSON: \"It still composes\u2014through Sound, which outputs one WAV.\"\nSTRUTTING PERSON: \"No editable MIDI, Python, .xm, or .mod.\"",
+    "panel3": "[pivot]\nPOMPOUS PERSON: \"The Sound plugin\u2019s SKILL.md apparently forbade every editable format.\"",
+    "panel4": "[silent reaction]\n[Visual: The press screen shows a WAV blob beside an editable MIDI piano roll; 85 thumbs-up and 24 hearts revolt, while an Ascolta badge points at the blob.]",
+    "panel5": "[punch]\nPOMPOUS PERSON: \"That\u2019s banning SVG because DALL-E can email you a screenshot.\"",
+    "panel6": "[button]\nSTRUTTING PERSON: \"By Christmas, the 24-hour ban vanished: one deleted Sound SKILL.md line.\"\n[Visual: MIDI, .xm, and .mod files parade past the abandoned WAV while a tiny editor deletes one line.]"
+  },
+  "narrative_summary": "Codex replaces editable compositions with a WAV, then quietly restores them by deleting a single plugin instruction.",
+  "rationale": "Candidate 3 has the strongest actual punchline: the SVG-versus-screenshot analogy cleanly captures why a WAV is not an editable composition, rather than merely repeating the bug report. Its escalation and visual button also use the story\u2019s specific formats and SKILL.md fix without the extra clutter in Candidate 2.",
+  "image_filename": "comic_2026-12-25.png",
+  "story_title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+  "story_url": "https://github.com/openai/codex/issues/70477",
+  "place": "at a live press conference where the AI spokesperson keeps contradicting itself",
+  "hat_pair": [
+    "foam shark-fin hat",
+    "foam hamburger hat with sesame seed bun top and overflowing lettuce fringe"
+  ],
+  "no_news_mode": false
+}
