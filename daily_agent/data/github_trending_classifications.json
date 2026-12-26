@@ -4123,12 +4123,52 @@
     "1121759870": {
       "repository_id": 1121759870,
       "full_name": "kalil0321/reverse-api-engineer",
-      "readme_sha": "c39db3c6906b75e424c424cae016a9c5af5a5064",
-      "classified_on": "2026-12-24",
+      "readme_sha": "7cefe5ed9c1a8c667abe35ea086fe274fde5f6f9",
+      "classified_on": "2026-12-26",
       "ai_related": true,
       "project_type": "CLI",
-      "summary": "A command-line tool that uses browser traffic and AI agents to generate typed clients for website APIs.",
-      "rationale": "AI-driven browsing and model-generated API clients are core functionality rather than incidental integrations."
+      "summary": "CLI captures website network traffic and uses AI agents or models to generate typed API clients.",
+      "rationale": "AI agents and configured models are core to its primary workflow of reverse-engineering websites into API clients."
+    },
+    "1162410458": {
+      "repository_id": 1162410458,
+      "full_name": "Thysrael/Horizon",
+      "readme_sha": "460d01ec03c4491db12f668184dc02f26728df93",
+      "classified_on": "2026-12-26",
+      "ai_related": true,
+      "project_type": "Application",
+      "summary": "AI-powered personal news radar generating daily bilingual briefings from configurable news sources.",
+      "rationale": "AI is central to the application's primary purpose: aggregating news and producing English and Chinese briefings."
+    },
+    "1219400421": {
+      "repository_id": 1219400421,
+      "full_name": "0x0funky/agent-sprite-forge",
+      "readme_sha": "ccf5552ff707e1c7976f2361c7b0ef5b8a4d6fbb",
+      "classified_on": "2026-12-26",
+      "ai_related": true,
+      "project_type": "Collection",
+      "summary": "Agent skills and tools generate game-ready 2D art, animations, maps, and playable browser games.",
+      "rationale": "The repository is explicitly organized around AI agent skills and image-generation workflows for game development."
+    },
+    "31102092": {
+      "repository_id": 31102092,
+      "full_name": "google/or-tools",
+      "readme_sha": "37cab24c9ab957d9f417f7a966b3cbcebe7de56a",
+      "classified_on": "2026-12-26",
+      "ai_related": false,
+      "project_type": "Library",
+      "summary": "Open-source software suite providing constraint programming, linear programming, routing, graph, and optimization algorithms.",
+      "rationale": "This is a general-purpose operations research and optimization library; no material AI focus is indicated."
+    },
+    "986421638": {
+      "repository_id": 986421638,
+      "full_name": "anthropics/claude-code-action",
+      "readme_sha": "b0b5c73821c138b8aefe0b26dc9f269670b03b28",
+      "classified_on": "2026-12-26",
+      "ai_related": true,
+      "project_type": "Application",
+      "summary": "GitHub Action uses Claude Code to answer questions, review pull requests, and implement repository changes.",
+      "rationale": "The action is directly built around Claude, providing AI-powered GitHub issue, pull request, and coding automation."
     }
   }
 }
