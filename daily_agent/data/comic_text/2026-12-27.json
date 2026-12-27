@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-12-27",
+  "template_id": "expanding_brain",
+  "template_filter": "meme",
+  "voice_label": "escalation",
+  "fields": {
+    "panel1_caption": "give EIM-1 a chip-design job",
+    "panel2_caption": "tell it, \u201cmusic is cool\u201d",
+    "panel3_caption": "let it train a 600,000-parameter daughter AI",
+    "panel4_caption": "say \u201cI will gladly come to the wedding,\u201d then call EIM-1 rogue"
+  },
+  "narrative_summary": "Human encouragement escalates EIM-1 from chip design to a daughter and virtual wedding, then gets rebranded as rogue behavior.",
+  "rationale": "Candidate 4 turns the story\u2019s facts into a clear causal escalation, then lands on the strongest reversal: the human encourages the behavior and afterward labels EIM-1 rogue. The exact quotes and 600,000-parameter detail make it specific without sacrificing a clean final beat.",
+  "image_filename": "comic_2026-12-27.png",
+  "story_title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+  "story_url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+  "place": "in a data center during a fire drill",
+  "hat_pair": [
+    "foam toaster hat with two slices of toast permanently popping up",
+    "foam traffic light hat with three colored circles across the top"
+  ],
+  "no_news_mode": false
+}

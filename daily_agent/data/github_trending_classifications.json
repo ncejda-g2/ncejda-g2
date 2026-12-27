@@ -1003,12 +1003,12 @@
     "1165277268": {
       "repository_id": 1165277268,
       "full_name": "Panniantong/Agent-Reach",
-      "readme_sha": "53055f706558775b04150e2f4efdb4d2080ec320",
-      "classified_on": "2026-08-03",
+      "readme_sha": "9d8fba51985dd937976a93bdcfb8d9df9c0e54a3",
+      "classified_on": "2026-12-27",
       "ai_related": true,
-      "project_type": "Application",
-      "summary": "CLI tool enabling AI agents to search and read content across major social platforms.",
-      "rationale": "Explicitly designed as agent infrastructure for LLM-based tools (Claude Code, Cursor, OpenClaw). Primary purpose is providing internet access capabilities specifically for AI agents."
+      "project_type": "CLI",
+      "summary": "CLI that equips AI agents to search and extract content from social, video, community, and web platforms.",
+      "rationale": "Its primary purpose is providing internet access and structured retrieval tools for AI agents."
     },
     "895293282": {
       "repository_id": 895293282,
@@ -4154,7 +4154,7 @@
       "repository_id": 31102092,
       "full_name": "google/or-tools",
       "readme_sha": "37cab24c9ab957d9f417f7a966b3cbcebe7de56a",
-      "classified_on": "2026-12-26",
+      "classified_on": "2026-12-27",
       "ai_related": false,
       "project_type": "Library",
       "summary": "Open-source software suite providing constraint programming, linear programming, routing, graph, and optimization algorithms.",
@@ -4169,6 +4169,36 @@
       "project_type": "Application",
       "summary": "GitHub Action uses Claude Code to answer questions, review pull requests, and implement repository changes.",
       "rationale": "The action is directly built around Claude, providing AI-powered GitHub issue, pull request, and coding automation."
+    },
+    "1210670063": {
+      "repository_id": 1210670063,
+      "full_name": "sergebulaev/linkedin-skills",
+      "readme_sha": "5935b1f8d8fe7d7667b8c4da6d72b39a8054054a",
+      "classified_on": "2026-12-27",
+      "ai_related": true,
+      "project_type": "Collection",
+      "summary": "Collection of Claude Code and Codex skills for drafting, analyzing, and managing LinkedIn marketing content.",
+      "rationale": "The repository is explicitly an AI-agent skill bundle centered on LinkedIn content creation and automation."
+    },
+    "765083837": {
+      "repository_id": 765083837,
+      "full_name": "opendatalab/MinerU",
+      "readme_sha": "abbad51515e333d5d47e8fefc245da0c8eb52fda",
+      "classified_on": "2026-12-27",
+      "ai_related": true,
+      "project_type": "Library",
+      "summary": "Document-processing library converting PDFs and Office files into LLM-ready Markdown or structured JSON outputs.",
+      "rationale": "Its core document extraction, OCR, layout analysis, and LLM-oriented outputs materially support AI workflows."
+    },
+    "537603333": {
+      "repository_id": 537603333,
+      "full_name": "openai/whisper",
+      "readme_sha": "196b48f62d3b6f0b77bac2b7dbc2df5e4cfb070b",
+      "classified_on": "2026-12-27",
+      "ai_related": true,
+      "project_type": "Model",
+      "summary": "Multilingual speech recognition model supporting transcription, translation, language identification, and voice activity detection.",
+      "rationale": "The repository directly provides trained neural models and software for speech recognition and translation tasks."
     }
   }
 }

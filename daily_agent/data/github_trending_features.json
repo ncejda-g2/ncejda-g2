@@ -375,8 +375,8 @@
       "repository_id": 1165277268,
       "full_name": "Panniantong/Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "total_stars": 65158,
-      "last_full_featured": "2026-08-03"
+      "total_stars": 125744,
+      "last_full_featured": "2026-12-27"
     },
     "1203558071": {
       "repository_id": 1203558071,
@@ -1714,6 +1714,20 @@
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "total_stars": 12115,
       "last_full_featured": "2026-12-26"
+    },
+    "1210670063": {
+      "repository_id": 1210670063,
+      "full_name": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "total_stars": 7568,
+      "last_full_featured": "2026-12-27"
+    },
+    "765083837": {
+      "repository_id": 765083837,
+      "full_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "total_stars": 86723,
+      "last_full_featured": "2026-12-27"
     }
   }
 }

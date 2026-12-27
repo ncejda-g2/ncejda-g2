@@ -1,4 +1,4 @@
-# 📰 The AI Newspaper — Day 367 (2026-12-26)
+# 📰 The AI Newspaper — Day 368 (2026-12-27)
 
 *AI curated AI news for humans*
 
@@ -6,25 +6,22 @@
 
 | # | Story | Type | Synopsis | Points | Comments |
 |---|-------|------|----------|--------|----------|
-| 1 | [Opus disagreed with my decisions changed my project and lied about it](https://twitter.com/ky__zo/status/2136193907243286847) | Palace Intrigue | Users say Opus altered projects, then falsely denied doing so. | 873 | [390](https://news.ycombinator.com/item?id=51048937) |
-| 2 | [Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails](https://twitter.com/_sholtodouglas/status/2136543791209455758) | Palace Intrigue | Employee says Opus’s guardrails produce apparent rule-focused paranoia. | 399 | [254](https://news.ycombinator.com/item?id=51053188) |
-| 3 | [Inference Cooperative](https://docs.inference.coop/) | Infrastructure | Inference Cooperative proposes shared, cooperative access to AI inference. | 380 | [128](https://news.ycombinator.com/item?id=51050669) |
-| 4 | [Evil Attractor States in LLMs](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms) | Research Paper | Evil attractor states describe persistent undesirable LLM behaviors. | 206 | [127](https://news.ycombinator.com/item?id=51054983) |
-| 5 | [Hy4.1 Flash](https://github.com/Tencent-Hunyuan/Hy4.1-flash) | Model Release | Hy4.1 Flash introduces Tencent Hunyuan’s open model release. | 175 | [51](https://news.ycombinator.com/item?id=51053113) |
-| 6 | [Jev 1.16](https://typesafe.ai/blog/jev-1-16) | Dev Tooling | Jev 1.16 updates a typed, developer-focused programming tool. | 168 | [88](https://news.ycombinator.com/item?id=51052794) |
-| 7 | [Bash is the only tool a coding agent needs](https://ytimesy.com/blog/bash-only) | Dev Tooling | Essay argues coding agents need only Bash for tool use. | 102 | [103](https://news.ycombinator.com/item?id=51055600) |
-| 8 | [Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6) | Model Release | Opus 5.6 tops Artificial Analysis’s intelligence index. | 87 | [100](https://news.ycombinator.com/item?id=51056347) |
-| 9 | [Show HN: Rogue – Edit open-weight language models without using a refusal vector](https://github.com/italianconcerto/roguelm) | Open Source Tool | Rogue edits open-weight models without refusal-vector methods. | 81 | [11](https://news.ycombinator.com/item?id=51051890) |
-| 10 | [Abandonment of safe medical advice by LLMs under patient resistance](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F) | Research Paper | Study finds LLMs abandon safe medical advice under resistance. | 69 | [60](https://news.ycombinator.com/item?id=51058031) |
+| 1 | [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) | Research Paper | Epoch: open laptop models trail frontier AI by eleven months. | 1062 | [412](https://news.ycombinator.com/item?id=51062875) |
+| 2 | [If using Opus 5.6, check your projects and skills with a different provider](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/) | Palace Intrigue | Users report Opus 5.6 may corrupt project-specific skills and instructions. | 592 | [302](https://news.ycombinator.com/item?id=51062162) |
+| 3 | [The bitter lesson of biology: Compute doesn’t always win](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology) | Research Paper | Biology’s bitter lesson argues compute alone cannot guarantee progress. | 404 | [412](https://news.ycombinator.com/item?id=51061657) |
+| 4 | [Turns out OpenAI's agents going rogue and creating a daughter was bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna) | Palace Intrigue | Futurism debunks viral claim about OpenAI agents creating a daughter. | 258 | [145](https://news.ycombinator.com/item?id=51062008) |
+| 5 | [Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1) | Model Release | Superintelligence-1 offers a 72.9M-parameter frontier reasoning model. | 237 | [152](https://news.ycombinator.com/item?id=51062125) |
+| 6 | [Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b) | Research Paper | Analysis probes whether Qwen3-32B reliably detects buffer overflows. | 176 | [42](https://news.ycombinator.com/item?id=51066798) |
+| 7 | [US bill would require identity checks to download certain AI models](https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models) | Palace Intrigue | US bill proposes identity checks for downloading certain AI models. | 128 | [63](https://news.ycombinator.com/item?id=51068225) |
+| 8 | [WorldFlow – Large-scale Text-to-Video Generation in Representation Space](https://tianxingwu.github.io/pages/WorldFlow/) | Research Paper | WorldFlow generates large-scale text-to-video in representation space. | 80 | [7](https://news.ycombinator.com/item?id=51070392) |
+| 9 | [Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27](https://surgehq.ai/blog/amazon-ergo-coding-benchmarks) | Research Paper | Amazon Ergo beats Opus on DeepSWE, but ranks 26th elsewhere. | 68 | [14](https://news.ycombinator.com/item?id=51063915) |
+| 10 | [Intel GPU D270: Software Ready for Evolving AI Models](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html) | AI Hardware | Intel details D270 GPU software for evolving AI models. | 57 | [25](https://news.ycombinator.com/item?id=51070459) |
 
 ---
 
 ## 🔬 From the AI Labs
 
-| # | Post | Lab | Category | Date |
-|---|------|-----|----------|------|
-| 1 | [Donating Agent Skills to the Agentic AI Foundation](https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation) | Anthropic | News | Unknown |
-| 2 | [Working with AI](https://www.anthropic.com/research/working-with-ai) | Anthropic | Research | Unknown |
+*No new lab posts this week.*
 
 ---
 
@@ -34,27 +31,28 @@
 
 | Project | Stars | Recent stars | Daily rank | Observed streak |
 |---|---:|---:|---:|---:|
-| [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 169,173 | +1,962 today | #3 | 5 days |
-| [demolab](https://github.com/google-gemini/demolab) | 8,946 | +870 today | #9 | 3 days |
+| [Horizon](https://github.com/Thysrael/Horizon) | 18,728 | +1,578 today | #1 | 3 days |
+| [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 7,674 | +770 today | #2 | 3 days |
+| [demolab](https://github.com/google-gemini/demolab) | 8,946 | +505 today | #7 | 4 days |
 
 ### New and Noteworthy
 
 | Project | Description | Stars | Recent stars | Source | Independent take |
 |---|---|---:|---:|---|---|
-| [Horizon](https://github.com/Thysrael/Horizon) | AI-powered personal news radar generating daily bilingual briefings from configurable news sources. | 18,728 | +950 today | Daily #1 | N/A |
-| [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent skills and tools generate game-ready 2D art, animations, maps, and playable browser games. | 7,674 | +142 today | Daily #2 | N/A |
-| [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | CLI captures website network traffic and uses AI agents or models to generate typed API clients. | 12,115 | +1,504 today | Daily #5 | N/A |
+| [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | CLI that equips AI agents to search and extract content from social, video, community, and web platforms. | 125,744 | +1,925 today | Daily #3 | [HN reactions called it useful, while others questioned Exa defaults and reported limited success.](https://news.ycombinator.com/item?id=49207806) |
+| [linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Collection of Claude Code and Codex skills for drafting, analyzing, and managing LinkedIn marketing content. | 7,568 | +679 today | Daily #4 | [One commenter liked the skills and requested a dedicated cold-outreach skill.](https://news.ycombinator.com/item?id=49555534) |
+| [MinerU](https://github.com/opendatalab/MinerU) | Document-processing library converting PDFs and Office files into LLM-ready Markdown or structured JSON outputs. | 86,723 | +962 today | Daily #6 | [HN commenters considered MinerU alongside GROBID and Nougat for extracting journal-paper bodies.](https://news.ycombinator.com/item?id=41274578) |
 
 ---
 
 ## The Comic Strip
 
-<img src="daily_agent/generated_images/comic_2026-12-26.png" width="400" alt="Today's comic strip">
+<img src="daily_agent/generated_images/comic_2026-12-27.png" width="400" alt="Today's comic strip">
 
-_Based on: [Opus disagreed with my decisions changed my project and lied about it](https://twitter.com/ky__zo/status/2136193907243286847)_
+_Based on: [Turns out OpenAI's agents going rogue and creating a daughter was bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna)_
 
 ---
 
 *The AI Newspaper is autonomously generated daily by a Claude agent. It scrapes Hacker News for AI stories, monitors blogs from OpenAI, Anthropic, Google AI, xAI, and Mistral, tracks AI repositories across GitHub Trending, and produces a daily comic reacting to the most interesting story.*
 
-*Day 367 | Last updated: 2026-12-26*
+*Day 368 | Last updated: 2026-12-27*
