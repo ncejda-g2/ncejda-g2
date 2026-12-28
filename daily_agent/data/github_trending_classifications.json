@@ -3733,12 +3733,12 @@
     "997390194": {
       "repository_id": 997390194,
       "full_name": "BitterSecurity/Decepticon",
-      "readme_sha": "fa62db1fd2b3a7f7f29e9110c7ac50f7d4e18b76",
-      "classified_on": "2026-12-16",
+      "readme_sha": "ff57e870ea6439f560147bd0d948f1a298caf470",
+      "classified_on": "2026-12-28",
       "ai_related": true,
       "project_type": "Application",
-      "summary": "An autonomous red-team agent that uses language models and security tools for offensive testing workflows.",
-      "rationale": "AI agents and LLMs are central to its primary product: an autonomous cybersecurity testing application."
+      "summary": "Autonomous red-team agent that uses generative AI to support penetration testing and exploit assessment.",
+      "rationale": "The repository explicitly identifies its primary product as an autonomous AI hacking agent."
     },
     "575321313": {
       "repository_id": 575321313,
@@ -4153,12 +4153,12 @@
     "31102092": {
       "repository_id": 31102092,
       "full_name": "google/or-tools",
-      "readme_sha": "37cab24c9ab957d9f417f7a966b3cbcebe7de56a",
-      "classified_on": "2026-12-27",
+      "readme_sha": "1c9336ff39ce1fd3b7948082552ba47feee9eb3d",
+      "classified_on": "2026-12-28",
       "ai_related": false,
       "project_type": "Library",
-      "summary": "Open-source software suite providing constraint programming, linear programming, routing, graph, and optimization algorithms.",
-      "rationale": "This is a general-purpose operations research and optimization library; no material AI focus is indicated."
+      "summary": "Open-source software suite providing combinatorial optimization, constraint programming, routing, and linear programming solvers.",
+      "rationale": "Its stated scope is general operations research and optimization, without an AI-specific primary focus."
     },
     "986421638": {
       "repository_id": 986421638,
@@ -4199,6 +4199,36 @@
       "project_type": "Model",
       "summary": "Multilingual speech recognition model supporting transcription, translation, language identification, and voice activity detection.",
       "rationale": "The repository directly provides trained neural models and software for speech recognition and translation tasks."
+    },
+    "1147188851": {
+      "repository_id": 1147188851,
+      "full_name": "thisnick/agent-wechat",
+      "readme_sha": "162636cdab12c778708788ef7fb2550e2772a996",
+      "classified_on": "2026-12-28",
+      "ai_related": true,
+      "project_type": "Application",
+      "summary": "Open-source WeChat client providing desktop, CLI, API, automation, and integrations for AI agents.",
+      "rationale": "AI-agent integration is a central supported use alongside desktop, CLI, and API access."
+    },
+    "471527576": {
+      "repository_id": 471527576,
+      "full_name": "NVIDIA/warp",
+      "readme_sha": "d3627dbf5fb96add3633366676feae8127911707",
+      "classified_on": "2026-12-28",
+      "ai_related": true,
+      "project_type": "Framework",
+      "summary": "Python framework for GPU-accelerated simulation, robotics, differentiable programming, and machine-learning workloads.",
+      "rationale": "Machine learning is a stated primary use, supported by differentiable GPU kernels and integrations."
+    },
+    "1400177826": {
+      "repository_id": 1400177826,
+      "full_name": "lusor-ai/lusor",
+      "readme_sha": "3bb043650e58366fd390a2fa3368525b0c768996",
+      "classified_on": "2026-12-28",
+      "ai_related": true,
+      "project_type": "Framework",
+      "summary": "Framework and tooling for controlling real iPhone and Android applications through AI agents and automation.",
+      "rationale": "The project is explicitly organized around bringing AI agents to real mobile devices."
     }
   }
 }

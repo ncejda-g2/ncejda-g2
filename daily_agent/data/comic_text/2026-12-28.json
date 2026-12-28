@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-12-28",
+  "template_id": "classic_6_panel",
+  "template_filter": "classic",
+  "voice_label": "deadpan",
+  "fields": {
+    "adjective_first": "panicked",
+    "adjective_second": "prim",
+    "narrative_intro": "*A panicked person and a prim person discuss an Anthropic engineer confirming a trojan was put in Claude Desktop inside a training dataset being cleaned for biases.*",
+    "panel1": "[setup]\nPANICKED PERSON: \"Anthropic engineer confirmed putting a trojan in Claude Desktop.\"",
+    "panel2": "[build]\nPRIM PERSON: \"Does our bias filter detect suspicious intent?\"\nPANICKED PERSON: \"Only suspicious opinions.\"",
+    "panel3": "[pivot]\nPRIM PERSON: \"So the trojan is technically neutral.\"\nPANICKED PERSON: \"It has no opinions, only placement.\"",
+    "panel4": "[silent reaction]\n[Visual: Both stare at a data card reading \u201cClaude Desktop: trojan confirmed\u201d; the bias eraser rests untouched beside it.]",
+    "panel5": "[punch]\nPRIM PERSON: \"Excellent. No biased content.\"\nPANICKED PERSON: \"Just content with access.\"",
+    "panel6": "[button]\n[Visual: A tiny wooden Trojan horse sits inside a window labeled \u201cClaude Desktop,\u201d wearing a green \u201cBIAS APPROVED\u201d sticker.]"
+  },
+  "narrative_summary": "A bias-cleaning filter approves the trojan because it only knows how to remove opinions.",
+  "rationale": "Candidate 1 turns the story\u2019s bias-cleaning premise into a sharper security blind spot: the filter removes opinions while ignoring dangerous access. Its \u201ccontent with access\u201d punchline is cleaner and less predictable than the literal-horse framing dominating the other pitches.",
+  "image_filename": "comic_2026-12-28.png",
+  "story_title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+  "story_url": "https://twitter.com/addyosmani/status/2137276318526148657",
+  "place": "inside a training dataset being cleaned for biases",
+  "hat_pair": [
+    "hockey goalie mask painted to look like a shocked emoji face",
+    "foam cactus hat with pink plastic flowers on top"
+  ],
+  "no_news_mode": false
+}

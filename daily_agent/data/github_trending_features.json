@@ -1509,8 +1509,8 @@
       "repository_id": 997390194,
       "full_name": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "total_stars": 16069,
-      "last_full_featured": "2026-12-16"
+      "total_stars": 27028,
+      "last_full_featured": "2026-12-28"
     },
     "575321313": {
       "repository_id": 575321313,
@@ -1728,6 +1728,20 @@
       "url": "https://github.com/opendatalab/MinerU",
       "total_stars": 86723,
       "last_full_featured": "2026-12-27"
+    },
+    "1147188851": {
+      "repository_id": 1147188851,
+      "full_name": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "total_stars": 2996,
+      "last_full_featured": "2026-12-28"
+    },
+    "471527576": {
+      "repository_id": 471527576,
+      "full_name": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "total_stars": 8471,
+      "last_full_featured": "2026-12-28"
     }
   }
 }
