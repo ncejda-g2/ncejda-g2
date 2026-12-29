@@ -14,11 +14,11 @@
       "repository_id": 1148788086,
       "full_name": "mattpocock/skills",
       "readme_sha": "ec29f5a0ef61c31fd2314f48378877b97708087a",
-      "classified_on": "2026-12-16",
+      "classified_on": "2026-12-29",
       "ai_related": true,
       "project_type": "Collection",
-      "summary": "A collection of composable agent skills for engineering and productivity workflows across coding agents and models.",
-      "rationale": "The skills are explicitly designed to guide AI coding agents and are the repository’s primary content."
+      "summary": "Collection of composable engineering skills designed to guide coding agents across development and productivity workflows.",
+      "rationale": "The repository is explicitly organized around reusable skills for Claude Code, Codex, Copilot, and other AI agents."
     },
     "1006414368": {
       "repository_id": 1006414368,
@@ -593,12 +593,12 @@
     "1097346685": {
       "repository_id": 1097346685,
       "full_name": "pbakaus/impeccable",
-      "readme_sha": "555fd9a67de957c750950e62bf1baad167f61b00",
-      "classified_on": "2026-11-06",
+      "readme_sha": "ac4dedf50913431ee412e0ded8a2aeda0d05c11c",
+      "classified_on": "2026-12-29",
       "ai_related": true,
-      "project_type": "Collection",
-      "summary": "Agent skill collection provides design commands, reviews, audits, and deterministic checks for coding-agent-built interfaces.",
-      "rationale": "The repository directly organizes tools and skills for coding agents to design, review, and improve user interfaces."
+      "project_type": "CLI",
+      "summary": "Agent skills and command-line tooling for improving interface design, reviewing usability, and detecting recurring frontend quality problems.",
+      "rationale": "Its primary product equips coding agents with design commands, critique workflows, audits, and deterministic interface checks."
     },
     "822285449": {
       "repository_id": 822285449,
@@ -4229,6 +4229,36 @@
       "project_type": "Framework",
       "summary": "Framework and tooling for controlling real iPhone and Android applications through AI agents and automation.",
       "rationale": "The project is explicitly organized around bringing AI agents to real mobile devices."
+    },
+    "1424671157": {
+      "repository_id": 1424671157,
+      "full_name": "shinyobjectz/raea",
+      "readme_sha": "7452aab96fa74042cdcce518a974ed8daef43b52",
+      "classified_on": "2026-12-29",
+      "ai_related": true,
+      "project_type": "Application",
+      "summary": "AI-directed engine for creating videos, motion graphics, three-dimensional scenes, and games using React and TypeScript.",
+      "rationale": "AI agents are central to the application, which turns natural-language requests into rendered creative projects."
+    },
+    "730534580": {
+      "repository_id": 730534580,
+      "full_name": "infiniflow/ragflow",
+      "readme_sha": "a4ab49c0e7daa2aa160a77b244140f56ba870ba5",
+      "classified_on": "2026-12-29",
+      "ai_related": true,
+      "project_type": "Framework",
+      "summary": "Open-source retrieval-augmented generation engine providing agentic retrieval, context management, and document knowledge workflows.",
+      "rationale": "Its primary product is an AI framework for RAG, agent capabilities, document understanding, and grounded answers."
+    },
+    "1417456983": {
+      "repository_id": 1417456983,
+      "full_name": "HeyPuter/everything",
+      "readme_sha": "971a264fff68d87ee6b8149c5488ccc06c36cb75",
+      "classified_on": "2026-12-29",
+      "ai_related": false,
+      "project_type": "Repository",
+      "summary": "Monorepository rebuilding numerous proprietary office, collaboration, creative, productivity, and developer applications as open-source alternatives.",
+      "rationale": "This is a general software reconstruction collection; an AI site builder is only one listed application, not the organizing subject."
     }
   }
 }

@@ -11,8 +11,8 @@
       "repository_id": 1148788086,
       "full_name": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "total_stars": 349237,
-      "last_full_featured": "2026-12-16"
+      "total_stars": 360159,
+      "last_full_featured": "2026-12-29"
     },
     "896144595": {
       "repository_id": 896144595,
@@ -1742,6 +1742,20 @@
       "url": "https://github.com/NVIDIA/warp",
       "total_stars": 8471,
       "last_full_featured": "2026-12-28"
+    },
+    "1424671157": {
+      "repository_id": 1424671157,
+      "full_name": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "total_stars": 7147,
+      "last_full_featured": "2026-12-29"
+    },
+    "730534580": {
+      "repository_id": 730534580,
+      "full_name": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "total_stars": 96425,
+      "last_full_featured": "2026-12-29"
     }
   }
 }
