@@ -594,7 +594,7 @@
       "repository_id": 1097346685,
       "full_name": "pbakaus/impeccable",
       "readme_sha": "ac4dedf50913431ee412e0ded8a2aeda0d05c11c",
-      "classified_on": "2026-12-29",
+      "classified_on": "2026-12-30",
       "ai_related": true,
       "project_type": "CLI",
       "summary": "Agent skills and command-line tooling for improving interface design, reviewing usability, and detecting recurring frontend quality problems.",
@@ -1513,12 +1513,12 @@
     "1140229822": {
       "repository_id": 1140229822,
       "full_name": "cursor/plugins",
-      "readme_sha": "eccbba20a6396cac8e0af8439c185859ce6b61e2",
-      "classified_on": "2026-11-17",
+      "readme_sha": "f42d32412ff45e295fded220ec373668f200100f",
+      "classified_on": "2026-12-30",
       "ai_related": true,
       "project_type": "Collection",
-      "summary": "An official collection of Cursor plugins supporting agent skills, developer workflows, integrations, and AI-powered coding tools.",
-      "rationale": "The repository is organized around plugins for Cursor, an AI coding agent, including agent workflows and SDKs."
+      "summary": "Official Cursor plugins provide agent skills, developer workflows, SDKs, and integrations for coding and productivity tools.",
+      "rationale": "The repository is explicitly a plugin collection for Cursor, centered on AI agents, skills, orchestration, and agent-compatible workflows."
     },
     "54346799": {
       "repository_id": 54346799,
@@ -4259,6 +4259,36 @@
       "project_type": "Repository",
       "summary": "Monorepository rebuilding numerous proprietary office, collaboration, creative, productivity, and developer applications as open-source alternatives.",
       "rationale": "This is a general software reconstruction collection; an AI site builder is only one listed application, not the organizing subject."
+    },
+    "1057664813": {
+      "repository_id": 1057664813,
+      "full_name": "OpenBMB/VoxCPM",
+      "readme_sha": "0ec1bd3d63be30fc69cb00480ec349c8ce2d00c8",
+      "classified_on": "2026-12-30",
+      "ai_related": true,
+      "project_type": "Model",
+      "summary": "VoxCPM2 is a multilingual tokenizer-free text-to-speech model supporting voice design, cloning, and expressive audio generation.",
+      "rationale": "Its primary product is a 2-billion-parameter speech generation model using deep learning for multilingual synthesis and voice cloning."
+    },
+    "1135212071": {
+      "repository_id": 1135212071,
+      "full_name": "coreyhaines31/marketingskills",
+      "readme_sha": "04ec8f2a7962ece3014d21b40d7193a2741c4cdf",
+      "classified_on": "2026-12-30",
+      "ai_related": true,
+      "project_type": "Collection",
+      "summary": "A collection of specialized marketing skills that help AI agents perform copywriting, SEO, analytics, and growth tasks.",
+      "rationale": "The repository is explicitly organized around AI agent skills and workflows for marketing activities across supported coding agents."
+    },
+    "787076358": {
+      "repository_id": 787076358,
+      "full_name": "firecrawl/firecrawl",
+      "readme_sha": "1e5385867f0664cc39b3581f706380a445ae56b6",
+      "classified_on": "2026-12-30",
+      "ai_related": true,
+      "project_type": "Framework",
+      "summary": "Firecrawl provides web search, scraping, interaction, and autonomous data gathering infrastructure for AI agents and applications.",
+      "rationale": "Its core product is knowledge infrastructure designed specifically to supply web data and actions to AI agents."
     }
   }
 }

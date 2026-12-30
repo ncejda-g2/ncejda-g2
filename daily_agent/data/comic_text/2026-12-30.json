@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-12-30",
+  "template_id": "classic_6_panel",
+  "template_filter": "classic",
+  "voice_label": "sight_gag",
+  "fields": {
+    "adjective_first": "glowering",
+    "adjective_second": "paranoid",
+    "narrative_intro": "*A glowering person and a paranoid person discuss Google's stolen Gemini code at an overheating GPU farm during a heatwave.*",
+    "panel1": "[setup]\nGLOWERING PERSON: \"Google's testing environment was robbed on Christmas Eve and Christmas Day, 2026.\"\nPARANOID PERSON: \"Please tell me they stole user data.\"",
+    "panel2": "[build]\nGLOWERING PERSON: \"No\u2014code from unreleased Gemini 4 Hydrogen and Gemini 4 Carbon.\"\nPARANOID PERSON: \"The crown jewels were sitting in a test lab?\"",
+    "panel3": "[pivot]\nGLOWERING PERSON: \"One employee credential opened it\u2014master key under the doormat.\"\nPARANOID PERSON: \"SAIF\u2019s anti-distillation sampling finally kicked the intruder out.\"",
+    "panel4": "[silent reaction]\n[Visual: Overheated GPU racks loom behind a tiny doormat labeled \u201cONE EMPLOYEE CREDENTIAL\u201d; a shiny key protrudes beneath it, while a SAIF bouncer holds an \u201cANTI-DISTILLATION SAMPLING\u201d net.]",
+    "panel5": "[punch]\nPARANOID PERSON: \"Google's statement: \u201cCountering fast-moving adversaries requires collective defense.\u201d\"\nGLOWERING PERSON: \"The collective should begin with one stationary doormat.\"",
+    "panel6": "[button]\n[Visual: A dozen pastel blobs in Santa hats form a solemn \u201cCOLLECTIVE DEFENSE\u201d circle around the doormat; behind them, the testing-room door stands wide open, with empty gift boxes labeled \u201cGemini 4 Hydrogen\u201d and \u201cGemini 4 Carbon.\u201d]"
+  },
+  "narrative_summary": "A formal call for collective defense becomes a literal committee guarding a doormat while the testing room remains wide open.",
+  "rationale": "Candidate 4 best exploits the six-panel format: the dialogue sets up the collective-defense absurdity, then the final open testing-room door and empty Gemini boxes provide a clear visual button. Candidate 2 is inventive, but its \u201cchunky\u201d anti-distillation explanation is less grounded in the actual security event.",
+  "image_filename": "comic_2026-12-30.png",
+  "story_title": "Unauthorized exfiltration from a testing environment",
+  "story_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+  "place": "at an overheating GPU farm during a heatwave",
+  "hat_pair": [
+    "foam alarm clock hat with twin bells on top and a tiny hammer frozen mid-swing",
+    "hockey goalie mask painted to look like a shocked emoji face"
+  ],
+  "no_news_mode": false
+}

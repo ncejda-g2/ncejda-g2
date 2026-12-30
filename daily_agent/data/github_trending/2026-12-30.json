@@ -1,0 +1,529 @@
+{
+  "date": "2026-12-30",
+  "daily": [
+    {
+      "repository_id": 1140229822,
+      "full_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "rank": 1,
+      "language": "TypeScript",
+      "period_stars": 2631,
+      "total_stars": 31669,
+      "ai_related": true
+    },
+    {
+      "repository_id": 1219400421,
+      "full_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "rank": 2,
+      "language": "Python",
+      "period_stars": 2252,
+      "total_stars": 7674,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1148788086,
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "rank": 3,
+      "language": "Shell",
+      "period_stars": 1703,
+      "total_stars": 360159,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1057664813,
+      "full_name": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "rank": 4,
+      "language": "Python",
+      "period_stars": 864,
+      "total_stars": 46366,
+      "ai_related": true
+    },
+    {
+      "repository_id": 1097346685,
+      "full_name": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "rank": 5,
+      "language": "Rust",
+      "period_stars": 1077,
+      "total_stars": 133541,
+      "ai_related": true
+    },
+    {
+      "repository_id": 997390194,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "rank": 6,
+      "language": "Python",
+      "period_stars": 2028,
+      "total_stars": 27028,
+      "ai_related": null
+    },
+    {
+      "repository_id": 730534580,
+      "full_name": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "rank": 7,
+      "language": "Go",
+      "period_stars": 626,
+      "total_stars": 96425,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1147188851,
+      "full_name": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "rank": 8,
+      "language": "HTML",
+      "period_stars": 978,
+      "total_stars": 2996,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1135212071,
+      "full_name": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "rank": 9,
+      "language": "JavaScript",
+      "period_stars": 375,
+      "total_stars": 69610,
+      "ai_related": true
+    },
+    {
+      "repository_id": 765083837,
+      "full_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "rank": 10,
+      "language": "Python",
+      "period_stars": 1025,
+      "total_stars": 86723,
+      "ai_related": null
+    },
+    {
+      "repository_id": 787076358,
+      "full_name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "rank": 11,
+      "language": "TypeScript",
+      "period_stars": 504,
+      "total_stars": 225816,
+      "ai_related": true
+    },
+    {
+      "repository_id": 1073224795,
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "rank": 12,
+      "language": "Shell",
+      "period_stars": 584,
+      "total_stars": 338517,
+      "ai_related": null
+    },
+    {
+      "repository_id": null,
+      "full_name": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "rank": 13,
+      "language": "Rust",
+      "period_stars": 541,
+      "total_stars": null,
+      "ai_related": null
+    },
+    {
+      "repository_id": null,
+      "full_name": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "rank": 14,
+      "language": "Python",
+      "period_stars": 480,
+      "total_stars": null,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1024554267,
+      "full_name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "rank": 15,
+      "language": "Python",
+      "period_stars": 779,
+      "total_stars": 271048,
+      "ai_related": null
+    },
+    {
+      "repository_id": null,
+      "full_name": "togg53192-cmd/jailbreaks",
+      "url": "https://github.com/togg53192-cmd/jailbreaks",
+      "rank": 16,
+      "language": "",
+      "period_stars": 1158,
+      "total_stars": null,
+      "ai_related": null
+    }
+  ],
+  "weekly": [
+    {
+      "repository_id": 1162410458,
+      "full_name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "rank": 1,
+      "language": "Python",
+      "period_stars": 7285,
+      "total_stars": 18728,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1219400421,
+      "full_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "rank": 2,
+      "language": "Python",
+      "period_stars": 5225,
+      "total_stars": 7674,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1121759870,
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "rank": 3,
+      "language": "Python",
+      "period_stars": 8120,
+      "total_stars": 12115,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1308157901,
+      "full_name": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "rank": 4,
+      "language": "Python",
+      "period_stars": 7007,
+      "total_stars": 10105,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1106996539,
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "rank": 5,
+      "language": "Python",
+      "period_stars": 8920,
+      "total_stars": 169173,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1165277268,
+      "full_name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "rank": 6,
+      "language": "Python",
+      "period_stars": 6938,
+      "total_stars": 125744,
+      "ai_related": null
+    },
+    {
+      "repository_id": 765083837,
+      "full_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "rank": 7,
+      "language": "Python",
+      "period_stars": 3455,
+      "total_stars": 86723,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1210670063,
+      "full_name": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "rank": 8,
+      "language": "Python",
+      "period_stars": 2594,
+      "total_stars": 7568,
+      "ai_related": null
+    },
+    {
+      "repository_id": null,
+      "full_name": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "rank": 9,
+      "language": "Python",
+      "period_stars": 2906,
+      "total_stars": null,
+      "ai_related": null
+    },
+    {
+      "repository_id": null,
+      "full_name": "anhao/ai-pose-gallery-zh",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "rank": 10,
+      "language": "TypeScript",
+      "period_stars": 2195,
+      "total_stars": null,
+      "ai_related": null
+    },
+    {
+      "repository_id": null,
+      "full_name": "Gamer92000/echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "rank": 11,
+      "language": "C",
+      "period_stars": 1641,
+      "total_stars": null,
+      "ai_related": null
+    },
+    {
+      "repository_id": 997390194,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "rank": 12,
+      "language": "Python",
+      "period_stars": 7201,
+      "total_stars": 27028,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1393935935,
+      "full_name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "rank": 13,
+      "language": "TypeScript",
+      "period_stars": 5743,
+      "total_stars": 3245,
+      "ai_related": null
+    }
+  ],
+  "monthly": [
+    {
+      "repository_id": 997390194,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "rank": 1,
+      "language": "Python",
+      "period_stars": 22629,
+      "total_stars": 27028,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1393935935,
+      "full_name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "rank": 2,
+      "language": "TypeScript",
+      "period_stars": 14602,
+      "total_stars": 3245,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1426842914,
+      "full_name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "rank": 3,
+      "language": "JavaScript",
+      "period_stars": 9343,
+      "total_stars": 8946,
+      "ai_related": null
+    },
+    {
+      "repository_id": null,
+      "full_name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "rank": 4,
+      "language": "C++",
+      "period_stars": 8607,
+      "total_stars": null,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1410961834,
+      "full_name": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "rank": 5,
+      "language": "Go",
+      "period_stars": 32580,
+      "total_stars": 38988,
+      "ai_related": null
+    },
+    {
+      "repository_id": 575321313,
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "rank": 6,
+      "language": "Python",
+      "period_stars": 8715,
+      "total_stars": 25947,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1183888342,
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "rank": 7,
+      "language": "TypeScript",
+      "period_stars": 78849,
+      "total_stars": 100391,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1172963839,
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "rank": 8,
+      "language": "JavaScript",
+      "period_stars": 5229,
+      "total_stars": 9699,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1197515131,
+      "full_name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "rank": 9,
+      "language": "",
+      "period_stars": 19330,
+      "total_stars": null,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1162410458,
+      "full_name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "rank": 10,
+      "language": "Python",
+      "period_stars": 8209,
+      "total_stars": 18728,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1219400421,
+      "full_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "rank": 11,
+      "language": "Python",
+      "period_stars": 6077,
+      "total_stars": 7674,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1121759870,
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "rank": 12,
+      "language": "Python",
+      "period_stars": 11066,
+      "total_stars": 12115,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1151113612,
+      "full_name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "rank": 13,
+      "language": "Python",
+      "period_stars": 3807,
+      "total_stars": 5618,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1164477708,
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "rank": 14,
+      "language": "JavaScript",
+      "period_stars": 10840,
+      "total_stars": 41956,
+      "ai_related": null
+    },
+    {
+      "repository_id": null,
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "rank": 15,
+      "language": "Dart",
+      "period_stars": 52290,
+      "total_stars": null,
+      "ai_related": null
+    },
+    {
+      "repository_id": 897268988,
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "rank": 16,
+      "language": "TypeScript",
+      "period_stars": 12884,
+      "total_stars": 20276,
+      "ai_related": null
+    },
+    {
+      "repository_id": null,
+      "full_name": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "rank": 17,
+      "language": "HTML",
+      "period_stars": 6050,
+      "total_stars": null,
+      "ai_related": null
+    },
+    {
+      "repository_id": null,
+      "full_name": "wondelai/skills",
+      "url": "https://github.com/wondelai/skills",
+      "rank": 18,
+      "language": "Shell",
+      "period_stars": 1782,
+      "total_stars": null,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1140229822,
+      "full_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "rank": 19,
+      "language": "TypeScript",
+      "period_stars": 9082,
+      "total_stars": 16764,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1087192965,
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "rank": 20,
+      "language": "HTML",
+      "period_stars": 7580,
+      "total_stars": 70898,
+      "ai_related": null
+    },
+    {
+      "repository_id": 725205304,
+      "full_name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "rank": 21,
+      "language": "Python",
+      "period_stars": 5468,
+      "total_stars": 82790,
+      "ai_related": null
+    },
+    {
+      "repository_id": null,
+      "full_name": "Wan-Video/Wan2.2",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "rank": 22,
+      "language": "Python",
+      "period_stars": 2449,
+      "total_stars": null,
+      "ai_related": null
+    },
+    {
+      "repository_id": 1134426800,
+      "full_name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "rank": 23,
+      "language": "Python",
+      "period_stars": 5532,
+      "total_stars": 52394,
+      "ai_related": null
+    }
+  ]
+}
