@@ -3823,12 +3823,12 @@
     "1065059442": {
       "repository_id": 1065059442,
       "full_name": "KeygraphHQ/shannon",
-      "readme_sha": "3dae7f76b2dcf4d06b20f471b6463536d71873e0",
-      "classified_on": "2026-12-13",
+      "readme_sha": "b3a5d0032c00f885560194bc687b64ab0f247908",
+      "classified_on": "2026-12-31",
       "ai_related": true,
       "project_type": "CLI",
-      "summary": "An autonomous AI penetration-testing agent that analyzes application source code and verifies vulnerabilities through live exploitation.",
-      "rationale": "AI is central to its security-testing agent, which identifies attack paths and tests them against running applications."
+      "summary": "An autonomous AI penetration-testing tool that analyzes web applications and APIs, then validates vulnerabilities through exploitation.",
+      "rationale": "AI is the repository’s primary product, combining source-code analysis, agentic reasoning, and exploit execution for security testing."
     },
     "799527113": {
       "repository_id": 799527113,
@@ -4284,11 +4284,41 @@
       "repository_id": 787076358,
       "full_name": "firecrawl/firecrawl",
       "readme_sha": "1e5385867f0664cc39b3581f706380a445ae56b6",
-      "classified_on": "2026-12-30",
+      "classified_on": "2026-12-31",
       "ai_related": true,
       "project_type": "Framework",
       "summary": "Firecrawl provides web search, scraping, interaction, and autonomous data gathering infrastructure for AI agents and applications.",
       "rationale": "Its core product is knowledge infrastructure designed specifically to supply web data and actions to AI agents."
+    },
+    "275386910": {
+      "repository_id": 275386910,
+      "full_name": "soxoj/maigret",
+      "readme_sha": "580f021763b98f87c36029aa4a1b4b695269da41",
+      "classified_on": "2026-12-31",
+      "ai_related": false,
+      "project_type": "CLI",
+      "summary": "A Python OSINT command-line tool that finds username-associated accounts and gathers publicly available profile information.",
+      "rationale": "Its primary purpose is username-based account discovery and information gathering; AI analysis is only an optional feature."
+    },
+    "732124850": {
+      "repository_id": 732124850,
+      "full_name": "hatchet-dev/hatchet",
+      "readme_sha": "85e29a55b6a567d7bfc818f945f00b4359b3e54f",
+      "classified_on": "2026-12-31",
+      "ai_related": true,
+      "project_type": "Framework",
+      "summary": "A durable orchestration platform for background tasks, AI agents, queues, retries, monitoring, and distributed workflows.",
+      "rationale": "Hatchet explicitly supports orchestrating AI agents as a central use case alongside general-purpose durable workflow execution."
+    },
+    "979115477": {
+      "repository_id": 979115477,
+      "full_name": "bytedance/deer-flow",
+      "readme_sha": "c67f861b90018cc03d2d313897b83acd0e3e6892",
+      "classified_on": "2026-12-31",
+      "ai_related": true,
+      "project_type": "Framework",
+      "summary": "An open-source super-agent harness coordinating sub-agents, memory, tools, sandboxes, and long-running research or coding tasks.",
+      "rationale": "The repository is specifically organized around AI agents, LLM-powered research, multi-agent workflows, and extensible agent skills."
     }
   }
 }

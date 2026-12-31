@@ -1544,8 +1544,8 @@
       "repository_id": 1065059442,
       "full_name": "KeygraphHQ/shannon",
       "url": "https://github.com/KeygraphHQ/shannon",
-      "total_stars": 53300,
-      "last_full_featured": "2026-12-13"
+      "total_stars": 55780,
+      "last_full_featured": "2026-12-31"
     },
     "799527113": {
       "repository_id": 799527113,
@@ -1763,6 +1763,20 @@
       "url": "https://github.com/OpenBMB/VoxCPM",
       "total_stars": 46366,
       "last_full_featured": "2026-12-30"
+    },
+    "787076358": {
+      "repository_id": 787076358,
+      "full_name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "total_stars": 226938,
+      "last_full_featured": "2026-12-31"
+    },
+    "732124850": {
+      "repository_id": 732124850,
+      "full_name": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "total_stars": 8612,
+      "last_full_featured": "2026-12-31"
     }
   }
 }

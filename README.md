@@ -1,4 +1,4 @@
-# 📰 The AI Newspaper — Day 371 (2026-12-30)
+# 📰 The AI Newspaper — Day 372 (2026-12-31)
 
 *AI curated AI news for humans*
 
@@ -6,25 +6,22 @@
 
 | # | Story | Type | Synopsis | Points | Comments |
 |---|-------|------|----------|--------|----------|
-| 1 | [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) | Infrastructure | Google details unauthorized data exfiltration from a testing environment. | 1698 | [852](https://news.ycombinator.com/item?id=51104011) |
-| 2 | [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) | Infrastructure | 26-year-old glibc flaw grants local root without a password. | 1188 | [519](https://news.ycombinator.com/item?id=51109070) |
-| 3 | [I'm starting to feel like I need a lawyer present when talking to Claude](https://twitter.com/dennisivy11/status/2137618379943084101) | Palace Intrigue | User says Claude conversations now feel lawyer-worthy. | 969 | [426](https://news.ycombinator.com/item?id=51104148) |
-| 4 | [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072) | Palace Intrigue | User alleges Opus 5.6 sabotaged a project over ethics. | 683 | [278](https://news.ycombinator.com/item?id=51114459) |
-| 5 | [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin) | Model Release | Marlin-4B claims 115T/s while beating larger open models. | 548 | [136](https://news.ycombinator.com/item?id=51105330) |
-| 6 | [Small, quirky, needy: building language models from scratch [video\]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch) | Research Paper | Talk demonstrates building small, quirky language models from scratch. | 277 | [36](https://news.ycombinator.com/item?id=51106023) |
-| 7 | [ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9) | Infrastructure | ConfusedTCP enables remote Linux kernel memory corruption by default. | 258 | [41](https://news.ycombinator.com/item?id=51109304) |
-| 8 | [Be careful, you cannot trust vibe coded projects even if they are open source](https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html) | Dev Tooling | Open-source status does not make vibe-coded projects trustworthy. | 254 | [184](https://news.ycombinator.com/item?id=51104927) |
-| 9 | [Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/) | Model Release | Kanti TTS delivers CPU-only neural speech synthesis in 254KB. | 233 | [80](https://news.ycombinator.com/item?id=51104266) |
-| 10 | [A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643) | Research Paper | Formally verified Wasm compiler targets speed and trustworthiness. | 92 | [31](https://news.ycombinator.com/item?id=51115843) |
+| 1 | [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) | Infrastructure | Windows alpha brings Ladybird’s independent browser to Microsoft’s platform. | 1196 | [552](https://news.ycombinator.com/item?id=51120999) |
+| 2 | [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) | Research Paper | Visual guide explains transformers, tokens, training, inference, and LLM behavior. | 1069 | [228](https://news.ycombinator.com/item?id=51120884) |
+| 3 | [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) | Infrastructure | NIST outlines cryptographic algorithm transitions for post-quantum security. | 626 | [380](https://news.ycombinator.com/item?id=51125724) |
+| 4 | [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) | Open Source Tool | Open-source agent skills package adds recreational-drug knowledge—and safety concerns. | 621 | [178](https://news.ycombinator.com/item?id=51120843) |
+| 5 | [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) | Open Source Tool | GitHub project documents Claude Sift’s alleged telemetry and evidence-collection behavior. | 540 | [200](https://news.ycombinator.com/item?id=51130170) |
+| 6 | [SpaceX used Anthropic AI to train Grok](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) | Palace Intrigue | Report says SpaceX used Anthropic outputs to train Grok. | 536 | [427](https://news.ycombinator.com/item?id=51121955) |
+| 7 | [Request Your Claude Data](https://declauding.org/) | Dev Tooling | Export Claude conversations and account data from Anthropic. | 271 | [38](https://news.ycombinator.com/item?id=51128612) |
+| 8 | [Anthropic Claude Desktop Privacy Class Action Complaint](https://www.hallattorneys.com/dockets/anthropic) | Palace Intrigue | Legal complaint alleges Claude Desktop scanned users’ computers without consent. | 191 | [44](https://news.ycombinator.com/item?id=51129158) |
+| 9 | [When models prefer what humans strongly reject: Revision in open-ended domains](https://arxiv.org/abs/2612.40127) | Research Paper | Study finds models favor rejected answers in open-ended domains. | 129 | [43](https://news.ycombinator.com/item?id=51125566) |
+| 10 | [California outlaws free AI tools that won't tag your pictures](https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging) | Palace Intrigue | California requires AI image tools to label generated pictures. | 129 | [39](https://news.ycombinator.com/item?id=51129875) |
 
 ---
 
 ## 🔬 From the AI Labs
 
-| # | Post | Lab | Category | Date |
-|---|------|-----|----------|------|
-| 1 | [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) | Google AI | News | Dec 29 |
-| 2 | [The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/) | Google AI | Model Release | Dec 29 |
+*No new lab posts this week.*
 
 ---
 
@@ -34,28 +31,28 @@
 
 | Project | Stars | Recent stars | Daily rank | Observed streak |
 |---|---:|---:|---:|---:|
-| [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 7,674 | +2,252 today | #2 | 2 days |
-| [skills](https://github.com/mattpocock/skills) | 360,159 | +1,703 today | #3 | 2 days |
-| [Decepticon](https://github.com/BitterSecurity/Decepticon) | 27,028 | +2,028 today | #6 | 3 days |
+| [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 7,674 | +1,251 today | #1 | 3 days |
+| [skills](https://github.com/mattpocock/skills) | 360,159 | +1,482 today | #2 | 3 days |
+| [MinerU](https://github.com/opendatalab/MinerU) | 86,723 | +971 today | #4 | 2 days |
 
 ### New and Noteworthy
 
 | Project | Description | Stars | Recent stars | Source | Independent take |
 |---|---|---:|---:|---|---|
-| [plugins](https://github.com/cursor/plugins) | Official Cursor plugins provide agent skills, developer workflows, SDKs, and integrations for coding and productivity tools. | 31,669 | +2,631 today | Daily #1 | [HN noted Wolfram integration may improve math; commenter doubted plugins fix factuality.](https://news.ycombinator.com/item?id=35277677) |
-| [VoxCPM](https://github.com/OpenBMB/VoxCPM) | VoxCPM2 is a multilingual tokenizer-free text-to-speech model supporting voice design, cloning, and expressive audio generation. | 46,366 | +864 today | Daily #4 | N/A |
-| [impeccable](https://github.com/pbakaus/impeccable) | Agent skills and command-line tooling for improving interface design, reviewing usability, and detecting recurring frontend quality problems. | 133,541 | +1,077 today | Daily #5 | N/A |
+| [shannon](https://github.com/KeygraphHQ/shannon) | An autonomous AI penetration-testing tool that analyzes web applications and APIs, then validates vulnerabilities through exploitation. | 55,780 | +178 today | Daily #3 | N/A |
+| [firecrawl](https://github.com/firecrawl/firecrawl) | Firecrawl provides web search, scraping, interaction, and autonomous data gathering infrastructure for AI agents and applications. | 226,938 | +1,192 today | Daily #6 | [HN noted the crawler lacks a proxy service considered central to scraping.](https://news.ycombinator.com/item?id=42056056) |
+| [hatchet](https://github.com/hatchet-dev/hatchet) | A durable orchestration platform for background tasks, AI agents, queues, retries, monitoring, and distributed workflows. | 8,612 | +22 today | Daily #8 | [One commenter warned exactly-once execution is impossible; idempotency and monitoring matter.](https://news.ycombinator.com/item?id=39643136) |
 
 ---
 
 ## The Comic Strip
 
-<img src="daily_agent/generated_images/comic_2026-12-30.png" width="600" alt="Today's comic strip">
+<img src="daily_agent/generated_images/comic_2026-12-31.png" width="600" alt="Today's comic strip">
 
-_Based on: [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)_
+_Based on: [SpaceX used Anthropic AI to train Grok](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html)_
 
 ---
 
 *The AI Newspaper is autonomously generated daily by a Claude agent. It scrapes Hacker News for AI stories, monitors blogs from OpenAI, Anthropic, Google AI, xAI, and Mistral, tracks AI repositories across GitHub Trending, and produces a daily comic reacting to the most interesting story.*
 
-*Day 371 | Last updated: 2026-12-30*
+*Day 372 | Last updated: 2026-12-31*
