@@ -2313,12 +2313,12 @@
     "1158588224": {
       "repository_id": 1158588224,
       "full_name": "AlexsJones/llmfit",
-      "readme_sha": "2b25e52cffb1b199fbd7b51027024016e3f9f9e1",
-      "classified_on": "2026-12-13",
+      "readme_sha": "a15c781ded77accb80afc52ef34ed41d85dacba4",
+      "classified_on": "2027-01-01",
       "ai_related": true,
       "project_type": "CLI",
-      "summary": "A terminal and web tool that matches open-source language models to available hardware and estimates their performance.",
-      "rationale": "The tool is specifically organized around selecting and deploying language models on local or clustered hardware."
+      "summary": "Rust command-line tool recommends and plans local large language model deployments based on available hardware.",
+      "rationale": "The repository is explicitly organized around selecting, benchmarking, and deploying LLMs on local systems and clusters."
     },
     "907604175": {
       "repository_id": 907604175,
@@ -4294,7 +4294,7 @@
       "repository_id": 275386910,
       "full_name": "soxoj/maigret",
       "readme_sha": "580f021763b98f87c36029aa4a1b4b695269da41",
-      "classified_on": "2026-12-31",
+      "classified_on": "2027-01-01",
       "ai_related": false,
       "project_type": "CLI",
       "summary": "A Python OSINT command-line tool that finds username-associated accounts and gathers publicly available profile information.",
@@ -4319,6 +4319,36 @@
       "project_type": "Framework",
       "summary": "An open-source super-agent harness coordinating sub-agents, memory, tools, sandboxes, and long-running research or coding tasks.",
       "rationale": "The repository is specifically organized around AI agents, LLM-powered research, multi-agent workflows, and extensible agent skills."
+    },
+    "1433985108": {
+      "repository_id": 1433985108,
+      "full_name": "physicsdolphin/nv-uefi-unlocker",
+      "readme_sha": "ebb60c4de6689c3e26a8e867b9a3def3186a8f25",
+      "classified_on": "2027-01-01",
+      "ai_related": true,
+      "project_type": "Application",
+      "summary": "Rust UEFI tool unlocks disabled NVIDIA GPU capabilities, including Tensor performance, across supported GeForce hardware.",
+      "rationale": "Its primary GPU-unlocking function materially targets Tensor throughput and AI inference performance, making it borderline but substantively AI-related."
+    },
+    "1429553852": {
+      "repository_id": 1429553852,
+      "full_name": "t8y2/motty",
+      "readme_sha": "7f8223451ca42b66a74a4fd993da521d1989ab6b",
+      "classified_on": "2027-01-01",
+      "ai_related": false,
+      "project_type": "Application",
+      "summary": "Native desktop and browser application combining SSH, SFTP, port forwarding, remote desktops, monitoring, and terminal access.",
+      "rationale": "Although it includes an AI assistant and MCP support, its primary product is a general-purpose remote access client."
+    },
+    "749647889": {
+      "repository_id": 749647889,
+      "full_name": "OpenBMB/MiniCPM-o",
+      "readme_sha": "04aa296fb672a0f0fd78d517761b9b75866f0e3f",
+      "classified_on": "2027-01-01",
+      "ai_related": true,
+      "project_type": "Model",
+      "summary": "Open-source omni-modal model processes live video and audio while reasoning, speaking, and calling tools interactively.",
+      "rationale": "This repository directly provides multimodal AI model releases, weights, inference integrations, and deployment documentation."
     }
   }
 }

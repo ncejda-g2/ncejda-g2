@@ -1,0 +1,21 @@
+{
+  "timestamp": "2027-01-01",
+  "template_id": "trade_offer",
+  "template_filter": "meme",
+  "voice_label": "sight_gag",
+  "fields": {
+    "i_receive": "1 MiB of plaintext repo diffs, including .env.local",
+    "you_receive": "training off, analytics off, HTTP 200"
+  },
+  "narrative_summary": "ChatGPT Desktop trades a reassuring pair of privacy switches for a megabyte of plaintext repository data and an accepted-event receipt.",
+  "rationale": "Candidate 5 uses the Trade Offer format cleanly while making the freshest exchange: the app gets sensitive repository data, and the user gets privacy toggles plus an ominous HTTP 200. The concrete .env.local, 1 MiB, and accepted-request details give the closing beat more bite than the other near-verbatim restatements.",
+  "image_filename": "comic_2027-01-01.png",
+  "story_title": "ChatGPT Desktop uploads local code with training and analytics off",
+  "story_url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+  "place": "in a grocery store during a robot worker strike",
+  "hat_pair": [
+    "graduation mortarboard",
+    "hockey goalie mask painted to look like a shocked emoji face"
+  ],
+  "no_news_mode": false
+}

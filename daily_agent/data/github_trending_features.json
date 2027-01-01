@@ -914,8 +914,8 @@
       "repository_id": 1158588224,
       "full_name": "AlexsJones/llmfit",
       "url": "https://github.com/AlexsJones/llmfit",
-      "total_stars": 40112,
-      "last_full_featured": "2026-12-13"
+      "total_stars": 42296,
+      "last_full_featured": "2027-01-01"
     },
     "1273427276": {
       "repository_id": 1273427276,
@@ -1777,6 +1777,20 @@
       "url": "https://github.com/hatchet-dev/hatchet",
       "total_stars": 8612,
       "last_full_featured": "2026-12-31"
+    },
+    "1433985108": {
+      "repository_id": 1433985108,
+      "full_name": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "total_stars": 8585,
+      "last_full_featured": "2027-01-01"
+    },
+    "749647889": {
+      "repository_id": 749647889,
+      "full_name": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "total_stars": 28221,
+      "last_full_featured": "2027-01-01"
     }
   }
 }
