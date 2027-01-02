@@ -1263,12 +1263,12 @@
     "808045485": {
       "repository_id": 808045485,
       "full_name": "LadybirdBrowser/ladybird",
-      "readme_sha": "a07f79ab4c5aa754b2fda525f27979c9de237ad4",
-      "classified_on": "2026-08-11",
+      "readme_sha": "68b6c0d6cbee6de9dd5d56c80828bab4ec8cf369",
+      "classified_on": "2027-01-02",
       "ai_related": false,
       "project_type": "Application",
-      "summary": "Independent web browser built on modern web standards with a multi-process architecture.",
-      "rationale": "General-purpose browser with standard JS engine and WebAssembly support. AI is not material to the project's organizing principle."
+      "summary": "Independent web browser and rendering engine built in Rust, implementing modern web standards with multi-process isolation.",
+      "rationale": "It is a general-purpose web browser and browser engine with no stated AI-focused product or organizing subject."
     },
     "972647939": {
       "repository_id": 972647939,
@@ -1453,12 +1453,12 @@
     "725205304": {
       "repository_id": 725205304,
       "full_name": "unslothai/unsloth",
-      "readme_sha": "1399db9020553ecff8beba42c7de64a19f2f59f5",
-      "classified_on": "2026-12-09",
+      "readme_sha": "5e7ca62f0e98eaf3357add64e3a19c18ee0cfd47",
+      "classified_on": "2027-01-02",
       "ai_related": true,
-      "project_type": "Application",
-      "summary": "Unsloth provides a desktop application for running, training, fine-tuning, and deploying language and diffusion models.",
-      "rationale": "AI model use and development are the central purpose of this application."
+      "project_type": "Framework",
+      "summary": "A local platform for running, fine-tuning, exporting, and deploying language, diffusion, audio, and other AI models.",
+      "rationale": "The repository is centered on local AI model inference, training, fine-tuning, deployment, and agent integrations."
     },
     "275031765": {
       "repository_id": 275031765,
@@ -3603,12 +3603,12 @@
     "1278676884": {
       "repository_id": 1278676884,
       "full_name": "NVIDIA/SkillEvaluator",
-      "readme_sha": "5f518e6856db00d84286b8f210eb56dae053dc74",
-      "classified_on": "2026-11-16",
+      "readme_sha": "0c1620b91705c850a7d151802d5c147213ab6aba",
+      "classified_on": "2027-01-02",
       "ai_related": true,
-      "project_type": "CLI",
-      "summary": "A framework and command-line tool for validating, comparing, securing, and evaluating AI agent skills.",
-      "rationale": "The repository is explicitly dedicated to quality, security, and live-performance evaluation of agent skills."
+      "project_type": "Framework",
+      "summary": "Framework and CLI for evaluating AI agent skills and plugins through quality, security, compatibility, and behavioral impact checks.",
+      "rationale": "The repository is explicitly dedicated to evaluating AI agent skills, plugins, and their effects on agent behavior."
     },
     "1229774092": {
       "repository_id": 1229774092,
@@ -4143,12 +4143,12 @@
     "1219400421": {
       "repository_id": 1219400421,
       "full_name": "0x0funky/agent-sprite-forge",
-      "readme_sha": "ccf5552ff707e1c7976f2361c7b0ef5b8a4d6fbb",
-      "classified_on": "2026-12-26",
+      "readme_sha": "a0a36fb49d2d6c073d57f2f47bc9583f1dd79644",
+      "classified_on": "2027-01-02",
       "ai_related": true,
       "project_type": "Collection",
-      "summary": "Agent skills and tools generate game-ready 2D art, animations, maps, and playable browser games.",
-      "rationale": "The repository is explicitly organized around AI agent skills and image-generation workflows for game development."
+      "summary": "A collection of agent skills for generating 2D game art, animations, tilemaps, effects, and playable games.",
+      "rationale": "Its primary subject is AI agent skills that direct models to create game assets and browser-playable games."
     },
     "31102092": {
       "repository_id": 31102092,
@@ -4293,12 +4293,12 @@
     "275386910": {
       "repository_id": 275386910,
       "full_name": "soxoj/maigret",
-      "readme_sha": "580f021763b98f87c36029aa4a1b4b695269da41",
-      "classified_on": "2027-01-01",
+      "readme_sha": "6b3b3d53d0f1114def34752bad57ca56d854bf7a",
+      "classified_on": "2027-01-02",
       "ai_related": false,
       "project_type": "CLI",
-      "summary": "A Python OSINT command-line tool that finds username-associated accounts and gathers publicly available profile information.",
-      "rationale": "Its primary purpose is username-based account discovery and information gathering; AI analysis is only an optional feature."
+      "summary": "Python OSINT tool that searches thousands of websites for username-linked accounts and gathers publicly available profile information.",
+      "rationale": "Its primary purpose is username-based OSINT and account discovery; optional AI analysis is secondary rather than central."
     },
     "732124850": {
       "repository_id": 732124850,
@@ -4333,12 +4333,12 @@
     "1429553852": {
       "repository_id": 1429553852,
       "full_name": "t8y2/motty",
-      "readme_sha": "7f8223451ca42b66a74a4fd993da521d1989ab6b",
-      "classified_on": "2027-01-01",
-      "ai_related": false,
+      "readme_sha": "cc6dc1163d0de215513312f0acb6da26f863fb75",
+      "classified_on": "2027-01-02",
+      "ai_related": true,
       "project_type": "Application",
-      "summary": "Native desktop and browser application combining SSH, SFTP, port forwarding, remote desktops, monitoring, and terminal access.",
-      "rationale": "Although it includes an AI assistant and MCP support, its primary product is a general-purpose remote access client."
+      "summary": "A native desktop SSH client combining terminal, SFTP, remote desktops, port forwarding, and an AI assistant.",
+      "rationale": "Although primarily a remote-access application, its stated product includes an integrated AI assistant and MCP functionality as a substantial capability."
     },
     "749647889": {
       "repository_id": 749647889,
@@ -4349,6 +4349,46 @@
       "project_type": "Model",
       "summary": "Open-source omni-modal model processes live video and audio while reasoning, speaking, and calling tools interactively.",
       "rationale": "This repository directly provides multimodal AI model releases, weights, inference integrations, and deployment documentation."
+    },
+    "1437814166": {
+      "repository_id": 1437814166,
+      "full_name": "anefzaoui/misterdownloadmanager",
+      "readme_sha": "52fadb2865f6ea07fae6dc7a2d475ebfb0fd41f0",
+      "classified_on": "2027-01-02",
+      "ai_related": false,
+      "project_type": "Application",
+      "summary": "Cross-platform Rust download manager supporting accelerated downloads, browser integration, torrents, streaming media, and playlist retrieval.",
+      "rationale": "The repository develops a general download manager; no material AI functionality or AI-centered scope is described."
+    },
+    "1440956372": {
+      "repository_id": 1440956372,
+      "full_name": "storytold/craft-anything",
+      "readme_sha": "c077f895bf1be72f810eb2b5c1f2f9083cf4955b",
+      "classified_on": "2027-01-02",
+      "ai_related": true,
+      "project_type": "Application",
+      "summary": "Rust application that studies software targets and uses coding agents to build, compare, and refine clean-room recreations.",
+      "rationale": "AI coding agents are central to its primary workflow for creating software from inspected websites, applications, and games."
+    },
+    "587050620": {
+      "repository_id": 587050620,
+      "full_name": "stanfordnlp/dspy",
+      "readme_sha": "f92d3311e085fed87af6c724b2d43e2076b57cc6",
+      "classified_on": "2027-01-02",
+      "ai_related": true,
+      "project_type": "Framework",
+      "summary": "A Python framework for programming, optimizing, and composing language model systems beyond manually written prompts.",
+      "rationale": "Its primary purpose is building and optimizing language-model applications, including classifiers, RAG pipelines, and agent loops."
+    },
+    "82238168": {
+      "repository_id": 82238168,
+      "full_name": "monicahq/monica",
+      "readme_sha": "ad4d5cb7e80e860f840d47143f87d89771030cb5",
+      "classified_on": "2027-01-02",
+      "ai_related": false,
+      "project_type": "Application",
+      "summary": "An open-source personal database for organizing contacts, relationships, life events, possessions, and personal knowledge.",
+      "rationale": "Monica is primarily a personal CRM and life database; its MCP and AI-assistant support is an integration feature rather than the core product."
     }
   }
 }

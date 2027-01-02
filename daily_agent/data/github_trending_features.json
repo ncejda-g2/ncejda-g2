@@ -1460,8 +1460,8 @@
       "repository_id": 1278676884,
       "full_name": "NVIDIA/SkillEvaluator",
       "url": "https://github.com/NVIDIA/SkillEvaluator",
-      "total_stars": 2255,
-      "last_full_featured": "2026-11-16"
+      "total_stars": 6194,
+      "last_full_featured": "2027-01-02"
     },
     "1229774092": {
       "repository_id": 1229774092,
@@ -1791,6 +1791,20 @@
       "url": "https://github.com/OpenBMB/MiniCPM-o",
       "total_stars": 28221,
       "last_full_featured": "2027-01-01"
+    },
+    "1440956372": {
+      "repository_id": 1440956372,
+      "full_name": "storytold/craft-anything",
+      "url": "https://github.com/storytold/craft-anything",
+      "total_stars": 58857,
+      "last_full_featured": "2027-01-02"
+    },
+    "587050620": {
+      "repository_id": 587050620,
+      "full_name": "stanfordnlp/dspy",
+      "url": "https://github.com/stanfordnlp/dspy",
+      "total_stars": 40221,
+      "last_full_featured": "2027-01-02"
     }
   }
 }
